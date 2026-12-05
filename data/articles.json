@@ -9,7 +9,9 @@
     "url": "https://www.thestar.com.my/news/world/2026/11/02/belgian-government-in-crisis-after-budget-talks-collapse",
     "resume": "La dépêche de référence de l'agence britannique, reprise dans le monde entier : l'échec des négociations budgétaires plonge le gouvernement De Wever dans la crise.",
     "citation": "",
-    "angles": ["budget"]
+    "angles": [
+      "budget"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -21,7 +23,10 @@
     "url": "https://www.euronews.com/2026/11/02/belgiums-pm-bart-de-wever-to-offer-resignation-to-king-after-overnight-budget-talks-fail",
     "resume": "Après une nuit de négociations infructueuses, De Wever présente la démission de son gouvernement au roi. Le désaccord porte sur 10 milliards d'euros d'économies, le centre-gauche réclamant davantage d'impôts sur les hauts revenus.",
     "citation": "Prime Minister De Wever is failing to get his government on the same page (Matti Vandemaele, Groen)",
-    "angles": ["budget", "justice-fiscale"]
+    "angles": [
+      "budget",
+      "justice-fiscale"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -33,7 +38,10 @@
     "url": "https://it.euronews.com/2026/11/02/belgio-il-premier-de-wever-offre-le-dimissioni-a-re-filippo-del-belgio-dopo-i-colloqui-di-",
     "resume": "Version italienne d'Euronews : le Premier ministre offre sa démission au roi Philippe après l'échec des discussions budgétaires.",
     "citation": "",
-    "angles": ["budget", "monarchie"]
+    "angles": [
+      "budget",
+      "monarchie"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -45,7 +53,9 @@
     "url": "https://es.euronews.com/2026/11/02/primer-ministro-belga-de-wever-ofrece-su-dimision-tras-fracasar-presupuesto",
     "resume": "Version espagnole d'Euronews : le Premier ministre belge offre sa démission après l'échec de l'accord budgétaire.",
     "citation": "",
-    "angles": ["budget"]
+    "angles": [
+      "budget"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -57,7 +67,9 @@
     "url": "https://nos.nl/artikel/2637696-politieke-crisis-in-belgie-premier-de-wever-naar-koning-om-ontslag-kabinet-aan-te-bieden",
     "resume": "Le service public néerlandais annonce la crise : De Wever se rend chez le roi pour présenter la démission de son gouvernement.",
     "citation": "",
-    "angles": ["monarchie"]
+    "angles": [
+      "monarchie"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -69,7 +81,10 @@
     "url": "https://www.france24.com/fr/info-en-continu/20261102-blocage-budg%C3%A9taire-en-belgique-la-d%C3%A9mission-du-premier-ministre-en-suspens-1",
     "resume": "La dépêche AFP : le roi ne tranche pas tout de suite sur la démission présentée par Bart De Wever.",
     "citation": "",
-    "angles": ["monarchie", "budget"]
+    "angles": [
+      "monarchie",
+      "budget"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -81,7 +96,10 @@
     "url": "https://www.bloomberg.com/news/articles/2026-11-02/belgian-premier-offers-resignation-will-continue-budget-talks",
     "resume": "L'agence financière américaine souligne que De Wever, tout en offrant sa démission, compte poursuivre les négociations. Article réservé aux abonnés.",
     "citation": "",
-    "angles": ["budget", "dette-marches"]
+    "angles": [
+      "budget",
+      "dette-marches"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -94,7 +112,10 @@
     "url": "https://taz.de/Regierungskrise-in-Belgien/!6226833/",
     "resume": "Le correspondant à Bruxelles replace la crise de la coalition Arizona dans le contexte des mobilisations sociales contre l'austérité, la gauche réclamant un changement de cap et plus de justice fiscale.",
     "citation": "könne sich Belgien keine langwierige politische Krise leisten",
-    "angles": ["contestation-sociale", "justice-fiscale"]
+    "angles": [
+      "contestation-sociale",
+      "justice-fiscale"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -107,7 +128,10 @@
     "url": "https://www.stuttgarter-zeitung.de/politik/krise-in-belgien-streit-um-den-spar-etat-stuerzt-belgien-in-die-krise-79638568.html",
     "resume": "Le différend sur un budget d'austérité d'environ 10 milliards d'euros d'ici 2029 fait chuter le gouvernement. Le journal insiste sur le rôle de médiateur du roi.",
     "citation": "Der Monarch lehnt das Gesuch ab und wird nun selbst vermitteln.",
-    "angles": ["monarchie", "budget"]
+    "angles": [
+      "monarchie",
+      "budget"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -119,7 +143,10 @@
     "url": "https://www.eunews.it/2026/11/02/il-governo-belga-vacilla-sul-bilancio-e-il-re-congela-le-dimissioni-del-premier-de-wever/",
     "resume": "Le site spécialisé dans l'actualité européenne met en avant un déficit de 5 % du PIB et une dette de plus de 110 %, des chiffres qui concernent aussi les règles budgétaires de l'UE.",
     "citation": "il Paese non può permettersi una crisi politica prolungata",
-    "angles": ["dette-marches", "monarchie"]
+    "angles": [
+      "dette-marches",
+      "monarchie"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -131,7 +158,10 @@
     "url": "https://en.ilsole24ore.com/art/belgium-prime-minister-de-wever-tendered-his-resignation-king-philippe-begins-consultations-AJeg8k1B",
     "resume": "Le quotidien économique italien détaille l'échec sur le budget 2027 et l'objectif de 10 milliards d'économies, et souligne les divergences profondes entre la droite et la gauche de la coalition.",
     "citation": "the country cannot afford a prolonged political crisis",
-    "angles": ["budget", "monarchie"]
+    "angles": [
+      "budget",
+      "monarchie"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -143,7 +173,9 @@
     "url": "https://www.lapresse.it/esteri/2026/11/02/belgio-re-filippo-congela-le-dimissioni-di-de-wever-via-alle-consultazioni/",
     "resume": "L'agence italienne retient le geste du roi, qui gèle la démission et lance des consultations.",
     "citation": "",
-    "angles": ["monarchie"]
+    "angles": [
+      "monarchie"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -156,7 +188,10 @@
     "url": "https://www.open.online/2026/11/02/belgio-dimissioni-bart-de-wever-crisi-governo/",
     "resume": "Le site italien explique les enjeux des coupes budgétaires et présente De Wever sous l'angle italien, comme un allié de Giorgia Meloni. Des élections anticipées restent possibles.",
     "citation": "",
-    "angles": ["lecture-politique-etrangere", "budget"]
+    "angles": [
+      "lecture-politique-etrangere",
+      "budget"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -168,7 +203,9 @@
     "url": "https://www.quotidiano.net/esteri/si-dimette-primo-ministro-belgio-de-wever-crisi-politica-sulla-legge-di-bilancio--gwx69ja0",
     "resume": "Le portail des quotidiens du groupe Monrif (Il Giorno, La Nazione, Il Resto del Carlino) annonce la démission du Premier ministre sur la loi budgétaire.",
     "citation": "",
-    "angles": ["budget"]
+    "angles": [
+      "budget"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -180,7 +217,10 @@
     "url": "https://www.democrata.es/internacional/el-rey-de-belgica-aplaza-la-decision-sobre-la-dimision-del-primer-ministro-mientras-sondea-a-la-coalicion/",
     "resume": "Le roi suspend sa décision jusqu'au vendredi. L'article rappelle une dette publique supérieure à 110 % du PIB.",
     "citation": "",
-    "angles": ["monarchie", "dette-marches"]
+    "angles": [
+      "monarchie",
+      "dette-marches"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -192,7 +232,10 @@
     "url": "https://www.democrata.es/europa/bart-wever-presenta-su-dimision-fracasar-en-intento-aprobar-presupuestos-belgica/",
     "resume": "Le média politique madrilène relate l'offre de démission au roi après l'échec de l'accord budgétaire.",
     "citation": "",
-    "angles": ["budget", "monarchie"]
+    "angles": [
+      "budget",
+      "monarchie"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -204,7 +247,9 @@
     "url": "https://www.vilaweb.cat/noticies/rei-belga-contenir-crisi-dimissio-govern/",
     "resume": "Le média catalan s'intéresse au roi qui tente de contenir la crise, après l'échec d'un budget prévoyant environ 10 milliards d'euros de coupes d'ici 2029.",
     "citation": "",
-    "angles": ["monarchie"]
+    "angles": [
+      "monarchie"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -217,7 +262,9 @@
     "url": "https://www.dn.pt/internacional/crise-poltica-na-blgica-em-suspenso-at-sexta-feira",
     "resume": "Le quotidien lisboète explique que la crise est suspendue jusqu'au vendredi 6 novembre, date à laquelle le roi doit revoir De Wever.",
     "citation": "",
-    "angles": ["monarchie"]
+    "angles": [
+      "monarchie"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -229,7 +276,9 @@
     "url": "https://www.tv4.se/artikel/tt-261102-belgregering1-c0e9b065/regeringskris-i-belgien-kungen-vantar-med-beslut",
     "resume": "La dépêche de l'agence suédoise TT : crise gouvernementale en Belgique, le roi attend avant de décider.",
     "citation": "",
-    "angles": ["monarchie"]
+    "angles": [
+      "monarchie"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -241,7 +290,9 @@
     "url": "https://www.err.ee/1610183422/eelarvekriis-raputab-belgia-valitsust",
     "resume": "Le service public estonien, s'appuyant sur Politico, résume les tensions sur la fiscalité des plus riches et la réforme de la TVA.",
     "citation": "Kuningas ei ole veel peaministri tagasiastumist vastu võtnud",
-    "angles": ["justice-fiscale"]
+    "angles": [
+      "justice-fiscale"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -253,7 +304,10 @@
     "url": "https://spotmedia.ro/stiri/eveniment/criza-politica-in-belgia-premierul-si-a-prezentat-demisia-regele-se-mai-gandeste",
     "resume": "Le site roumain décrit des divergences entre conservateurs, libéraux et gauche sur fond de dette très élevée, et évoque la possibilité d'élections anticipées.",
     "citation": "Dacă ar fi să enumăr toate punctele litigioase, ar dura o veșnicie (Maxime Prévot)",
-    "angles": ["monarchie", "dette-marches"]
+    "angles": [
+      "monarchie",
+      "dette-marches"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -265,7 +319,9 @@
     "url": "https://en.protothema.gr/2026/11/02/belgium-faces-government-crisis-after-budget-deadlock-pm-de-wever-to-resign/",
     "resume": "L'édition anglaise du quotidien grec annonce la démission prochaine de De Wever après le blocage budgétaire.",
     "citation": "",
-    "angles": ["budget"]
+    "angles": [
+      "budget"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -278,7 +334,9 @@
     "url": "https://www.hungarianconservative.com/articles/current/belgium-pm-de-wever-offer-resignation/",
     "resume": "La revue conservatrice hongroise, proche du gouvernement Orbán, évoque une crise qui pourrait mener à des élections anticipées.",
     "citation": "",
-    "angles": ["lecture-politique-etrangere"]
+    "angles": [
+      "lecture-politique-etrangere"
+    ]
   },
   {
     "date": "2026-11-02",
@@ -290,7 +348,10 @@
     "url": "https://rt-english.com/news/648240-belgium-pm-submits-resignation/",
     "resume": "Média d'État russe, interdit de diffusion dans l'UE. Il attribue la crise aux règles budgétaires européennes et à la hausse des dépenses militaires. Repris ici pour documenter le cadrage, pas comme source d'information.",
     "citation": "",
-    "angles": ["lecture-politique-etrangere", "dette-marches"],
+    "angles": [
+      "lecture-politique-etrangere",
+      "dette-marches"
+    ],
     "note": "Média d'État"
   },
   {
@@ -303,7 +364,153 @@
     "url": "https://www.scmp.com/news/world/europe/article/3373036/belgian-government-brink-after-budget-talks-collapse",
     "resume": "Le quotidien de Hong Kong reprend les agences : gouvernement au bord du gouffre, consultations royales à partir du mardi.",
     "citation": "coalition parties failed to break months of deadlock over next year's budget",
-    "angles": ["budget"]
+    "angles": [
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "media": "ORF",
+    "pays": "Autriche",
+    "langue": "allemand",
+    "type": "Article",
+    "auteur": "ORF.at/Agenturen",
+    "titre": "Belgien droht in Budgetstreit Regierungskrise",
+    "url": "https://orf.at/stories/3446819/",
+    "resume": "Le service public autrichien, citant De Tijd, annonce dès le matin la démission probable de De Wever. Les partenaires du centre et de gauche réclament un impôt sur la fortune.",
+    "citation": "Der Monarch werde den Rücktritt jedoch wahrscheinlich nicht sofort annehmen",
+    "angles": [
+      "justice-fiscale",
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "media": "Euronews (français)",
+    "pays": "Europe",
+    "langue": "français",
+    "type": "Dépêche",
+    "titre": "Belgique : le Premier ministre Bart De Wever remet sa démission au roi Philippe",
+    "url": "https://fr.euronews.com/2026/11/02/belgique-le-premier-ministre-bart-de-wever-remet-sa-demission-au-roi-philippe",
+    "resume": "Flash du matin : démission remise après les négociations nocturnes, consultations royales avant un nouveau rendez-vous vendredi.",
+    "citation": "",
+    "angles": [
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "media": "Le Temps",
+    "pays": "Suisse",
+    "langue": "anglais",
+    "type": "Article",
+    "titre": "Budget crisis in Belgium: Bart De Wever tenders his resignation, the king holds off until Friday",
+    "url": "https://www.letemps.ch/en/world/europe/budget-crisis-in-belgium-bart-de-wever-tenders-his-resignation-the-king-holds-off-until-friday",
+    "resume": "Le quotidien genevois (édition anglaise) : démission présentée, le roi temporise jusqu'au vendredi.",
+    "citation": "",
+    "angles": [
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "media": "The Pioneer (AP)",
+    "pays": "Inde",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "titre": "Belgian Prime Minister quits after Budget talks fail as King mulls whether to accept his resignation",
+    "url": "https://dailypioneer.com/world/belgian-prime-minister-quits-after-budget-talks-fail-as-king-mulls-whether-to-accept-his-resignation",
+    "resume": "La dépêche Associated Press, reprise par un quotidien de New Delhi : démission présentée, le roi réfléchit.",
+    "citation": "",
+    "angles": [
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "media": "The Washington Times (AP)",
+    "pays": "États-Unis",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "titre": "Belgian prime minister quits after budget talks fail as king mulls whether to accept his resignation",
+    "url": "https://www.washingtontimes.com/news/2026/nov/2/belgian-prime-minister-quits-budget-talks-fail-king-mulls-whether/",
+    "resume": "La même dépêche AP, reprise par le quotidien conservateur de Washington.",
+    "citation": "",
+    "angles": [
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "media": "Hürriyet Daily News",
+    "pays": "Turquie",
+    "langue": "anglais",
+    "type": "Article",
+    "titre": "Belgian PM offers to quit over budget impasse",
+    "url": "https://www.hurriyetdailynews.com/belgian-pm-offers-to-quit-over-budget-impasse-228931",
+    "resume": "Le quotidien turc anglophone annonce l'offre de démission et le report de la décision royale au 6 novembre.",
+    "citation": "",
+    "angles": [
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "media": "CNBC-e",
+    "pays": "Turquie",
+    "langue": "turc",
+    "type": "Article",
+    "titre": "Belçika'da bütçe krizi hükümeti sarstı: Başbakan istifasını sundu",
+    "url": "https://www.cnbce.com/dunya/belcikada-butce-krizi-hukumeti-sarsti-basbakan-istifasini-sundu-h40804",
+    "resume": "La chaîne économique turque : la crise budgétaire ébranle le gouvernement, le Premier ministre présente sa démission.",
+    "citation": "",
+    "angles": [
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "media": "Noviny.sk (TASR)",
+    "pays": "Slovaquie",
+    "langue": "slovaque",
+    "type": "Dépêche",
+    "titre": "Belgický premiér podal demisiu pre nezhody o rozpočte. Kráľ sa rozhoduje, či ju prijme",
+    "url": "https://www.noviny.sk/zahranicie/1281154-belgicky-premier-podal-demisiu-pre-nezhody-o-rozpocte-kral-svoju-demisiu-zvazuje",
+    "resume": "Le portail de la télévision Markíza reprend l'agence slovaque TASR : démission présentée, le roi décide s'il l'accepte.",
+    "citation": "",
+    "angles": [
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "media": "LIGA.net",
+    "pays": "Ukraine",
+    "langue": "anglais",
+    "type": "Article",
+    "auteur": "Tetiana Lanchukovska",
+    "titre": "Belgian Prime Minister De Wever has resigned",
+    "url": "https://news.liga.net/en/politics/news/belgian-prime-minister-de-wever-has-resigned",
+    "resume": "Le site d'information ukrainien relaie la démission et les consultations royales à partir du 3 novembre.",
+    "citation": "",
+    "angles": [
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-11-02",
+    "media": "N1 (Beta)",
+    "pays": "Serbie",
+    "langue": "serbe",
+    "type": "Dépêche",
+    "titre": "Premijer Belgije ponudio ostavku kralju, jer vlada nije postigla dogovor o budžetu",
+    "url": "https://n1info.rs/premijer-belgije-ponudio-ostavku-kralju-jer-vlada-nije-postigla-dogovor-o-budzetu/",
+    "resume": "La chaîne N1 reprend l'agence serbe Beta : le Premier ministre offre sa démission faute d'accord sur le budget 2027.",
+    "citation": "",
+    "angles": [
+      "budget",
+      "monarchie"
+    ]
   },
   {
     "date": "2026-11-03",
@@ -315,8 +522,40 @@
     "url": "https://newseu.cgtn.com/news/2026-11-03/Belgian-budget-deadlock-PM-offers-to-quit-king-meets-party-leaders-1RKFOTkRyZW/p.html",
     "resume": "La télévision d'État chinoise couvre les consultations du roi avec les présidents de partis.",
     "citation": "",
-    "angles": ["monarchie"],
+    "angles": [
+      "monarchie"
+    ],
     "note": "Média d'État"
+  },
+  {
+    "date": "2026-11-03",
+    "media": "Qatar Tribune (dpa)",
+    "pays": "Qatar",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "titre": "Belgian PM to quit as budget talks collapse",
+    "url": "https://www.qatar-tribune.com/article/262246/world/belgian-pm-to-quit-as-budget-talks-collapse",
+    "resume": "La dépêche de l'agence allemande dpa reprise à Doha : De Wever reste à la tête du gouvernement pendant que le roi consulte.",
+    "citation": "",
+    "angles": [
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-11-03",
+    "media": "Seoul Economic Daily",
+    "pays": "Corée du Sud",
+    "langue": "anglais",
+    "type": "Article",
+    "auteur": "Lee Wan-ki",
+    "titre": "Belgium Faces Government Collapse After Budget Talks Fail",
+    "url": "https://en.sedaily.com/international/2026/11/03/belgium-faces-government-collapse-after-budget-talks-fail",
+    "resume": "Le quotidien économique coréen explique l'échec de la coalition « Arizona » sur le budget et la réduction du déficit.",
+    "citation": "",
+    "angles": [
+      "budget",
+      "dette-marches"
+    ]
   },
   {
     "date": "2026-11-05",
@@ -329,7 +568,24 @@
     "url": "https://www.riotimesonline.com/belgium-government-crisis-de-wever-resignation-explained-2026/",
     "resume": "Le site brésilien en anglais explique la crise aux lecteurs d'Amérique latine : une coalition divisée sur la répartition d'un effort d'environ 10 milliards d'euros.",
     "citation": "",
-    "angles": ["budget"]
+    "angles": [
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-11-05",
+    "media": "ORF",
+    "pays": "Autriche",
+    "langue": "allemand",
+    "type": "Article",
+    "auteur": "ORF.at/Agenturen",
+    "titre": "Belgiens König will Regierung retten",
+    "url": "https://orf.at/stories/3447350/",
+    "resume": "La veille de la décision royale : le roi n'a pas accepté la démission et cherche à sauver le gouvernement, autour d'un plan d'austérité d'environ 10 milliards d'ici 2029.",
+    "citation": "",
+    "angles": [
+      "monarchie"
+    ]
   },
   {
     "date": "2026-11-06",
@@ -341,7 +597,10 @@
     "url": "https://nos.nl/artikel/2638286-belgische-koning-accepteert-ontslag-regering-niet-onderhandeling-over-begroting-hervat",
     "resume": "Le roi refuse la démission et exige la reprise immédiate des discussions. Les partis divergent entre coupes dans la santé et hausses d'impôts.",
     "citation": "Niet de koning, maar de kiezer moet het laatste woord krijgen (Barbara Pas, Vlaams Belang)",
-    "angles": ["monarchie", "justice-fiscale"]
+    "angles": [
+      "monarchie",
+      "justice-fiscale"
+    ]
   },
   {
     "date": "2026-11-06",
@@ -354,7 +613,10 @@
     "url": "https://taz.de/Regierungskrise-in-Belgien/!6228207/",
     "resume": "Le roi refuse la démission et donne jusqu'au 16 novembre. En parallèle, le journal relève l'adoption d'une loi autorisant des perquisitions chez les migrants déboutés, que des ONG comparent à l'ICE américain.",
     "citation": "Die Regierungskrise in Belgien schwelt weiter.",
-    "angles": ["monarchie", "migration"]
+    "angles": [
+      "monarchie",
+      "migration"
+    ]
   },
   {
     "date": "2026-11-06",
@@ -366,7 +628,52 @@
     "url": "https://www.france24.com/fr/info-en-continu/20261106-crise-budg%C3%A9taire-en-belgique-sursis-pour-le-premier-ministre-qui-reprend-les-n%C3%A9gociations",
     "resume": "La dépêche AFP du jour où le roi refuse la démission : De Wever obtient un sursis et reprend les négociations.",
     "citation": "",
-    "angles": ["monarchie"]
+    "angles": [
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "media": "Euronews (français)",
+    "pays": "Europe",
+    "langue": "français",
+    "type": "Article",
+    "titre": "Belgique : le roi refuse la démission du Premier ministre et demande de reprendre les négociations",
+    "url": "https://fr.euronews.com/2026/11/06/belgique-le-roi-refuse-la-demission-du-premier-ministre-et-demande-de-reprendre-les-negoci",
+    "resume": "Le roi Philippe refuse la démission et renvoie la coalition à la table des négociations.",
+    "citation": "",
+    "angles": [
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "media": "Euronews (allemand)",
+    "pays": "Europe",
+    "langue": "allemand",
+    "type": "Article",
+    "auteur": "Nathan Rennolds",
+    "titre": "Belgiens König Philippe lehnt Rücktritt von Bart De Wever ab und drängt auf neue Haushaltsgespräche",
+    "url": "https://de.euronews.com/2026/11/06/belgiens-konig-philippe-lehnt-rucktritt-von-bart-de-wever-ab-und-drangt-auf-neue-haushalts",
+    "resume": "Le roi refuse la démission et exige la reprise immédiate des négociations sur le budget 2027, avec un rapport attendu le 16 novembre.",
+    "citation": "Der Premierminister wird dem König am Montag, 16. November, Bericht erstatten.",
+    "angles": [
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "media": "Le Temps",
+    "pays": "Suisse",
+    "langue": "anglais",
+    "type": "Article",
+    "titre": "King of the Belgians rejects Prime Minister Bart De Wever's resignation and asks him to resume budget negotiations",
+    "url": "https://www.letemps.ch/en/world/europe/king-of-the-belgians-rejects-prime-minister-bart-de-wever-s-resignation-and-asks-him-to-resume-budget-negotiations",
+    "resume": "Le quotidien genevois rapporte le refus royal et la reprise des négociations budgétaires.",
+    "citation": "",
+    "angles": [
+      "monarchie"
+    ]
   },
   {
     "date": "2026-11-07",
@@ -379,7 +686,9 @@
     "url": "https://www.wiwo.de/politik/europa/belgien-wird-das-land-das-griechenland-des-nordens/100267473.html",
     "resume": "L'hebdomadaire économique allemand s'inquiète d'une dette de plus de 110 % du PIB et de la nervosité des marchés, et pose la question d'un scénario à la grecque.",
     "citation": "Griechenland-ähnliches Chaos (Sammy Mahdi)",
-    "angles": ["dette-marches"]
+    "angles": [
+      "dette-marches"
+    ]
   },
   {
     "date": "2026-11-09",
@@ -392,7 +701,9 @@
     "url": "https://www.tichyseinblick.de/wirtschaft/staatsschuldenkrise-macht-belgien-auftakt/",
     "resume": "Tribune du magazine conservateur-libéral : le blocage budgétaire et la hausse des taux pourraient faire de la Belgique le point de départ d'une crise de la dette dans la zone euro.",
     "citation": "",
-    "angles": ["dette-marches"]
+    "angles": [
+      "dette-marches"
+    ]
   },
   {
     "date": "2026-11-16",
@@ -405,7 +716,41 @@
     "url": "https://brusselssignal.eu/2026/11/belgian-socialists-block-budget-deal-de-wever-sent-back-to-the-table/",
     "resume": "Média conservateur basé à Bruxelles. Vooruit bloque l'accord sur le budget 2027 ; De Wever retourne chez le roi sans solution et la Belgique s'oriente vers des douzièmes provisoires.",
     "citation": "",
-    "angles": ["justice-fiscale", "budget"]
+    "angles": [
+      "justice-fiscale",
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "media": "Le Monde",
+    "pays": "France",
+    "langue": "français",
+    "type": "Article",
+    "titre": "Belgique : sans accord budgétaire, le premier ministre, Bart De Wever, obtient un nouveau délai d'une semaine du roi",
+    "url": "https://www.lemonde.fr/international/article/2026/11/16/belgique-sans-accord-budgetaire-le-premier-ministre-bart-de-wever-obtient-un-nouveau-delai-d-une-semaine-du-roi_6811864_3210.html",
+    "resume": "Quatre des cinq partis de la coalition se sont entendus sur un effort de 10 milliards d'euros, mais Vooruit juge insuffisante la contribution des plus hauts revenus. Le roi accorde une semaine de plus au Premier ministre. Article réservé aux abonnés.",
+    "citation": "",
+    "angles": [
+      "justice-fiscale",
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-11-16",
+    "media": "Xinhua",
+    "pays": "Chine",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "note": "Média d'État",
+    "titre": "Belgian king asks PM to press on with budget talks amid coalition deadlock",
+    "url": "https://english.news.cn/20261116/e502151cc86c4397af8c35d3ebadc60e/c.html",
+    "resume": "L'agence officielle chinoise relate la demande du roi de poursuivre les négociations après le refus par Vooruit de la proposition à 10 milliards.",
+    "citation": "the willingness to find solutions remained intact",
+    "angles": [
+      "monarchie",
+      "justice-fiscale"
+    ]
   },
   {
     "date": "2026-11-23",
@@ -418,7 +763,10 @@
     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/23/belgian-pm-de-wever-sets-december-31-deadline-for-budget-talks",
     "resume": "De Wever fixe l'échéance au 31 décembre. Vooruit réclame des impôts sur la fortune, sur fond de grève nationale contre l'austérité.",
     "citation": "One coalition partner refuses to accept the proposed balance",
-    "angles": ["justice-fiscale", "contestation-sociale"]
+    "angles": [
+      "justice-fiscale",
+      "contestation-sociale"
+    ]
   },
   {
     "date": "2026-11-23",
@@ -430,7 +778,10 @@
     "url": "https://nos.nl/artikel/2640698-premier-belgie-stelt-deadline-voor-2027-geen-begroting-is-einde-regering",
     "resume": "Nouveau délai obtenu du roi : sans budget au début de 2027, De Wever quittera le pouvoir. Vooruit bloque toujours.",
     "citation": "Het water staat voor vele mensen aan de lippen. (Paul Magnette, PS)",
-    "angles": ["monarchie", "contestation-sociale"]
+    "angles": [
+      "monarchie",
+      "contestation-sociale"
+    ]
   },
   {
     "date": "2026-11-23",
@@ -442,7 +793,9 @@
     "url": "https://bourse.fortuneo.fr/actualites/impasse-budgetaire-en-belgique-le-premier-ministre-se-donne-jusqu-a-la-fin-de-l-annee-4359739",
     "resume": "La dépêche AFP, reprise par un site boursier français : De Wever se donne jusqu'au 31 décembre.",
     "citation": "",
-    "angles": ["budget"]
+    "angles": [
+      "budget"
+    ]
   },
   {
     "date": "2026-11-23",
@@ -455,7 +808,24 @@
     "url": "https://brusselssignal.eu/2026/11/belgian-pm-de-wever-sets-hard-new-year-ultimatum-on-deadlocked-budget-talks/",
     "resume": "Ultimatum au 31 décembre pour un budget pluriannuel, après le rejet par Vooruit du dernier compromis au cabinet restreint.",
     "citation": "",
-    "angles": ["budget"]
+    "angles": [
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-11-23",
+    "media": "Eunews",
+    "pays": "Italie",
+    "langue": "anglais",
+    "type": "Article",
+    "titre": "Belgium at a standstill over the budget and paralysed by protests against austerity. The King: “Reach an agreement”",
+    "url": "https://www.eunews.it/en/2026/11/23/belgium-at-a-standstill-over-the-budget-and-paralysed-by-protests-against-austerity-the-king-reach-an-agreement/",
+    "resume": "Entre 50 000 et 70 000 manifestants à Bruxelles contre l'austérité et des transports fortement perturbés, pendant que De Wever fixe l'échéance au 31 décembre.",
+    "citation": "We must keep up the pressure. (les syndicats)",
+    "angles": [
+      "contestation-sociale",
+      "monarchie"
+    ]
   },
   {
     "date": "2026-11-25",
@@ -468,6 +838,8 @@
     "url": "https://brusselssignal.eu/2026/11/flemish-socialists-hit-back-with-counter-ultimatum-in-belgian-budget-standoff/",
     "resume": "Conner Rousseau répond par un contre-ultimatum : garanties sur l'indexation automatique et contribution des grandes fortunes. Les quatre autres partis critiquent la méthode, l'opposition réclame des élections.",
     "citation": "We are now asking the four other parties to show their colours (Conner Rousseau)",
-    "angles": ["justice-fiscale"]
+    "angles": [
+      "justice-fiscale"
+    ]
   }
 ]
