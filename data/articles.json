@@ -7,10 +7,23 @@
     "type": "Dépêche",
     "titre": "Belgian government in crisis after budget talks collapse",
     "url": "https://www.thestar.com.my/news/world/2026/11/02/belgian-government-in-crisis-after-budget-talks-collapse",
-    "resume": "La dépêche de référence de l'agence britannique, reprise dans le monde entier : l'échec des négociations budgétaires plonge le gouvernement De Wever dans la crise.",
-    "citation": "",
+    "resume": "Le roi tente de désamorcer la crise après l'échec des négociations nocturnes. Le conflit porte sur environ 10 milliards d'euros entre coupes et impôts : N-VA et MR veulent réduire les dépenses, notamment de santé, leurs partenaires veulent taxer davantage la fortune. Sans accord, le pays fonctionnera sur des règles budgétaires provisoires.",
     "angles": [
       "budget"
+    ],
+    "cadrage": "Lecture financière : Reuters chiffre la tension sur la dette (taux à 10 ans passé de 3,48 % à 4,39 % en quatre mois, sous la France mais au-dessus de l'Allemagne) et range la Belgique parmi les pays européens très endettés et secoués par des manifestations, avec la France, l'Italie et l'Espagne.",
+    "ton": "Factuel, inquiétude mesurée.",
+    "citations": [
+      {
+        "texte": "the country can't afford a long political crisis",
+        "traduction": "le pays ne peut pas se permettre une longue crise politique",
+        "qui": "le Palais royal"
+      },
+      {
+        "texte": "A contribution from those with substantial financial means is legitimate",
+        "traduction": "Une contribution de ceux qui disposent de moyens financiers importants est légitime",
+        "qui": "Maxime Prévot"
+      }
     ]
   },
   {
@@ -21,11 +34,24 @@
     "type": "Article",
     "titre": "Belgium's PM Bart De Wever to offer resignation to king after overnight budget talks fail",
     "url": "https://www.euronews.com/2026/11/02/belgiums-pm-bart-de-wever-to-offer-resignation-to-king-after-overnight-budget-talks-fail",
-    "resume": "Après une nuit de négociations infructueuses, De Wever présente la démission de son gouvernement au roi. Le désaccord porte sur 10 milliards d'euros d'économies, le centre-gauche réclamant davantage d'impôts sur les hauts revenus.",
-    "citation": "Prime Minister De Wever is failing to get his government on the same page (Matti Vandemaele, Groen)",
+    "resume": "De Wever présente la démission du gouvernement après une nuit de négociations. Le roi prend la décision en délibéré et consulte les présidents de parti. Il faut 10 milliards d'économies pour respecter les règles de l'UE : déficit de 5 % pour un plafond de 3 %, dette de plus de 110 % pour 60 %.",
     "angles": [
       "budget",
       "justice-fiscale"
+    ],
+    "cadrage": "Les règles européennes servent d'étalon pour mesurer l'écart belge. Une large place est laissée aux critiques contre De Wever (l'opposition écologiste parle du « Premier ministre de l'immobilisme ») et la crise est présentée comme la répétition de celle de novembre 2025 : une instabilité chronique.",
+    "ton": "Sobre, style alerte d'agence, mais citations dures envers le Premier ministre.",
+    "citations": [
+      {
+        "texte": "the prime minister of standstill",
+        "traduction": "le Premier ministre de l'immobilisme",
+        "qui": "Groen (opposition)"
+      },
+      {
+        "texte": "Prime Minister De Wever is failing to get his government on the same page",
+        "traduction": "Le Premier ministre De Wever n'arrive pas à mettre son gouvernement d'accord",
+        "qui": "Matti Vandemaele, Groen"
+      }
     ]
   },
   {
@@ -37,11 +63,11 @@
     "titre": "Belgio, il premier De Wever offre le dimissioni a re Filippo dopo i colloqui di bilancio",
     "url": "https://it.euronews.com/2026/11/02/belgio-il-premier-de-wever-offre-le-dimissioni-a-re-filippo-del-belgio-dopo-i-colloqui-di-",
     "resume": "Version italienne d'Euronews : le Premier ministre offre sa démission au roi Philippe après l'échec des discussions budgétaires.",
-    "citation": "",
     "angles": [
       "budget",
       "monarchie"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-02",
@@ -52,10 +78,10 @@
     "titre": "El primer ministro belga De Wever ofrece su dimisión tras fracasar el presupuesto",
     "url": "https://es.euronews.com/2026/11/02/primer-ministro-belga-de-wever-ofrece-su-dimision-tras-fracasar-presupuesto",
     "resume": "Version espagnole d'Euronews : le Premier ministre belge offre sa démission après l'échec de l'accord budgétaire.",
-    "citation": "",
     "angles": [
       "budget"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-02",
@@ -65,10 +91,23 @@
     "type": "Article",
     "titre": "Politieke crisis in België: premier De Wever naar koning om ontslag kabinet aan te bieden",
     "url": "https://nos.nl/artikel/2637696-politieke-crisis-in-belgie-premier-de-wever-naar-koning-om-ontslag-kabinet-aan-te-bieden",
-    "resume": "Le service public néerlandais annonce la crise : De Wever se rend chez le roi pour présenter la démission de son gouvernement.",
-    "citation": "",
+    "resume": "Le service public néerlandais suit la journée en direct : De Wever va chez le roi après une nuit sans accord. Il faut 10 milliards sur trois ans pour la norme européenne ; la droite veut couper dans la santé, la gauche et le centre veulent des impôts. Le scénario le plus probable, selon les médias belges cités, est que le roi suspende sa décision.",
     "angles": [
       "monarchie"
+    ],
+    "cadrage": "La NOS raconte la Belgique avec les mots de la presse flamande (VRT, De Morgen, HLN), qu'elle cite abondamment : le lecteur néerlandais est supposé connaître De Wever et la N-VA. La Belgique y apparaît comme un pays en crise chronique (« une crise politique qui dure depuis un certain temps »), sans comparaison explicite avec les Pays-Bas.",
+    "ton": "Compte rendu sobre, avec une pointe d'ironie empruntée à la VRT.",
+    "citations": [
+      {
+        "texte": "een politieke crisis die al een tijdje duurt",
+        "traduction": "une crise politique qui dure depuis un certain temps",
+        "qui": "VRT, cité par la NOS"
+      },
+      {
+        "texte": "politieke sciencefiction",
+        "traduction": "de la science-fiction politique",
+        "qui": "Bart Verhulst, VRT, à propos d'une reconduction de la coalition"
+      }
     ]
   },
   {
@@ -80,11 +119,11 @@
     "titre": "Blocage budgétaire en Belgique : la démission du Premier ministre en suspens",
     "url": "https://www.france24.com/fr/info-en-continu/20261102-blocage-budg%C3%A9taire-en-belgique-la-d%C3%A9mission-du-premier-ministre-en-suspens-1",
     "resume": "La dépêche AFP : le roi ne tranche pas tout de suite sur la démission présentée par Bart De Wever.",
-    "citation": "",
     "angles": [
       "monarchie",
       "budget"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-02",
@@ -95,11 +134,11 @@
     "titre": "Belgian Premier Offers Resignation, Will Continue Budget Talks",
     "url": "https://www.bloomberg.com/news/articles/2026-11-02/belgian-premier-offers-resignation-will-continue-budget-talks",
     "resume": "L'agence financière américaine souligne que De Wever, tout en offrant sa démission, compte poursuivre les négociations. Article réservé aux abonnés.",
-    "citation": "",
     "angles": [
       "budget",
       "dette-marches"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-02",
@@ -110,11 +149,24 @@
     "auteur": "Eric Bonse",
     "titre": "Regierungskrise in Belgien: Premierminister De Wever bietet Rücktritt an",
     "url": "https://taz.de/Regierungskrise-in-Belgien/!6226833/",
-    "resume": "Le correspondant à Bruxelles replace la crise de la coalition Arizona dans le contexte des mobilisations sociales contre l'austérité, la gauche réclamant un changement de cap et plus de justice fiscale.",
-    "citation": "könne sich Belgien keine langwierige politische Krise leisten",
+    "resume": "De Wever « jette l'éponge » après l'échec de 10 milliards de coupes d'ici 2029. Vooruit veut faire payer les plus aisés, les libéraux refusent tout impôt. L'article rappelle des semaines de protestations de syndicats, d'étudiants et de lycéens, surtout à Bruxelles et en Wallonie, avec 40 000 manifestants début octobre et de nouvelles grèves en novembre.",
     "angles": [
       "contestation-sociale",
       "justice-fiscale"
+    ],
+    "cadrage": "Lecture de gauche et sociale : la crise est celle d'une politique d'austérité poussée par la Commission européenne, contestée par la rue. Le correspondant compare la convergence syndicats-étudiants à la France et l'inscrit dans une vague européenne de protestations sociales. Il reconnaît à De Wever une popularité liée à son refus de l'initiative allemande sur les avoirs russes gelés.",
+    "ton": "Informatif, sympathie nette pour les mouvements sociaux.",
+    "citations": [
+      {
+        "texte": "könne sich Belgien keine langwierige politische Krise leisten",
+        "traduction": "la Belgique ne peut pas se permettre une crise politique prolongée",
+        "qui": "le Palais royal"
+      },
+      {
+        "texte": "Ein Politikwechsel sei überfällig.",
+        "traduction": "Un changement de politique est urgent.",
+        "qui": "la gauche d'opposition"
+      }
     ]
   },
   {
@@ -127,10 +179,18 @@
     "titre": "Krise in Belgien: Streit um den Spar-Etat stürzt Belgien in die Krise",
     "url": "https://www.stuttgarter-zeitung.de/politik/krise-in-belgien-streit-um-den-spar-etat-stuerzt-belgien-in-die-krise-79638568.html",
     "resume": "Le différend sur un budget d'austérité d'environ 10 milliards d'euros d'ici 2029 fait chuter le gouvernement. Le journal insiste sur le rôle de médiateur du roi.",
-    "citation": "Der Monarch lehnt das Gesuch ab und wird nun selbst vermitteln.",
     "angles": [
       "monarchie",
       "budget"
+    ],
+    "cadrage": "Dépêche dpa : le titre dramatise (« fait plonger la Belgique dans la crise »), mais le récit met en scène un roi stabilisateur qui reprend la main. Seuls le chapô et la légende sont accessibles librement.",
+    "ton": "Sobre, titre dramatisant.",
+    "citations": [
+      {
+        "texte": "Der Monarch lehnt das Gesuch ab und wird nun selbst vermitteln.",
+        "traduction": "Le monarque rejette la demande et va lui-même jouer les médiateurs.",
+        "qui": "légende de la photo"
+      }
     ]
   },
   {
@@ -141,11 +201,24 @@
     "type": "Article",
     "titre": "Il governo belga vacilla sul bilancio e il re congela le dimissioni del premier De Wever",
     "url": "https://www.eunews.it/2026/11/02/il-governo-belga-vacilla-sul-bilancio-e-il-re-congela-le-dimissioni-del-premier-de-wever/",
-    "resume": "Le site spécialisé dans l'actualité européenne met en avant un déficit de 5 % du PIB et une dette de plus de 110 %, des chiffres qui concernent aussi les règles budgétaires de l'UE.",
-    "citation": "il Paese non può permettersi una crisi politica prolungata",
+    "resume": "Le roi tient la démission « en suspens ». La coalition Arizona n'arrive pas à adopter le budget 2027 ni le plan de 10 milliards d'ici 2029. Déficit de 5 %, dette de 735 milliards (plus de 110 % du PIB), procédure européenne pour déficit excessif jusqu'en 2029. Les syndicats appellent à une grève nationale le 23 novembre.",
     "angles": [
       "dette-marches",
       "monarchie"
+    ],
+    "cadrage": "Un article sur la discipline budgétaire européenne plus que sur la politique belge : tous les chiffres sont mis en regard des règles de l'UE. Eunews s'amuse de la Belgique « championne » de l'absence de gouvernement et glisse que l'Italie, elle, a vu ses mesures jugées efficaces par la Commission.",
+    "ton": "Informatif, touches d'ironie (le roi qui « croise les doigts »).",
+    "citations": [
+      {
+        "texte": "il Paese non può permettersi una crisi politica prolungata",
+        "traduction": "le pays ne peut pas se permettre une crise politique prolongée",
+        "qui": "le Palais royal"
+      },
+      {
+        "texte": "l'interesse generale e il senso del compromesso",
+        "traduction": "l'intérêt général et le sens du compromis",
+        "qui": "le Palais royal"
+      }
     ]
   },
   {
@@ -157,10 +230,16 @@
     "titre": "Belgium: Prime Minister De Wever tendered his resignation, King Philippe begins consultations",
     "url": "https://en.ilsole24ore.com/art/belgium-prime-minister-de-wever-tendered-his-resignation-king-philippe-begins-consultations-AJeg8k1B",
     "resume": "Le quotidien économique italien détaille l'échec sur le budget 2027 et l'objectif de 10 milliards d'économies, et souligne les divergences profondes entre la droite et la gauche de la coalition.",
-    "citation": "the country cannot afford a prolonged political crisis",
     "angles": [
       "budget",
       "monarchie"
+    ],
+    "cadrage": "Traduction automatique d'une dépêche, sans analyse : le quotidien économique retient la profondeur du clivage droite-gauche dans la coalition.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "the country cannot afford a prolonged political crisis"
+      }
     ]
   },
   {
@@ -172,10 +251,10 @@
     "titre": "Belgio, re Filippo congela le dimissioni di De Wever: via alle consultazioni",
     "url": "https://www.lapresse.it/esteri/2026/11/02/belgio-re-filippo-congela-le-dimissioni-di-de-wever-via-alle-consultazioni/",
     "resume": "L'agence italienne retient le geste du roi, qui gèle la démission et lance des consultations.",
-    "citation": "",
     "angles": [
       "monarchie"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-02",
@@ -186,11 +265,24 @@
     "auteur": "Simone Disegni",
     "titre": "Crisi di governo in Belgio, si dimette il premier De Wever. Lo scontro su tagli e la scelta dell'alleato di Meloni: cosa succede ora",
     "url": "https://www.open.online/2026/11/02/belgio-dimissioni-bart-de-wever-crisi-governo/",
-    "resume": "Le site italien explique les enjeux des coupes budgétaires et présente De Wever sous l'angle italien, comme un allié de Giorgia Meloni. Des élections anticipées restent possibles.",
-    "citation": "",
+    "resume": "De Wever, « allié de Meloni », remet sa démission sans un mot à la presse après une heure et demie au Palais. Le roi gèle la décision et choisira vendredi entre une nouvelle chance et des élections. Rappel : coalition formée après 234 jours, dette de plus de 110 % (la quatrième d'Europe), déficit de 5 %, procédure européenne et 10 milliards à trouver.",
     "angles": [
       "lecture-politique-etrangere",
       "budget"
+    ],
+    "cadrage": "L'accroche est italienne : De Wever est présenté d'abord comme l'allié de Giorgia Meloni, ce qui relie la crise belge à la politique intérieure italienne. Le corps du texte reste belge : un système où les grandes coalitions sont inévitables, et un roi qui tient le suspense.",
+    "ton": "Dramatisé (« getta la spugna », « vaso di Pandora »).",
+    "citations": [
+      {
+        "texte": "Il re si rammarica che non sia stato raggiunto alcun accordo su un bilancio credibile.",
+        "traduction": "Le roi regrette qu'aucun accord n'ait été trouvé sur un budget crédible.",
+        "qui": "le Palais royal"
+      },
+      {
+        "texte": "Se dovessi fare la lista di tutti i nodi del contendere, ci metterei un'eternità.",
+        "traduction": "Si je devais lister tous les points de désaccord, il me faudrait une éternité.",
+        "qui": "Maxime Prévot"
+      }
     ]
   },
   {
@@ -202,10 +294,10 @@
     "titre": "Si dimette il primo ministro del Belgio De Wever: crisi politica sulla legge di bilancio",
     "url": "https://www.quotidiano.net/esteri/si-dimette-primo-ministro-belgio-de-wever-crisi-politica-sulla-legge-di-bilancio--gwx69ja0",
     "resume": "Le portail des quotidiens du groupe Monrif (Il Giorno, La Nazione, Il Resto del Carlino) annonce la démission du Premier ministre sur la loi budgétaire.",
-    "citation": "",
     "angles": [
       "budget"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-02",
@@ -216,11 +308,11 @@
     "titre": "El rey de Bélgica aplaza la decisión sobre la dimisión del primer ministro mientras sondea a la coalición",
     "url": "https://www.democrata.es/internacional/el-rey-de-belgica-aplaza-la-decision-sobre-la-dimision-del-primer-ministro-mientras-sondea-a-la-coalicion/",
     "resume": "Le roi suspend sa décision jusqu'au vendredi. L'article rappelle une dette publique supérieure à 110 % du PIB.",
-    "citation": "",
     "angles": [
       "monarchie",
       "dette-marches"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-02",
@@ -231,11 +323,11 @@
     "titre": "Bart De Wever ofrece su dimisión al rey Felipe tras fracasar el acuerdo presupuestario en Bélgica",
     "url": "https://www.democrata.es/europa/bart-wever-presenta-su-dimision-fracasar-en-intento-aprobar-presupuestos-belgica/",
     "resume": "Le média politique madrilène relate l'offre de démission au roi après l'échec de l'accord budgétaire.",
-    "citation": "",
     "angles": [
       "budget",
       "monarchie"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-02",
@@ -246,9 +338,17 @@
     "titre": "El rei belga prova de contenir la crisi política per la dimissió del govern",
     "url": "https://www.vilaweb.cat/noticies/rei-belga-contenir-crisi-dimissio-govern/",
     "resume": "Le média catalan s'intéresse au roi qui tente de contenir la crise, après l'échec d'un budget prévoyant environ 10 milliards d'euros de coupes d'ici 2029.",
-    "citation": "",
     "angles": [
       "monarchie"
+    ],
+    "cadrage": "Dépêche Europa Press : le titre fait du roi l'acteur principal, qui « essaie de contenir » la crise. Rien sur la dimension nationale flamande, pourtant familière au lectorat catalan.",
+    "ton": "Sobre.",
+    "citations": [
+      {
+        "texte": "el país no es pot permetre una crisi política perllongada",
+        "traduction": "le pays ne peut pas se permettre une crise politique prolongée",
+        "qui": "le Palais royal"
+      }
     ]
   },
   {
@@ -261,9 +361,22 @@
     "titre": "Crise política na Bélgica em suspenso até sexta-feira",
     "url": "https://www.dn.pt/internacional/crise-poltica-na-blgica-em-suspenso-at-sexta-feira",
     "resume": "Le quotidien lisboète explique que la crise est suspendue jusqu'au vendredi 6 novembre, date à laquelle le roi doit revoir De Wever.",
-    "citation": "",
     "angles": [
       "monarchie"
+    ],
+    "cadrage": "Le roi est au centre, en garant de la stabilité. Le DN insiste sur l'inquiétude des marchés et relaie l'avertissement de Maxime Prévot : des réformes trop déséquilibrées pourraient provoquer en Belgique la « révolte » vue chez les voisins. Le journal présente aussi De Wever comme l'« animal politique flamand » qui bloque une aide financière à Kiev.",
+    "ton": "Sobre, sentiment d'urgence.",
+    "citations": [
+      {
+        "texte": "o país não pode permitir-se uma crise política prolongada",
+        "traduction": "le pays ne peut pas se permettre une crise politique prolongée",
+        "qui": "le Palais royal"
+      },
+      {
+        "texte": "Não é o momento para provocar uma crise política",
+        "traduction": "Ce n'est pas le moment de provoquer une crise politique",
+        "qui": "Pieter Timmermans, FEB"
+      }
     ]
   },
   {
@@ -275,10 +388,10 @@
     "titre": "Regeringskris i Belgien – kungen väntar med beslut",
     "url": "https://www.tv4.se/artikel/tt-261102-belgregering1-c0e9b065/regeringskris-i-belgien-kungen-vantar-med-beslut",
     "resume": "La dépêche de l'agence suédoise TT : crise gouvernementale en Belgique, le roi attend avant de décider.",
-    "citation": "",
     "angles": [
       "monarchie"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-02",
@@ -289,9 +402,17 @@
     "titre": "Eelarvekriis raputab Belgia valitsust",
     "url": "https://www.err.ee/1610183422/eelarvekriis-raputab-belgia-valitsust",
     "resume": "Le service public estonien, s'appuyant sur Politico, résume les tensions sur la fiscalité des plus riches et la réforme de la TVA.",
-    "citation": "Kuningas ei ole veel peaministri tagasiastumist vastu võtnud",
     "angles": [
       "justice-fiscale"
+    ],
+    "cadrage": "Reprise de Politico : une crise budgétaire nationale avec ses risques (élections, poussée des extrêmes) et le lien avec les règles européennes. Rien sur la Russie ou la défense, malgré le lectorat estonien.",
+    "ton": "Neutre.",
+    "citations": [
+      {
+        "texte": "Kuningas ei ole veel peaministri tagasiastumist vastu võtnud",
+        "traduction": "Le roi n'a pas encore accepté la démission du Premier ministre",
+        "qui": "ERR"
+      }
     ]
   },
   {
@@ -303,10 +424,23 @@
     "titre": "Criză politică în Belgia: Premierul și-a prezentat demisia. Regele se mai gândește",
     "url": "https://spotmedia.ro/stiri/eveniment/criza-politica-in-belgia-premierul-si-a-prezentat-demisia-regele-se-mai-gandeste",
     "resume": "Le site roumain décrit des divergences entre conservateurs, libéraux et gauche sur fond de dette très élevée, et évoque la possibilité d'élections anticipées.",
-    "citation": "Dacă ar fi să enumăr toate punctele litigioase, ar dura o veșnicie (Maxime Prévot)",
     "angles": [
       "monarchie",
       "dette-marches"
+    ],
+    "cadrage": "Crise nationale et européenne à la fois, autour du clivage entre une gauche favorable à l'impôt sur les hauts revenus et une droite qui veut couper. Le site rapproche la situation de la crise politique roumaine, sans développer.",
+    "ton": "Factuel, titre dramatique (« le roi réfléchit encore »).",
+    "citations": [
+      {
+        "texte": "Dacă ar fi să enumăr toate punctele litigioase, ar dura o veșnicie",
+        "traduction": "Si je devais énumérer tous les points litigieux, cela prendrait une éternité",
+        "qui": "Maxime Prévot"
+      },
+      {
+        "texte": "Premierul De Wever nu reușește să asigure o viziune comună în cadrul guvernului său",
+        "traduction": "Le Premier ministre n'arrive pas à garantir une vision commune dans son gouvernement",
+        "qui": "Matti Vandemaele, Groen"
+      }
     ]
   },
   {
@@ -318,10 +452,10 @@
     "titre": "Belgium faces government crisis after budget deadlock, PM De Wever to resign",
     "url": "https://en.protothema.gr/2026/11/02/belgium-faces-government-crisis-after-budget-deadlock-pm-de-wever-to-resign/",
     "resume": "L'édition anglaise du quotidien grec annonce la démission prochaine de De Wever après le blocage budgétaire.",
-    "citation": "",
     "angles": [
       "budget"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-02",
@@ -332,10 +466,18 @@
     "auteur": "Márton Losonczi",
     "titre": "Belgium PM De Wever Offers His Resignation",
     "url": "https://www.hungarianconservative.com/articles/current/belgium-pm-de-wever-offer-resignation/",
-    "resume": "La revue conservatrice hongroise, proche du gouvernement Orbán, évoque une crise qui pourrait mener à des élections anticipées.",
-    "citation": "",
+    "resume": "Écrit avant la visite au Palais, d'après Politico : De Wever va offrir sa démission faute d'accord sur 10 milliards. Vooruit veut taxer les hauts revenus, le MR refuse. Des élections anticipées profiteraient au Vlaams Belang et au PTB.",
     "angles": [
       "lecture-politique-etrangere"
+    ],
+    "cadrage": "De Wever apparaît comme le dirigeant soucieux des engagements européens et des marchés ; la gauche comme l'obstacle, le PTB étant classé à « l'extrême gauche ». Le texte ne parle pas de la Hongrie : le cadrage tient au choix des qualificatifs et au média, proche du gouvernement Orbán.",
+    "ton": "Sobre, orientation implicite contre la gauche.",
+    "citations": [
+      {
+        "texte": "far too many taxes on the table",
+        "traduction": "bien trop d'impôts sur la table",
+        "qui": "David Clarinval, MR"
+      }
     ]
   },
   {
@@ -346,13 +488,26 @@
     "type": "Article",
     "titre": "EU budget rules push Belgian government to brink of collapse",
     "url": "https://rt-english.com/news/648240-belgium-pm-submits-resignation/",
-    "resume": "Média d'État russe, interdit de diffusion dans l'UE. Il attribue la crise aux règles budgétaires européennes et à la hausse des dépenses militaires. Repris ici pour documenter le cadrage, pas comme source d'information.",
-    "citation": "",
+    "resume": "Démission présentée, roi en consultation. RT insiste sur la surveillance budgétaire de l'UE (déficit 5,2 %, dette 110 %) et sur la hausse des dépenses militaires, qui se ferait au détriment des retraites, des salaires et des services publics.",
     "angles": [
       "lecture-politique-etrangere",
       "dette-marches"
     ],
-    "note": "Média d'État"
+    "note": "Média d'État",
+    "cadrage": "Média d'État russe, interdit de diffusion dans l'UE. La crise est imputée à Bruxelles et au réarmement ; la « menace hybride » russe est mise entre guillemets et les survols de drones présentés comme infondés. De Wever est présenté favorablement pour son opposition à la saisie des avoirs russes, qu'il aurait comparée à un « acte de guerre ».",
+    "ton": "Polémique et orienté.",
+    "citations": [
+      {
+        "texte": "The EU has also relaxed its budget rules to give Belgium more room to spend on its armed forces.",
+        "traduction": "L'UE a aussi assoupli ses règles budgétaires pour laisser la Belgique dépenser plus pour son armée.",
+        "qui": "RT"
+      },
+      {
+        "texte": "confiscating the funds and handing them over to Ukraine would amount to an “act of war”",
+        "traduction": "confisquer les fonds et les remettre à l'Ukraine reviendrait à un « acte de guerre »",
+        "qui": "De Wever, cité par RT"
+      }
+    ]
   },
   {
     "date": "2026-11-02",
@@ -363,9 +518,15 @@
     "titre": "Belgian government on brink after budget talks collapse",
     "url": "https://www.scmp.com/news/world/europe/article/3373036/belgian-government-brink-after-budget-talks-collapse",
     "resume": "Le quotidien de Hong Kong reprend les agences : gouvernement au bord du gouffre, consultations royales à partir du mardi.",
-    "citation": "coalition parties failed to break months of deadlock over next year's budget",
     "angles": [
       "budget"
+    ],
+    "cadrage": "Reprise des agences AP et AFP : le quotidien de Hong Kong retient le risque d'effondrement du gouvernement et les consultations royales.",
+    "ton": "Factuel, titre dramatique (« au bord du gouffre »).",
+    "citations": [
+      {
+        "texte": "coalition parties failed to break months of deadlock over next year's budget"
+      }
     ]
   },
   {
@@ -378,10 +539,16 @@
     "titre": "Belgien droht in Budgetstreit Regierungskrise",
     "url": "https://orf.at/stories/3446819/",
     "resume": "Le service public autrichien, citant De Tijd, annonce dès le matin la démission probable de De Wever. Les partenaires du centre et de gauche réclament un impôt sur la fortune.",
-    "citation": "Der Monarch werde den Rücktritt jedoch wahrscheinlich nicht sofort annehmen",
     "angles": [
       "justice-fiscale",
       "monarchie"
+    ],
+    "cadrage": "Dès le matin, l'ORF s'appuie sur De Tijd pour annoncer la démission et prédire que le roi ne l'acceptera pas tout de suite. Les partenaires du centre et de gauche réclament un impôt sur la fortune.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Der Monarch werde den Rücktritt jedoch wahrscheinlich nicht sofort annehmen"
+      }
     ]
   },
   {
@@ -393,10 +560,10 @@
     "titre": "Belgique : le Premier ministre Bart De Wever remet sa démission au roi Philippe",
     "url": "https://fr.euronews.com/2026/11/02/belgique-le-premier-ministre-bart-de-wever-remet-sa-demission-au-roi-philippe",
     "resume": "Flash du matin : démission remise après les négociations nocturnes, consultations royales avant un nouveau rendez-vous vendredi.",
-    "citation": "",
     "angles": [
       "monarchie"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-02",
@@ -407,10 +574,10 @@
     "titre": "Budget crisis in Belgium: Bart De Wever tenders his resignation, the king holds off until Friday",
     "url": "https://www.letemps.ch/en/world/europe/budget-crisis-in-belgium-bart-de-wever-tenders-his-resignation-the-king-holds-off-until-friday",
     "resume": "Le quotidien genevois (édition anglaise) : démission présentée, le roi temporise jusqu'au vendredi.",
-    "citation": "",
     "angles": [
       "monarchie"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-02",
@@ -421,10 +588,10 @@
     "titre": "Belgian Prime Minister quits after Budget talks fail as King mulls whether to accept his resignation",
     "url": "https://dailypioneer.com/world/belgian-prime-minister-quits-after-budget-talks-fail-as-king-mulls-whether-to-accept-his-resignation",
     "resume": "La dépêche Associated Press, reprise par un quotidien de New Delhi : démission présentée, le roi réfléchit.",
-    "citation": "",
     "angles": [
       "monarchie"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-02",
@@ -435,10 +602,10 @@
     "titre": "Belgian prime minister quits after budget talks fail as king mulls whether to accept his resignation",
     "url": "https://www.washingtontimes.com/news/2026/nov/2/belgian-prime-minister-quits-budget-talks-fail-king-mulls-whether/",
     "resume": "La même dépêche AP, reprise par le quotidien conservateur de Washington.",
-    "citation": "",
     "angles": [
       "monarchie"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-02",
@@ -449,10 +616,10 @@
     "titre": "Belgian PM offers to quit over budget impasse",
     "url": "https://www.hurriyetdailynews.com/belgian-pm-offers-to-quit-over-budget-impasse-228931",
     "resume": "Le quotidien turc anglophone annonce l'offre de démission et le report de la décision royale au 6 novembre.",
-    "citation": "",
     "angles": [
       "monarchie"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-02",
@@ -463,10 +630,10 @@
     "titre": "Belçika'da bütçe krizi hükümeti sarstı: Başbakan istifasını sundu",
     "url": "https://www.cnbce.com/dunya/belcikada-butce-krizi-hukumeti-sarsti-basbakan-istifasini-sundu-h40804",
     "resume": "La chaîne économique turque : la crise budgétaire ébranle le gouvernement, le Premier ministre présente sa démission.",
-    "citation": "",
     "angles": [
       "budget"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-02",
@@ -477,10 +644,10 @@
     "titre": "Belgický premiér podal demisiu pre nezhody o rozpočte. Kráľ sa rozhoduje, či ju prijme",
     "url": "https://www.noviny.sk/zahranicie/1281154-belgicky-premier-podal-demisiu-pre-nezhody-o-rozpocte-kral-svoju-demisiu-zvazuje",
     "resume": "Le portail de la télévision Markíza reprend l'agence slovaque TASR : démission présentée, le roi décide s'il l'accepte.",
-    "citation": "",
     "angles": [
       "monarchie"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-02",
@@ -492,10 +659,10 @@
     "titre": "Belgian Prime Minister De Wever has resigned",
     "url": "https://news.liga.net/en/politics/news/belgian-prime-minister-de-wever-has-resigned",
     "resume": "Le site d'information ukrainien relaie la démission et les consultations royales à partir du 3 novembre.",
-    "citation": "",
     "angles": [
       "monarchie"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-02",
@@ -506,10 +673,33 @@
     "titre": "Premijer Belgije ponudio ostavku kralju, jer vlada nije postigla dogovor o budžetu",
     "url": "https://n1info.rs/premijer-belgije-ponudio-ostavku-kralju-jer-vlada-nije-postigla-dogovor-o-budzetu/",
     "resume": "La chaîne N1 reprend l'agence serbe Beta : le Premier ministre offre sa démission faute d'accord sur le budget 2027.",
-    "citation": "",
     "angles": [
       "budget",
       "monarchie"
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
+  },
+  {
+    "date": "2026-11-02",
+    "media": "Pester Lloyd",
+    "pays": "Hongrie",
+    "langue": "allemand",
+    "type": "Article",
+    "titre": "Belgien vor Regierungsbruch - De Wever bietet König Philippe seinen Rücktritt an",
+    "url": "https://www.pesterlloyd.net/belgien-vor-regierungsbruch-de-wever-bietet-koenig-philippe-seinen-ruecktritt-an/",
+    "resume": "Le journal germanophone de Budapest détaille un trou de 10 milliards dans le budget 2027 et un déficit de 5,2 % appelé à grimper. La coalition risque d'éclater et le roi consulte.",
+    "cadrage": "Une Belgique « au bord d'une crise d'État » et prise dans un « blocage structurel », siège de l'UE et de l'OTAN. Le journal craint une poussée des extrêmes en cas d'élections et critique l'incapacité des partis à réformer.",
+    "ton": "Analytique et inquiet.",
+    "citations": [
+      {
+        "texte": "noch viel zu viele Steuern auf dem Tisch",
+        "traduction": "encore bien trop d'impôts sur la table",
+        "qui": "David Clarinval, MR"
+      }
+    ],
+    "angles": [
+      "budget",
+      "dette-marches"
     ]
   },
   {
@@ -521,11 +711,11 @@
     "titre": "Belgian budget deadlock: PM offers to quit, king meets party leaders",
     "url": "https://newseu.cgtn.com/news/2026-11-03/Belgian-budget-deadlock-PM-offers-to-quit-king-meets-party-leaders-1RKFOTkRyZW/p.html",
     "resume": "La télévision d'État chinoise couvre les consultations du roi avec les présidents de partis.",
-    "citation": "",
     "angles": [
       "monarchie"
     ],
-    "note": "Média d'État"
+    "note": "Média d'État",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-03",
@@ -536,10 +726,10 @@
     "titre": "Belgian PM to quit as budget talks collapse",
     "url": "https://www.qatar-tribune.com/article/262246/world/belgian-pm-to-quit-as-budget-talks-collapse",
     "resume": "La dépêche de l'agence allemande dpa reprise à Doha : De Wever reste à la tête du gouvernement pendant que le roi consulte.",
-    "citation": "",
     "angles": [
       "monarchie"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-03",
@@ -550,11 +740,19 @@
     "auteur": "Lee Wan-ki",
     "titre": "Belgium Faces Government Collapse After Budget Talks Fail",
     "url": "https://en.sedaily.com/international/2026/11/03/belgium-faces-government-collapse-after-budget-talks-fail",
-    "resume": "Le quotidien économique coréen explique l'échec de la coalition « Arizona » sur le budget et la réduction du déficit.",
-    "citation": "",
+    "resume": "La coalition Arizona échoue sur le budget 2027 et le plan de réduction du déficit ; De Wever offre sa démission. N-VA et MR veulent couper (y compris dans la santé), d'autres veulent taxer les plus riches. Dette de 110,5 % du PIB, déficit de 5,2 %, quatrième dette de la zone euro.",
     "angles": [
       "budget",
       "dette-marches"
+    ],
+    "cadrage": "La crise belge est vue d'Asie comme un risque pour la zone euro, qui « pourrait se propager au-delà de la Belgique ». Le journal convertit les 10 milliards d'euros en wons et classe la dette belge derrière la Grèce, l'Italie et la France.",
+    "ton": "Factuel, titre alarmiste.",
+    "citations": [
+      {
+        "texte": "This is not the first time a budget fight has divided the coalition.",
+        "traduction": "Ce n'est pas la première fois qu'un conflit budgétaire divise la coalition.",
+        "qui": "Seoul Economic Daily"
+      }
     ]
   },
   {
@@ -567,9 +765,17 @@
     "titre": "Belgium's Budget Row Puts Government on Hold",
     "url": "https://www.riotimesonline.com/belgium-government-crisis-de-wever-resignation-explained-2026/",
     "resume": "Le site brésilien en anglais explique la crise aux lecteurs d'Amérique latine : une coalition divisée sur la répartition d'un effort d'environ 10 milliards d'euros.",
-    "citation": "",
     "angles": [
       "budget"
+    ],
+    "cadrage": "Un « explainer » pour lecteurs et investisseurs d'Amérique latine : la crise est européenne, mais elle compte par la confiance des marchés dans la dette de la zone euro. Le site sépare ce qui est confirmé de ce qui ne l'est pas et chiffre la dette (112,8 % du PIB prévu en 2027).",
+    "ton": "Pédagogique et sobre.",
+    "citations": [
+      {
+        "texte": "Friday is the next decision point, and what follows it is not yet known.",
+        "traduction": "Vendredi est la prochaine échéance, et la suite reste inconnue.",
+        "qui": "The Rio Times"
+      }
     ]
   },
   {
@@ -582,10 +788,10 @@
     "titre": "Belgiens König will Regierung retten",
     "url": "https://orf.at/stories/3447350/",
     "resume": "La veille de la décision royale : le roi n'a pas accepté la démission et cherche à sauver le gouvernement, autour d'un plan d'austérité d'environ 10 milliards d'ici 2029.",
-    "citation": "",
     "angles": [
       "monarchie"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-06",
@@ -596,10 +802,23 @@
     "titre": "Belgische koning accepteert ontslag regering niet, onderhandeling over begroting hervat",
     "url": "https://nos.nl/artikel/2638286-belgische-koning-accepteert-ontslag-regering-niet-onderhandeling-over-begroting-hervat",
     "resume": "Le roi refuse la démission et exige la reprise immédiate des discussions. Les partis divergent entre coupes dans la santé et hausses d'impôts.",
-    "citation": "Niet de koning, maar de kiezer moet het laatste woord krijgen (Barbara Pas, Vlaams Belang)",
     "angles": [
       "monarchie",
       "justice-fiscale"
+    ],
+    "cadrage": "Le roi est présenté en arbitre qui impose le dialogue, De Wever comme figure centrale de l'impasse. La NOS donne la parole au Vlaams Belang, qui conteste le rôle du roi, sans commenter.",
+    "ton": "Neutre, avec une note d'urgence.",
+    "citations": [
+      {
+        "texte": "zich geen langdurige politieke crisis veroorloven",
+        "traduction": "[le pays ne peut] pas se permettre une crise politique prolongée",
+        "qui": "le roi, selon la NOS"
+      },
+      {
+        "texte": "Niet de koning, maar de kiezer moet het laatste woord krijgen",
+        "traduction": "Ce n'est pas le roi mais l'électeur qui doit avoir le dernier mot",
+        "qui": "Barbara Pas, Vlaams Belang"
+      }
     ]
   },
   {
@@ -611,11 +830,24 @@
     "auteur": "Eric Bonse",
     "titre": "Regierungskrise in Belgien: Ein abgelehnter Rücktritt und ein ICE-Imitat",
     "url": "https://taz.de/Regierungskrise-in-Belgien/!6228207/",
-    "resume": "Le roi refuse la démission et donne jusqu'au 16 novembre. En parallèle, le journal relève l'adoption d'une loi autorisant des perquisitions chez les migrants déboutés, que des ONG comparent à l'ICE américain.",
-    "citation": "Die Regierungskrise in Belgien schwelt weiter.",
+    "resume": "Le roi refuse la démission et donne jusqu'au 16 novembre. Les libéraux, qui ont déjà fait tomber une hausse de TVA, refusent toute hausse d'impôt ; la FGTB menace d'une grève générale avec trois « lignes rouges ». En parallèle, le Parlement adopte une loi autorisant la police à perquisitionner chez des demandeurs d'asile déboutés, dénoncée sous le slogan « No ICE in Belgium ».",
     "angles": [
       "monarchie",
       "migration"
+    ],
+    "cadrage": "La Belgique, « parmi les pays les plus endettés de l'UE », sert d'avertissement pour l'Europe. Le correspondant soupçonne la démission d'avoir été une manœuvre tactique pour forcer la coalition, et désigne les libéraux comme principal obstacle. Le parallèle avec l'ICE américaine transpose en Belgique un débat migratoire très présent en Allemagne.",
+    "ton": "Critique envers la coalition, sources syndicales et associatives privilégiées.",
+    "citations": [
+      {
+        "texte": "De Wevers Rücktrittsantrag könnte letztlich nur ein taktisches Manöver gewesen sein.",
+        "traduction": "La démission de De Wever pourrait n'avoir été qu'une manœuvre tactique.",
+        "qui": "taz"
+      },
+      {
+        "texte": "Dem Land steht ein ungewöhnlich heißer Herbst bevor.",
+        "traduction": "Le pays s'apprête à vivre un automne exceptionnellement chaud.",
+        "qui": "taz"
+      }
     ]
   },
   {
@@ -627,10 +859,10 @@
     "titre": "Crise budgétaire en Belgique: sursis pour le Premier ministre, qui reprend les négociations",
     "url": "https://www.france24.com/fr/info-en-continu/20261106-crise-budg%C3%A9taire-en-belgique-sursis-pour-le-premier-ministre-qui-reprend-les-n%C3%A9gociations",
     "resume": "La dépêche AFP du jour où le roi refuse la démission : De Wever obtient un sursis et reprend les négociations.",
-    "citation": "",
     "angles": [
       "monarchie"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-06",
@@ -641,10 +873,10 @@
     "titre": "Belgique : le roi refuse la démission du Premier ministre et demande de reprendre les négociations",
     "url": "https://fr.euronews.com/2026/11/06/belgique-le-roi-refuse-la-demission-du-premier-ministre-et-demande-de-reprendre-les-negoci",
     "resume": "Le roi Philippe refuse la démission et renvoie la coalition à la table des négociations.",
-    "citation": "",
     "angles": [
       "monarchie"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-06",
@@ -656,9 +888,14 @@
     "titre": "Belgiens König Philippe lehnt Rücktritt von Bart De Wever ab und drängt auf neue Haushaltsgespräche",
     "url": "https://de.euronews.com/2026/11/06/belgiens-konig-philippe-lehnt-rucktritt-von-bart-de-wever-ab-und-drangt-auf-neue-haushalts",
     "resume": "Le roi refuse la démission et exige la reprise immédiate des négociations sur le budget 2027, avec un rapport attendu le 16 novembre.",
-    "citation": "Der Premierminister wird dem König am Montag, 16. November, Bericht erstatten.",
     "angles": [
       "monarchie"
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "citations": [
+      {
+        "texte": "Der Premierminister wird dem König am Montag, 16. November, Bericht erstatten."
+      }
     ]
   },
   {
@@ -670,7 +907,29 @@
     "titre": "King of the Belgians rejects Prime Minister Bart De Wever's resignation and asks him to resume budget negotiations",
     "url": "https://www.letemps.ch/en/world/europe/king-of-the-belgians-rejects-prime-minister-bart-de-wever-s-resignation-and-asks-him-to-resume-budget-negotiations",
     "resume": "Le quotidien genevois rapporte le refus royal et la reprise des négociations budgétaires.",
-    "citation": "",
+    "angles": [
+      "monarchie"
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
+  },
+  {
+    "date": "2026-11-06",
+    "media": "Nau.ch (Keystone-SDA)",
+    "pays": "Suisse",
+    "langue": "allemand",
+    "type": "Dépêche",
+    "titre": "Haushaltskrise: Belgiens Premier De Wever bleibt im Amt",
+    "url": "https://www.nau.ch/politik/international/haushaltskrise-belgiens-premier-de-wever-bleibt-im-amt-67199023",
+    "resume": "L'agence suisse annonce que De Wever reste en fonction : le roi refuse la démission après avoir vu les cinq présidents de parti, qui se disent prêts à des concessions. Rapport attendu le 16 novembre.",
+    "cadrage": "Une crise évitée de justesse grâce à l'arbitrage royal ; les désaccords de fond ne sont pas détaillés.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Premier De Wever sei daher nun aufgefordert, die Haushaltsverhandlungen unverzüglich wieder aufzunehmen.",
+        "traduction": "Le Premier ministre est invité à reprendre immédiatement les négociations budgétaires.",
+        "qui": "Palais royal, selon Keystone-SDA"
+      }
+    ],
     "angles": [
       "monarchie"
     ]
@@ -684,10 +943,23 @@
     "auteur": "Daniel Goffart",
     "titre": "Belgien: Wird das Land das Griechenland des Nordens?",
     "url": "https://www.wiwo.de/politik/europa/belgien-wird-das-land-das-griechenland-des-nordens/100267473.html",
-    "resume": "L'hebdomadaire économique allemand s'inquiète d'une dette de plus de 110 % du PIB et de la nervosité des marchés, et pose la question d'un scénario à la grecque.",
-    "citation": "Griechenland-ähnliches Chaos (Sammy Mahdi)",
+    "resume": "La coalition bloque sur les budgets 2026-2027 et le roi refuse « pour l'instant » la démission. Déficit de 5,2 % en 2025, dette de plus de 110 %, rendements des obligations en hausse : les marchés sont « nerveux ». L'hebdomadaire rappelle les plus de 500 jours sans gouvernement de plein exercice et le lien avec les 210 milliards d'avoirs russes gelés chez Euroclear.",
     "angles": [
       "dette-marches"
+    ],
+    "cadrage": "Le titre pose la question qui hante le lectorat allemand depuis 2010 : la Belgique sera-t-elle « la Grèce du Nord » ? Un petit État complexe, paralysé par ses clivages linguistiques, au cœur des institutions européennes. La faute est partagée entre la droite et Vooruit ; la France sert de voisin qui aggrave le risque.",
+    "ton": "Alarmiste mais chiffré, écrit pour des investisseurs.",
+    "citations": [
+      {
+        "texte": "Griechenland-ähnliches Chaos",
+        "traduction": "un chaos comparable à la Grèce",
+        "qui": "Sammy Mahdi, CD&V"
+      },
+      {
+        "texte": "auf einen glaubwürdigen Haushalt zu einigen",
+        "traduction": "s'accorder sur un budget crédible",
+        "qui": "appel du roi"
+      }
     ]
   },
   {
@@ -699,10 +971,52 @@
     "auteur": "Thomas Kolbe",
     "titre": "Staatsschuldenkrise im Anflug: Macht möglicherweise Belgien den Auftakt?",
     "url": "https://www.tichyseinblick.de/wirtschaft/staatsschuldenkrise-macht-belgien-auftakt/",
-    "resume": "Tribune du magazine conservateur-libéral : le blocage budgétaire et la hausse des taux pourraient faire de la Belgique le point de départ d'une crise de la dette dans la zone euro.",
-    "citation": "",
+    "resume": "Thomas Kolbe soutient que la Belgique pourrait être l'étincelle d'une crise de la dette de la zone euro, comme la Grèce. Il cite un taux à 10 ans passé d'environ 3,5 % à 4,25 %, l'une des pressions fiscales les plus fortes de l'OCDE, et dénonce NextGenerationEU comme une mutualisation déguisée de la dette.",
     "angles": [
       "dette-marches"
+    ],
+    "cadrage": "Lecture libérale-conservatrice : la cause est l'État-providence « débordant » et la fragmentation fédérale ; le vrai sujet est la responsabilité allemande dans une Union qui se transforme en union de la dette. Bruxelles, siège des institutions et d'Euroclear, est « le lieu du destin ». Le même texte paraît en anglais dans American Thinker.",
+    "ton": "Alarmiste et polémique (« Schwelbrände », « Lauffeuer »).",
+    "citations": [
+      {
+        "texte": "Die Kosten dieser Politik treten nun zutage.",
+        "traduction": "Les coûts de cette politique apparaissent désormais au grand jour.",
+        "qui": "Thomas Kolbe"
+      },
+      {
+        "texte": "Im Schatten der französischen Staatsschuldenkrise drohen andere Schwelbrände zum Lauffeuer zu werden.",
+        "traduction": "À l'ombre de la crise de la dette française, d'autres foyers menacent de tourner à l'incendie.",
+        "qui": "Thomas Kolbe"
+      }
+    ]
+  },
+  {
+    "date": "2026-11-12",
+    "media": "American Thinker",
+    "pays": "États-Unis",
+    "langue": "anglais",
+    "type": "Opinion",
+    "auteur": "Thomas Kolbe",
+    "titre": "Belgium: Europe's Debt Flashpoint",
+    "url": "https://www.americanthinker.com/articles/2026/11/belgium-europe-s-debt-flashpoint/",
+    "resume": "Version anglaise de la tribune parue dans Tichys Einblick : la Belgique, après la France, pourrait déclencher une crise de la dette de la zone euro. L'auteur accuse le partage du pouvoir fiscal entre Flandre, Wallonie et Bruxelles et, surtout, un État-providence surdimensionné.",
+    "cadrage": "Pour un lectorat conservateur américain, la Belgique illustre l'échec européen : une Union sans la solidarité d'une vraie fédération comme les États-Unis, un État social trop généreux et une bureaucratie bruxelloise. Ironie soulignée : les avoirs russes gelés dorment à Bruxelles.",
+    "ton": "Polémique, pessimiste, moralisateur.",
+    "citations": [
+      {
+        "texte": "Belgium appears -- as the home of the EU institutions -- like the fated place of the looming crisis.",
+        "traduction": "La Belgique, siège des institutions européennes, apparaît comme le lieu fatidique de la crise qui vient.",
+        "qui": "Thomas Kolbe"
+      },
+      {
+        "texte": "a postmodern illusion: that an oversized welfare state is indispensable",
+        "traduction": "une illusion postmoderne : croire qu'un État-providence surdimensionné est indispensable",
+        "qui": "Thomas Kolbe"
+      }
+    ],
+    "angles": [
+      "dette-marches",
+      "lecture-politique-etrangere"
     ]
   },
   {
@@ -714,11 +1028,19 @@
     "auteur": "Carl Deconinck",
     "titre": "Belgian Socialists block budget deal, De Wever sent back to the table",
     "url": "https://brusselssignal.eu/2026/11/belgian-socialists-block-budget-deal-de-wever-sent-back-to-the-table/",
-    "resume": "Média conservateur basé à Bruxelles. Vooruit bloque l'accord sur le budget 2027 ; De Wever retourne chez le roi sans solution et la Belgique s'oriente vers des douzièmes provisoires.",
-    "citation": "",
+    "resume": "Vooruit bloque l'accord sur le budget 2027. De Wever retourne chez le roi le 16 novembre et doit revenir le 23 ; la Belgique commencera l'année en douzièmes provisoires. Vooruit veut notamment réduire de moitié l'effort sur l'indexation des pensions. Le MR serait plus conciliant.",
     "angles": [
       "justice-fiscale",
       "budget"
+    ],
+    "cadrage": "Média conservateur basé à Bruxelles : Vooruit est « isolé » et porte l'essentiel de la responsabilité. De Wever apparaît en dirigeant de bonne volonté, « assez émotif » après la lecture à la télévision de messages critiques à son égard.",
+    "ton": "Factuel en surface, nettement critique envers la gauche flamande.",
+    "citations": [
+      {
+        "texte": "I am extremely disappointed that we were unable to convince our colleagues to make this agreement fairer.",
+        "traduction": "Je suis extrêmement déçu que nous n'ayons pas convaincu nos collègues de rendre cet accord plus juste.",
+        "qui": "Conner Rousseau"
+      }
     ]
   },
   {
@@ -730,11 +1052,12 @@
     "titre": "Belgique : sans accord budgétaire, le premier ministre, Bart De Wever, obtient un nouveau délai d'une semaine du roi",
     "url": "https://www.lemonde.fr/international/article/2026/11/16/belgique-sans-accord-budgetaire-le-premier-ministre-bart-de-wever-obtient-un-nouveau-delai-d-une-semaine-du-roi_6811864_3210.html",
     "resume": "Quatre des cinq partis de la coalition se sont entendus sur un effort de 10 milliards d'euros, mais Vooruit juge insuffisante la contribution des plus hauts revenus. Le roi accorde une semaine de plus au Premier ministre. Article réservé aux abonnés.",
-    "citation": "",
     "angles": [
       "justice-fiscale",
       "monarchie"
-    ]
+    ],
+    "cadrage": "Le journal retient le scénario « quatre contre un » : un compromis existe, sauf pour Vooruit, au nom de la justice fiscale. Article réservé aux abonnés, analyse limitée au titre et au chapô.",
+    "ton": "Factuel."
   },
   {
     "date": "2026-11-16",
@@ -746,10 +1069,18 @@
     "titre": "Belgian king asks PM to press on with budget talks amid coalition deadlock",
     "url": "https://english.news.cn/20261116/e502151cc86c4397af8c35d3ebadc60e/c.html",
     "resume": "L'agence officielle chinoise relate la demande du roi de poursuivre les négociations après le refus par Vooruit de la proposition à 10 milliards.",
-    "citation": "the willingness to find solutions remained intact",
     "angles": [
       "monarchie",
       "justice-fiscale"
+    ],
+    "cadrage": "Agence officielle chinoise : récit procédural centré sur le roi et la continuité des institutions. Le fond du débat (qui paie l'effort ?) tient en une phrase et le contexte politique belge est absent.",
+    "ton": "Sobre, valorise la stabilité.",
+    "citations": [
+      {
+        "texte": "the willingness to find solutions remained intact",
+        "traduction": "la volonté de trouver des solutions reste intacte",
+        "qui": "le Palais royal"
+      }
     ]
   },
   {
@@ -761,11 +1092,24 @@
     "auteur": "Christian Levaux",
     "titre": "Belgian PM De Wever sets December 31 deadline for budget talks",
     "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/23/belgian-pm-de-wever-sets-december-31-deadline-for-budget-talks",
-    "resume": "De Wever fixe l'échéance au 31 décembre. Vooruit réclame des impôts sur la fortune, sur fond de grève nationale contre l'austérité.",
-    "citation": "One coalition partner refuses to accept the proposed balance",
+    "resume": "De Wever fixe au 31 décembre la date limite. Vooruit refuse les coupes dans la santé et l'aide sociale sans hausse de la fiscalité du patrimoine. Le jour de l'annonce, environ 50 000 personnes selon la police défilent à Bruxelles pendant une grève nationale, et les taux d'emprunt belges montent.",
     "angles": [
       "justice-fiscale",
       "contestation-sociale"
+    ],
+    "cadrage": "Une crise existentielle sur trois fronts : la coalition, la rue et les marchés. Reuters donne aussi la parole à un manifestant.",
+    "ton": "Factuel, sentiment d'urgence.",
+    "citations": [
+      {
+        "texte": "One coalition partner refuses to accept the proposed balance",
+        "traduction": "Un partenaire de la coalition refuse l'équilibre proposé",
+        "qui": "le cabinet de De Wever"
+      },
+      {
+        "texte": "The burden is being placed on the population as a whole",
+        "traduction": "Le fardeau pèse sur l'ensemble de la population",
+        "qui": "Philippe Naime, enseignant, manifestant"
+      }
     ]
   },
   {
@@ -776,11 +1120,24 @@
     "type": "Article",
     "titre": "Premier België stelt deadline: vóór 2027 geen begroting is einde regering",
     "url": "https://nos.nl/artikel/2640698-premier-belgie-stelt-deadline-voor-2027-geen-begroting-is-einde-regering",
-    "resume": "Nouveau délai obtenu du roi : sans budget au début de 2027, De Wever quittera le pouvoir. Vooruit bloque toujours.",
-    "citation": "Het water staat voor vele mensen aan de lippen. (Paul Magnette, PS)",
+    "resume": "De Wever menace de partir si aucun budget n'est adopté avant 2027. Quatre partis sont d'accord, Vooruit bloque au nom du pouvoir d'achat et d'une taxe sur les millionnaires. La NOS décrit les fuites qui critiquent le leadership de De Wever, la grève nationale qui paralyse le pays et un « gouvernement zombie ». Trois issues : compromis, remplacement de Vooruit ou élections.",
     "angles": [
       "monarchie",
       "contestation-sociale"
+    ],
+    "cadrage": "Le pays voisin dont le système de coalition paraît familier, mais en plus chaotique : des querelles personnelles qui finissent par toucher la vie quotidienne (trains, déchets, vols annulés). La responsabilité est partagée entre De Wever et Vooruit, le roi reste l'arbitre de « l'intérêt général ».",
+    "ton": "Factuel mais mordant (« zombie-regering », « navrant »).",
+    "citations": [
+      {
+        "texte": "kan de regering de facto niet meer besturen en komt er daardoor een einde aan haar bestaan",
+        "traduction": "le gouvernement ne peut plus gouverner de facto et son existence prend fin",
+        "qui": "Bart De Wever"
+      },
+      {
+        "texte": "Het water staat voor vele mensen aan de lippen.",
+        "traduction": "Pour beaucoup de gens, l'eau monte jusqu'aux lèvres.",
+        "qui": "Paul Magnette, PS"
+      }
     ]
   },
   {
@@ -792,10 +1149,10 @@
     "titre": "Impasse budgétaire en Belgique: le Premier ministre se donne jusqu'à la fin de l'année",
     "url": "https://bourse.fortuneo.fr/actualites/impasse-budgetaire-en-belgique-le-premier-ministre-se-donne-jusqu-a-la-fin-de-l-annee-4359739",
     "resume": "La dépêche AFP, reprise par un site boursier français : De Wever se donne jusqu'au 31 décembre.",
-    "citation": "",
     "angles": [
       "budget"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-23",
@@ -807,10 +1164,10 @@
     "titre": "Belgian PM De Wever sets hard New Year ultimatum on deadlocked budget talks",
     "url": "https://brusselssignal.eu/2026/11/belgian-pm-de-wever-sets-hard-new-year-ultimatum-on-deadlocked-budget-talks/",
     "resume": "Ultimatum au 31 décembre pour un budget pluriannuel, après le rejet par Vooruit du dernier compromis au cabinet restreint.",
-    "citation": "",
     "angles": [
       "budget"
-    ]
+    ],
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre."
   },
   {
     "date": "2026-11-23",
@@ -820,11 +1177,19 @@
     "type": "Article",
     "titre": "Belgium at a standstill over the budget and paralysed by protests against austerity. The King: “Reach an agreement”",
     "url": "https://www.eunews.it/en/2026/11/23/belgium-at-a-standstill-over-the-budget-and-paralysed-by-protests-against-austerity-the-king-reach-an-agreement/",
-    "resume": "Entre 50 000 et 70 000 manifestants à Bruxelles contre l'austérité et des transports fortement perturbés, pendant que De Wever fixe l'échéance au 31 décembre.",
-    "citation": "We must keep up the pressure. (les syndicats)",
+    "resume": "Ultimatum au 31 décembre, roi qui appelle à un accord, et entre 50 000 et 70 000 manifestants à Bruxelles à l'appel des trois syndicats, lors d'environ la onzième grève nationale. Transports publics et trafic aérien fortement perturbés.",
     "angles": [
       "contestation-sociale",
       "monarchie"
+    ],
+    "cadrage": "Un double blocage, politique et social. Eunews relaie largement les revendications syndicales : une contribution des plus aisés, moins de coupes dans la santé et les retraites.",
+    "ton": "Factuel, titre dramatique (« à l'arrêt », « paralysée »).",
+    "citations": [
+      {
+        "texte": "We must keep up the pressure.",
+        "traduction": "Nous devons maintenir la pression.",
+        "qui": "les syndicats"
+      }
     ]
   },
   {
@@ -836,10 +1201,23 @@
     "auteur": "Carl Deconinck",
     "titre": "Flemish socialists hit back with counter-ultimatum in Belgian budget standoff",
     "url": "https://brusselssignal.eu/2026/11/flemish-socialists-hit-back-with-counter-ultimatum-in-belgian-budget-standoff/",
-    "resume": "Conner Rousseau répond par un contre-ultimatum : garanties sur l'indexation automatique et contribution des grandes fortunes. Les quatre autres partis critiquent la méthode, l'opposition réclame des élections.",
-    "citation": "We are now asking the four other parties to show their colours (Conner Rousseau)",
+    "resume": "Conner Rousseau pose ses conditions (indexation automatique, contribution des grandes fortunes) avant de revenir à la table. L'objectif est désormais de 13 milliards, contre 10 au départ. De Wever a fixé la fin d'année comme limite. Les partenaires critiquent la méthode et le Vlaams Belang réclame des élections.",
     "angles": [
       "justice-fiscale"
+    ],
+    "cadrage": "Vooruit est l'élément perturbateur qui « riposte » ; De Wever le garant de l'État. Les arguments de Rousseau sont toutefois rapportés sans être démentis.",
+    "ton": "Analyse engagée, légèrement sarcastique.",
+    "citations": [
+      {
+        "texte": "There is no point going around in circles for weeks.",
+        "traduction": "Ça ne sert à rien de tourner en rond pendant des semaines.",
+        "qui": "Conner Rousseau"
+      },
+      {
+        "texte": "If you want trust to grow, you should not give a press conference.",
+        "traduction": "Si vous voulez que la confiance grandisse, ne donnez pas de conférence de presse.",
+        "qui": "Sammy Mahdi"
+      }
     ]
   }
 ]

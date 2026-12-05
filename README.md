@@ -8,7 +8,7 @@ Site en ligne : https://ouaisfieu.github.io/revue/
 
 Un site statique, sans outil à installer :
 
-- `index.html` : la page
+- `index.html` : la page, avec la synthèse et l'analyse pays par pays (texte à modifier directement dans ce fichier)
 - `style.css` : la mise en forme
 - `app.js` : les filtres et l'affichage
 - `data/articles.json` : **la revue de presse** (une fiche par article)
@@ -31,16 +31,23 @@ Un site statique, sans outil à installer :
     "auteur": "Prénom Nom",
     "titre": "Titre original de l'article",
     "url": "https://...",
-    "resume": "Deux phrases en français, écrites par nous.",
-    "citation": "Une courte citation dans la langue d'origine",
+    "resume": "Ce que dit l'article, en quelques phrases.",
+    "cadrage": "Comment l'article présente la Belgique, à qui il attribue la faute, à quoi il la compare.",
+    "ton": "Factuel, critique, alarmiste, ironique…",
+    "citations": [
+      { "texte": "Citation courte dans la langue d'origine", "traduction": "Sa traduction en français", "qui": "Qui parle" }
+    ],
     "angles": ["monarchie", "dette-marches"]
   },
 ```
 
 - `date` au format AAAA-MM-JJ.
 - `type` : Dépêche, Article, Analyse, Opinion ou Éditorial.
-- `auteur`, `citation` et `note` sont facultatifs (`note` sert à signaler un « Média d'État »).
+- `auteur`, `ton`, `citations` et `note` sont facultatifs (`note` sert à signaler un « Média d'État »).
 - `angles` : un ou plusieurs identifiants de `data/angles.json` (monarchie, dette-marches, justice-fiscale, contestation-sociale, lecture-politique-etrangere, budget, migration).
+
+- Pour une dépêche d'agence reprise sans ajout, mettre dans `cadrage` : « Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre. »
+- Si le pays est nouveau, l'ajouter aussi dans la liste `REGIONS` en haut de `app.js`, sinon l'article sera classé dans « Autres ».
 
 4. Cliquer sur « Commit changes ». Le site se met à jour tout seul en une à deux minutes.
 

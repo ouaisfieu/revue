@@ -147,3 +147,23 @@ blockquote {
 code { background: var(--accent-doux); padding: 0 .3rem; border-radius: 3px; }
 
 .foot { max-width: 960px; margin: 0 auto; padding: 1.5rem 1.25rem 3rem; border-top: 1px solid var(--filet); font-size: .85rem; color: var(--gris); }
+
+/* --- Synthèse et pays par pays --- */
+.prose { max-width: 720px; margin: 0 auto; }
+.prose h3 { font-family: var(--serif); font-size: 1.35rem; margin: 2rem 0 .5rem; }
+.prose p, .prose li { font-size: 1.05rem; }
+.prose li { margin-bottom: .4rem; }
+.chapo { font-family: var(--serif); font-size: 1.25rem !important; line-height: 1.5; border-left: 4px solid var(--accent); padding-left: 1rem; }
+.region { border-top: 1px solid var(--filet); padding-top: .5rem; margin-top: 1.5rem; }
+.region-pied { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: .5rem; }
+
+/* --- Fiches --- */
+.analyse { background: var(--papier); border-radius: 6px; padding: .6rem .9rem; margin: .6rem 0; }
+.analyse p { margin: .3rem 0; font-size: .95rem; }
+.depeche { font-size: .85rem; color: var(--gris); font-style: italic; }
+.carte-depeche { opacity: .92; }
+blockquote p { margin: .1rem 0 !important; }
+blockquote .orig { font-style: italic; }
+blockquote .trad { font-family: var(--sans); font-style: normal; font-size: .95rem; }
+blockquote .qui { font-family: var(--sans); font-style: normal; font-size: .8rem; color: var(--gris); }
+.barre { display: inline-block; height: 8px; background: var(--accent); border-radius: 4px; vertical-align: middle; margin-right: .4rem; }
