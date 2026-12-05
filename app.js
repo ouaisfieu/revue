@@ -240,6 +240,10 @@ async function demarrer() {
   filtrer();
 }
 
-window.addEventListener("hashchange", montrerPanneau);
+window.addEventListener("hashchange", () => {
+  montrerPanneau();
+  window.scrollTo(0, 0);
+});
+window.addEventListener("load", () => window.scrollTo(0, 0));
 montrerPanneau();
 demarrer();

@@ -991,6 +991,30 @@
     ]
   },
   {
+    "date": "2026-11-07",
+    "media": "Xinhua (repris par The Star)",
+    "pays": "Chine",
+    "langue": "anglais",
+    "type": "Analyse",
+    "note": "Média d'État",
+    "titre": "World Insights: Belgian PM stays on after resignation rejected, budget deadlock persists",
+    "url": "https://www.thestar.com.my/news/world/2026/11/07/world-insights-belgian-pm-stays-on-after-resignation-rejected-budget-deadlock-persists",
+    "resume": "Analyse de l'agence chinoise : le roi refuse la démission, les cinq partis promettent des concessions mais restent divisés. Des analystes doutent que la Belgique tienne la cible de déficit européenne et De Wever admet que 2027 commencera sans budget. Syndicats et patronat s'inquiètent.",
+    "cadrage": "Plus fouillé que les dépêches habituelles de Xinhua : l'agence s'appuie sur des experts belges (CRISP, ING, FEB) et sur les syndicats, et reste pessimiste sur un compromis, sans prendre parti.",
+    "ton": "Analytique, plutôt pessimiste.",
+    "citations": [
+      {
+        "texte": "Success remains possible, but so does failure.",
+        "traduction": "Le succès reste possible, mais l'échec aussi.",
+        "qui": "Jean Faniel, directeur du CRISP"
+      }
+    ],
+    "angles": [
+      "budget",
+      "dette-marches"
+    ]
+  },
+  {
     "date": "2026-11-09",
     "media": "Tichys Einblick",
     "pays": "Allemagne",
@@ -1016,6 +1040,30 @@
         "traduction": "À l'ombre de la crise de la dette française, d'autres foyers menacent de tourner à l'incendie.",
         "qui": "Thomas Kolbe"
       }
+    ]
+  },
+  {
+    "date": "2026-11-09",
+    "media": "EUobserver (podcast Briefed)",
+    "pays": "UE (média basé à Bruxelles)",
+    "langue": "anglais",
+    "type": "Analyse",
+    "auteur": "Léa Marchal",
+    "titre": "Listen: What does Belgium's budget deadlock mean for the country?",
+    "url": "https://euobserver.com/247741/listen-what-does-belgiums-budget-deadlock-mean-for-the-country/",
+    "resume": "Podcast pédagogique du média européen : cinq partis, de la droite nationaliste à la gauche socialiste, doivent trouver 10 milliards pour respecter les règles budgétaires européennes avec une marge de sécurité. Les lignes rouges portent sur la santé et la TVA. Faute d'accord, les « douzièmes provisoires » reconduisent le budget 2026 mois par mois, gèlent tout nouveau projet et laissent filer le déficit.",
+    "cadrage": "Une crise belge expliquée à un public européen par ses conséquences concrètes et par la contrainte des règles de l'UE.",
+    "ton": "Pédagogique, sans prise de position.",
+    "citations": [
+      {
+        "texte": "The king refused and told him to find a deal.",
+        "traduction": "Le roi a refusé et lui a demandé de trouver un accord.",
+        "qui": "Léa Marchal"
+      }
+    ],
+    "angles": [
+      "budget",
+      "monarchie"
     ]
   },
   {
