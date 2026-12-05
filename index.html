@@ -13,6 +13,7 @@
     <h1>La Belgique vue d'ailleurs</h1>
     <p class="lede">Comment la presse étrangère raconte la crise du gouvernement De Wever, depuis l'échec du budget 2027 en novembre 2026.</p>
     <p class="stats" id="stats"></p>
+    <p class="maj-badge" id="maj-badge"></p>
     <nav class="tabs" aria-label="Sections">
       <a href="#synthese" class="tab">Synthèse</a>
       <a href="#regions" class="tab">Pays par pays</a>
@@ -25,8 +26,9 @@
   <main>
     <!-- ============ SYNTHÈSE ============ -->
     <section id="synthese" class="panel prose">
+      <div class="etat"><p class="kicker">Où en est la crise ?</p><p id="etat"></p></div>
       <h2>Ce que l'étranger retient de la crise belge</h2>
-      <p class="chapo">Une soixantaine d'articles parus dans une trentaine de pays racontent une crise un peu différente de celle que suivent les Belges. À l'étranger, on parle moins de Vooruit, des fuites ou de l'indexation que du roi, de la dette et de l'avenir de la zone euro. Et chacun projette sur la Belgique ses propres débats.</p>
+      <p class="chapo">Plus de soixante articles parus dans une trentaine de pays racontent une crise un peu différente de celle que suivent les Belges. À l'étranger, on parle moins de Vooruit, des fuites ou de l'indexation que du roi, de la dette et de l'avenir de la zone euro. Et chacun projette sur la Belgique ses propres débats.</p>
 
       <h3>1. Le roi, personnage principal</h3>
       <p>Hors de Belgique, le geste qui fait les titres n'est pas la démission de Bart De Wever : c'est le roi qui la « gèle ». « <em>El rey de Bélgica aplaza la decisión</em> » (le roi de Belgique reporte sa décision) à Madrid, « <em>Kungen väntar med beslut</em> » (le roi attend avant de décider) en Suède, « <em>Re Filippo congela le dimissioni</em> » (le roi Philippe gèle la démission) en Italie, « <em>Kráľ sa rozhoduje</em> » (le roi décide) en Slovaquie, « <em>Regele se mai gândește</em> » (le roi réfléchit encore) en Roumanie. Pour des lecteurs de républiques ou de monarchies purement protocolaires, voir un souverain consulter les partis et fixer des échéances est une curiosité en soi.</p>
@@ -63,7 +65,7 @@
       <p>À l'inverse, ce qui occupe la presse belge passe largement inaperçu à l'étranger : les fuites et les querelles de personnes (seules la NOS et <em>Brussels Signal</em> en parlent), le détail des mesures sur l'indexation ou les pensions, le jeu des présidents de parti.</p>
 
       <h3>Une attention qui retombe vite</h3>
-      <p>Sur les 60 articles recensés, <strong>36 datent du seul 2 novembre</strong>, jour de l'offre de démission. L'intérêt étranger chute ensuite : quelques articles quand le roi refuse la démission (6 novembre), lors de l'ultimatum du 23 novembre, et presque rien depuis. Le conclave annoncé le 3 décembre n'a, à ce jour, presque pas été couvert hors de Belgique. Une chute du gouvernement relancerait sans doute la couverture.</p>
+      <p>Sur les 63 articles recensés, <strong>36 datent du seul 2 novembre</strong>, jour de l'offre de démission. L'intérêt étranger chute ensuite : quelques articles quand le roi refuse la démission (6 novembre), lors de l'ultimatum du 23 novembre et du contre-ultimatum de Vooruit (25 novembre), puis presque plus rien. <strong>Du 26 novembre au 5 décembre, nous n'avons trouvé qu'un seul article étranger</strong> : celui du magazine italophone néerlandais <em>31mag</em> sur la participation de Vooruit au conclave. Ni les agences internationales ni les grands journaux étrangers n'ont, à ce jour, couvert l'annonce du conclave du 7 décembre. Pour l'étranger, la crise belge est redevenue une affaire intérieure, jusqu'au prochain coup de théâtre : un accord ou la chute du gouvernement relancerait sans doute la couverture.</p>
       <p class="petit">Près de la moitié du corpus est faite de dépêches (Reuters, AFP, AP, dpa, Europa Press, TT, TASR, Beta) reprises sans ajout : leur cadrage tient au choix du titre. L'analyse ci-dessus s'appuie surtout sur les articles signés, relus en entier quand ils étaient accessibles.</p>
     </section>
 
@@ -74,7 +76,7 @@
 
       <div class="region" data-region="Pays-Bas">
         <h3>Pays-Bas : le voisin qui lit avec des yeux flamands</h3>
-        <p>La NOS, service public néerlandais, est le média étranger qui suit la crise de plus près, au rythme des étapes clés. Elle cite abondamment la VRT, <em>De Morgen</em> et <em>Het Laatste Nieuws</em>, et suppose que son lecteur connaît De Wever et la N-VA. Le ton est sobre mais mordant : une crise « qui dure depuis un certain temps », un « gouvernement zombie », et les conséquences concrètes de la grève (trains, déchets, vols annulés). La responsabilité est partagée entre De Wever et Vooruit. Aucune comparaison explicite avec les Pays-Bas, pourtant habitués eux aussi aux longues négociations de coalition.</p>
+        <p>La NOS, service public néerlandais, est le média étranger qui suit la crise de plus près, au rythme des étapes clés. Elle cite abondamment la VRT, <em>De Morgen</em> et <em>Het Laatste Nieuws</em>, et suppose que son lecteur connaît De Wever et la N-VA. Le ton est sobre mais mordant : une crise « qui dure depuis un certain temps », un « gouvernement zombie », et les conséquences concrètes de la grève (trains, déchets, vols annulés). La responsabilité est partagée entre De Wever et Vooruit. Aucune comparaison explicite avec les Pays-Bas, pourtant habitués eux aussi aux longues négociations de coalition. Début décembre, c'est le magazine italophone <em>31mag</em>, publié aux Pays-Bas, qui est l'un des seuls médias étrangers à suivre l'annonce du conclave.</p>
       </div>
 
       <div class="region" data-region="Allemagne, Autriche, Suisse">

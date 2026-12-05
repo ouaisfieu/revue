@@ -935,6 +935,34 @@
     ]
   },
   {
+    "date": "2026-11-06",
+    "media": "Euronews",
+    "pays": "Europe",
+    "langue": "anglais",
+    "type": "Article",
+    "titre": "Belgian King refuses PM Bart De Wever's resignation and asks him to restart budget talks",
+    "url": "https://www.euronews.com/2026/11/06/belgian-king-refuses-pm-bart-de-wevers-resignation-and-asks-him-to-restart-budget-talks",
+    "resume": "Version anglaise d'Euronews : le roi refuse la démission et renvoie le Premier ministre aux négociations.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "angles": [
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-11-06",
+    "media": "Euronews (espagnol)",
+    "pays": "Europe",
+    "langue": "espagnol",
+    "type": "Article",
+    "titre": "El rey de Bélgica rechaza la dimisión de Bart De Wever y pide retomar el diálogo presupuestario",
+    "url": "https://es.euronews.com/2026/11/06/rey-belgica-rechaza-dimision-bart-wever-pide-retomar-dialogo-presupuestario",
+    "resume": "Version espagnole d'Euronews : le roi rejette la démission et demande la reprise du dialogue budgétaire.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "angles": [
+      "monarchie"
+    ]
+  },
+  {
     "date": "2026-11-07",
     "media": "WirtschaftsWoche",
     "pays": "Allemagne",
@@ -1218,6 +1246,28 @@
         "traduction": "Si vous voulez que la confiance grandisse, ne donnez pas de conférence de presse.",
         "qui": "Sammy Mahdi"
       }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "media": "31mag",
+    "pays": "Pays-Bas",
+    "langue": "italien",
+    "type": "Article",
+    "titre": "Dibattito sul bilancio in Belgio, Vooruit disponibile a tornare a trattare",
+    "url": "https://www.31mag.nl/dibattito-sul-bilancio-in-belgio-vooruit-disponibile-a-tornare-a-trattare/",
+    "resume": "Le magazine en italien des Pays-Bas et du Benelux annonce que Vooruit, après avoir hésité, participera au conclave voulu par De Wever. Bruno Tobback pose ses conditions : tout nouvel effort fiscal doit être équilibré et toucher aussi les grandes fortunes. Il exclut un « gouvernement Michel avec les socialistes », c'est-à-dire une coalition où Vooruit pèserait aussi peu que les libéraux francophones sous Charles Michel.",
+    "cadrage": "L'un des seuls médias étrangers à couvrir l'annonce du conclave. Le récit suit les positions de Vooruit, sans dramatisation ni comparaison.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Si finirebbe per avere un governo Michel con i socialisti, e questo non accadrà",
+        "traduction": "On finirait par avoir un gouvernement Michel avec les socialistes, et cela n'arrivera pas.",
+        "qui": "Bruno Tobback, Vooruit"
+      }
+    ],
+    "angles": [
+      "justice-fiscale"
     ]
   }
 ]

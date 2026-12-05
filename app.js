@@ -190,6 +190,8 @@ function afficherStats() {
   $("#stats").textContent = `${etat.articles.length} articles · ${medias} médias · ${pays} pays ou zones · ${langues} langues`;
   const maj = etat.articles.map((a) => a.date).sort().pop();
   $("#maj").textContent = maj ? dateFr(maj) : "";
+  if (etat.meta?.mise_a_jour) $("#maj-badge").textContent = `Mis à jour le ${dateFr(etat.meta.mise_a_jour)}`;
+  if (etat.meta?.etat) $("#etat").textContent = etat.meta.etat;
 }
 
 function montrerPanneau() {
@@ -201,10 +203,12 @@ function montrerPanneau() {
 
 async function demarrer() {
   try {
-    const [articles, angles, chrono] = await Promise.all(
-      ["data/articles.json", "data/angles.json", "data/chronologie.json"].map((f) => fetch(f).then((r) => r.json()))
+    const [articles, angles, chrono, meta] = await Promise.all(
+      ["data/articles.json", "data/angles.json", "data/chronologie.json", "data/meta.json"].map((f) =>
+        fetch(f, { cache: "no-cache" }).then((r) => r.json())
+      )
     );
-    Object.assign(etat, { articles, angles, chrono });
+    Object.assign(etat, { articles, angles, chrono, meta });
   } catch (e) {
     $("#liste").innerHTML = `<p class="vide">Impossible de charger les données. Si vous ouvrez le fichier directement sur votre ordinateur, passez plutôt par le site en ligne.</p>`;
     console.error(e);
