@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La Belgique vue d'ailleurs · Revue de presse internationale de la crise politique belge</title>
+  <meta name="description" content="Revue de presse internationale : ce que la presse étrangère dit de la crise politique belge de 2026.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="masthead">
+    <p class="kicker">Revue de presse internationale</p>
+    <h1>La Belgique vue d'ailleurs</h1>
+    <p class="lede">Ce que la presse étrangère dit de la crise du gouvernement De Wever, depuis l'échec du budget 2027 en novembre 2026.</p>
+    <p class="stats" id="stats"></p>
+    <nav class="tabs" aria-label="Sections">
+      <a href="#revue" class="tab">La revue</a>
+      <a href="#angles" class="tab">Les grands angles</a>
+      <a href="#chronologie" class="tab">Chronologie</a>
+      <a href="#apropos" class="tab">À propos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="revue" class="panel">
+      <form class="filters" id="filters" onsubmit="return false">
+        <input type="search" id="q" placeholder="Rechercher (média, mot, citation…)" aria-label="Rechercher">
+        <select id="f-pays" aria-label="Pays"><option value="">Tous les pays</option></select>
+        <select id="f-langue" aria-label="Langue"><option value="">Toutes les langues</option></select>
+        <select id="f-type" aria-label="Type"><option value="">Tous les types</option></select>
+        <select id="f-angle" aria-label="Angle"><option value="">Tous les angles</option></select>
+        <select id="f-tri" aria-label="Tri">
+          <option value="desc">Plus récents d'abord</option>
+          <option value="asc">Plus anciens d'abord</option>
+        </select>
+      </form>
+      <p class="count" id="count"></p>
+      <div id="liste"></div>
+    </section>
+
+    <section id="angles" class="panel">
+      <h2>Les grands angles</h2>
+      <p class="intro">Comment les rédactions étrangères racontent la crise. Cliquez sur un angle pour voir les articles correspondants.</p>
+      <div id="angles-liste" class="angles"></div>
+    </section>
+
+    <section id="chronologie" class="panel">
+      <h2>Chronologie de la crise</h2>
+      <ol id="chrono" class="chrono"></ol>
+    </section>
+
+    <section id="apropos" class="panel">
+      <h2>À propos</h2>
+      <p>Cette revue rassemble des articles publiés <strong>hors de Belgique</strong> (ou par des médias internationaux) sur la crise politique belge. Chaque fiche donne le titre original, le média, la date, un lien vers l'article et un résumé en français rédigé pour ce site. Les citations sont courtes et dans la langue d'origine.</p>
+      <p><strong>Exhaustivité.</strong> L'objectif est de couvrir le plus largement possible, mais certains articles sont derrière un paywall ou échappent aux moteurs de recherche. Une fiche manque ? Elle peut être ajoutée dans le fichier <code>data/articles.json</code> du dépôt.</p>
+      <p><strong>Médias d'État.</strong> Les médias d'État (Russie, Chine) sont signalés comme tels. Ils figurent ici pour documenter le cadrage qu'ils proposent, pas comme sources d'information.</p>
+      <p><strong>Dernière mise à jour :</strong> <span id="maj"></span></p>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>Résumés rédigés pour ce site. Les titres et citations appartiennent à leurs auteurs et éditeurs. <a href="https://github.com/ouaisfieu/revue">Code source</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+[
+  {
+    "id": "monarchie",
+    "nom": "Le roi arbitre",
+    "texte": "C'est l'angle qui fascine le plus à l'étranger : un monarque qui « gèle » une démission, consulte les partis et fixe des échéances. La presse espagnole, portugaise, catalane, suédoise et allemande titre souvent sur le roi plutôt que sur le Premier ministre."
+  },
+  {
+    "id": "dette-marches",
+    "nom": "Dette, marchés et « Grèce du Nord »",
+    "texte": "La presse économique, surtout allemande et italienne, lit la crise à travers une dette supérieure à 110 % du PIB et un déficit proche de 5 %, jusqu'à évoquer un scénario à la grecque ou le début d'une crise de la dette dans la zone euro."
+  },
+  {
+    "id": "justice-fiscale",
+    "nom": "Qui doit payer ?",
+    "texte": "Le cœur du blocage pour les médias européens : 10 milliards d'économies, une droite (N-VA, MR) hostile aux impôts et un centre-gauche (Vooruit, CD&V, Les Engagés) qui réclame un effort des « épaules les plus larges », l'indexation des salaires et une contribution des millionnaires."
+  },
+  {
+    "id": "contestation-sociale",
+    "nom": "Grèves et contestation",
+    "texte": "La gauche européenne (taz) et les agences (Reuters) rappellent que la crise se joue sur fond de grèves nationales et de mobilisations contre l'austérité."
+  },
+  {
+    "id": "lecture-politique-etrangere",
+    "nom": "Lectures intéressées",
+    "texte": "Certains médias projettent leurs propres débats sur la Belgique : De Wever vu comme allié de Meloni en Italie, crise attribuée aux règles budgétaires de l'UE et aux dépenses militaires par les médias d'État russes, attention des médias proches du gouvernement hongrois."
+  },
+  {
+    "id": "budget",
+    "nom": "Le récit factuel",
+    "texte": "La majorité des articles reprennent les agences (Reuters, AFP, AP, Europa Press, TT) et racontent les faits : l'échec du budget 2027, l'offre de démission, les délais successifs."
+  },
+  {
+    "id": "migration",
+    "nom": "Ce qui se passe en parallèle",
+    "texte": "Quelques médias relèvent que la vie législative continue pendant la crise, par exemple l'adoption d'une loi sur les perquisitions chez les migrants déboutés."
+  }
+]
