@@ -1160,6 +1160,22 @@
     ]
   },
   {
+    "date": "2026-11-16",
+    "media": "Euronews (italien)",
+    "pays": "Europe",
+    "langue": "italien",
+    "type": "Dépêche",
+    "auteur": "Nathan Rennolds",
+    "titre": "Belgio, il re Filippo concede più tempo al premier De Wever per approvare il bilancio",
+    "url": "https://it.euronews.com/2026/11/16/belgio-il-re-filippo-concede-piu-tempo-al-premier-de-wever-per-approvare-il-bilancio",
+    "resume": "Le roi accorde plus de temps à De Wever, qui doit revenir le 23 novembre. Quatre partis sur cinq sont d'accord sur les grandes lignes ; Vooruit veut que les plus hauts revenus contribuent davantage.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "angles": [
+      "monarchie",
+      "justice-fiscale"
+    ]
+  },
+  {
     "date": "2026-11-23",
     "media": "Reuters (repris par Internazionale)",
     "pays": "International",
@@ -1315,6 +1331,30 @@
       }
     ],
     "angles": [
+      "justice-fiscale"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "media": "Reuters (repris par WHTC)",
+    "pays": "International",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "auteur": "Inti Landauro",
+    "titre": "Belgium's PM calls coalition budget talks for Monday",
+    "url": "https://whtc.com/2026/12/05/belgiums-pm-calls-coalition-budget-talks-for-monday/",
+    "resume": "De Wever convoque ses partenaires lundi à 14 h pour éviter la chute du gouvernement, avec une séance qui pourrait durer jusqu'au compromis. Il veut 10 milliards d'économies, Vooruit réclame plus d'impôts sur la fortune pour limiter les coupes dans la santé et l'aide sociale. Rappel : déficit prévu à 5,2 % cette année selon la Commission, l'un des plus élevés de la zone euro.",
+    "cadrage": "Retour de Reuters après dix jours de silence étranger : un récit procédural, sans dramatisation et, cette fois, sans chiffres de marché. La Belgique reste présentée par son déficit, parmi les plus élevés de la zone euro.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "make every effort to avoid a crisis",
+        "traduction": "faire tous les efforts pour éviter une crise",
+        "qui": "appel du roi, rappelé par Reuters"
+      }
+    ],
+    "angles": [
+      "budget",
       "justice-fiscale"
     ]
   }
