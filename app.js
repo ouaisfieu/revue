@@ -21,6 +21,7 @@ const REGIONS = {
   "Roumanie": "Europe centrale, orientale et Balkans",
   "Serbie": "Europe centrale, orientale et Balkans",
   "Hongrie": "Europe centrale, orientale et Balkans",
+  "Pologne": "Europe centrale, orientale et Balkans",
   "Ukraine": "Europe centrale, orientale et Balkans",
   "Grèce": "Europe centrale, orientale et Balkans",
   "Suède": "Pays nordiques et baltes",
@@ -37,6 +38,9 @@ const REGIONS = {
   "Inde": "Asie, Moyen-Orient, Amériques",
   "Qatar": "Asie, Moyen-Orient, Amériques",
   "Brésil": "Asie, Moyen-Orient, Amériques",
+  "Mexique": "Asie, Moyen-Orient, Amériques",
+  "Bangladesh": "Asie, Moyen-Orient, Amériques",
+  "Azerbaïdjan": "Asie, Moyen-Orient, Amériques",
 };
 const region = (a) => REGIONS[a.pays] || "Autres";
 
@@ -190,7 +194,6 @@ function afficherStats() {
   $("#stats").textContent = `${etat.articles.length} articles · ${medias} médias · ${pays} pays ou zones · ${langues} langues`;
   const maj = etat.articles.map((a) => a.date).sort().pop();
   $("#maj").textContent = maj ? dateFr(maj) : "";
-  if (etat.meta?.mise_a_jour) $("#maj-badge").textContent = `Mis à jour le ${dateFr(etat.meta.mise_a_jour)}`;
   if (etat.meta?.etat) $("#etat").textContent = etat.meta.etat;
 }
 
