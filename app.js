@@ -41,6 +41,10 @@ const REGIONS = {
   "Mexique": "Asie, Moyen-Orient, Amériques",
   "Bangladesh": "Asie, Moyen-Orient, Amériques",
   "Azerbaïdjan": "Asie, Moyen-Orient, Amériques",
+  "Liban": "Asie, Moyen-Orient, Amériques",
+  "Maroc": "Asie, Moyen-Orient, Amériques",
+  "Royaume-Uni": "Monde anglophone",
+  "Australie": "Monde anglophone",
 };
 const region = (a) => REGIONS[a.pays] || "Autres";
 

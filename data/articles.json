@@ -1945,5 +1945,366 @@
     "angles": [
       "budget"
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "Euronews",
+    "pays": "Europe",
+    "langue": "anglais",
+    "type": "Article",
+    "auteur": "Emma De Ruiter",
+    "titre": "Belgian government collapses as king accepts PM Bart de Wever's resignation",
+    "url": "https://www.euronews.com/2026/12/12/belgian-government-collapses-as-king-accepts-pm-bart-de-wevers-resignation",
+    "resume": "Le roi accepte la démission et charge le gouvernement des affaires courantes. Le point de blocage : comment retirer 10 milliards du déficit d'ici 2029. La suite, y compris d'éventuelles élections, reste floue ; la Belgique figure parmi les pays les plus endettés de l'UE, avec la France et l'Italie, et la charge d'intérêts complique la hausse des dépenses de défense.",
+    "cadrage": "Pas de coupable désigné : une impasse « de plus d'un an ». La Belgique est rangée avec la France et l'Italie parmi les mauvais élèves de la dette, et le lecteur européen se voit rappeler que former un gouvernement y est « notoirement difficile ».",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Forming governments in Belgium is notoriously difficult, and De Wever took seven months to cobble his coalition together.",
+        "traduction": "Former un gouvernement en Belgique est notoirement difficile, et De Wever avait mis sept mois à bricoler sa coalition."
+      },
+      {
+        "texte": "The sticking point is how best to cut €10 billion off the deficit by 2029.",
+        "traduction": "Le point de blocage : comment retirer au mieux 10 milliards d'euros du déficit d'ici 2029."
+      }
+    ],
+    "angles": [
+      "budget",
+      "dette-marches",
+      "lecture-politique-etrangere"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "Il Fatto Quotidiano",
+    "pays": "Italie",
+    "langue": "italien",
+    "type": "Article",
+    "titre": "Belgio, il premier Bart De Wever si dimette: falliti i negoziati sul bilancio, si apre la crisi di governo",
+    "url": "https://www.ilfattoquotidiano.it/2026/12/12/crisi-governo-belgio-de-wever-dimissioni-notizie-2/8600927/",
+    "resume": "La rédaction étrangère détaille la chute : la N-VA voulait des coupes, y compris dans la santé et l'aide sociale, Vooruit voulait taxer les plus riches. Options : une nouvelle majorité, arithmétiquement difficile, ou des élections dans les 40 jours ; le Vlaams Belang les réclame déjà. Déficit 2025 à 5,2 % du PIB.",
+    "cadrage": "Lecture gauche-droite sans désigner de coupable principal : un conflit entre coupes sociales et taxation des riches. Pas de comparaison avec l'Italie.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "non è stato possibile raggiungere un accordo di base sul bilancio per i prossimi anni",
+        "traduction": "il n'a pas été possible d'atteindre un accord de base sur le budget des prochaines années",
+        "qui": "Bart De Wever, message aux vice-Premiers"
+      }
+    ],
+    "angles": [
+      "justice-fiscale",
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "AFP (repris par Tageblatt)",
+    "pays": "Luxembourg",
+    "langue": "allemand",
+    "type": "Dépêche",
+    "titre": "König Philippe akzeptiert Rücktrittsgesuch der Regierung De Wever",
+    "url": "https://www.tageblatt.lu/International/Koenig-Philippe-akzeptiert-Ruecktrittsgesuch-der-Regierung-De-Wever-115538.html",
+    "resume": "Dépêche AFP en allemand dans le quotidien luxembourgeois : démission acceptée après près de deux heures d'audience. Quatre partis sur cinq s'accordaient sur un compromis ; Vooruit refusait et réclamait une taxation plus forte des hauts revenus en compensation des coupes.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre. La version allemande de l'AFP fait de Vooruit le seul parti réfractaire.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Der König hat den Rücktritt angenommen und die Regierung mit der Weiterführung der laufenden Geschäfte beauftragt.",
+        "traduction": "Le roi a accepté la démission et chargé le gouvernement de l'expédition des affaires courantes.",
+        "qui": "Palais royal"
+      }
+    ],
+    "angles": [
+      "monarchie",
+      "justice-fiscale"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "Blick",
+    "pays": "Suisse",
+    "langue": "allemand",
+    "type": "Article",
+    "auteur": "Daniel Macher",
+    "titre": "Belgien: Regierung von Bart De Wever tritt zurück",
+    "url": "https://www.blick.ch/ausland/belgien-regierung-von-bart-de-wever-tritt-zurueck/y9xn3d0",
+    "resume": "Le tabloïd zurichois titre « Le conflit budgétaire fait tomber la coalition » : la coalition à cinq assermentée en février 2025 « appartient à l'histoire ». Dette lourde, règles européennes, dépenses de défense et mois de manifestations contre l'austérité ; si le Parlement est dissous, élections dans les 40 jours.",
+    "cadrage": "Formules tranchées (« le gouvernement belge est fini ») et lecture par la dette et la contrainte européenne. La suite est présentée comme totalement ouverte.",
+    "ton": "Direct, tabloïd.",
+    "citations": [
+      {
+        "texte": "Belgiens Regierung ist am Ende.",
+        "traduction": "Le gouvernement belge est fini."
+      },
+      {
+        "texte": "Die erst im Februar 2025 vereidigte Fünf-Parteien-Koalition ist damit Geschichte.",
+        "traduction": "La coalition à cinq partis, assermentée seulement en février 2025, appartient désormais à l'histoire."
+      }
+    ],
+    "angles": [
+      "budget",
+      "dette-marches",
+      "contestation-sociale"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "LaPresse",
+    "pays": "Italie",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "titre": "Belgium: King accepts De Wever's resignation after budget deadlock",
+    "url": "https://uk.lapresse.it/world-en/2026/12/12/belgium-king-accepts-de-wevers-resignation-after-budget-deadlock/",
+    "resume": "L'agence italienne, en anglais : démission acceptée, la N-VA voulait 10 milliards en coupes et recettes, dont la santé et l'aide sociale ; Vooruit refusait et voulait taxer les plus riches. Des élections sont possibles mais, selon Politico, peu probables.",
+    "cadrage": "Conflit présenté comme gauche-droite, transversal à la frontière linguistique ; le scénario électoral est jugé improbable.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Disagreements over spending plans have torn the coalition apart",
+        "traduction": "Les désaccords sur les dépenses ont déchiré la coalition"
+      }
+    ],
+    "angles": [
+      "justice-fiscale",
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "Demócrata",
+    "pays": "Espagne",
+    "langue": "anglais",
+    "type": "Article",
+    "titre": "The King of Belgium accepts De Wever's resignation and leaves the Government in caretaker status after the budgetary blockade",
+    "url": "https://www.democrata.es/en/europe/the-king-of-belgium-accepts-de-wever-s-resignation-and-leaves-the-government-in-caretaker-status-after-the-budgetary-blockade/",
+    "resume": "Le média parlementaire espagnol résume : démission acceptée six semaines après la première, gouvernement en affaires courantes, la plupart des partis hostiles à des élections anticipées que réclame le Vlaams Belang. Dette prévue à 110 % du PIB en 2026.",
+    "cadrage": "Récit institutionnel : la démission n'implique pas d'élections automatiques. Pas de comparaison avec l'Espagne.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "The resignation does not imply the automatic calling of elections.",
+        "traduction": "La démission n'implique pas la convocation automatique d'élections."
+      }
+    ],
+    "angles": [
+      "monarchie",
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "Libnanews",
+    "pays": "Liban",
+    "langue": "français",
+    "type": "Article",
+    "titre": "Belgique : le roi Philippe accepte la démission du gouvernement De Wever",
+    "url": "https://libnanews.com/belgique-le-roi-philippe-accepte-la-demission-du-gouvernement-de-wever/",
+    "resume": "Le site libanais francophone explique la chute de l'Arizona, l'épisode de novembre et la règle de dissolution (majorité absolue des députés). Ni date d'élections ni calendrier de formation.",
+    "cadrage": "Lecture institutionnelle, sans parallèle libanais : la continuité de l'administration est mise en avant.",
+    "ton": "Factuel, explicatif.",
+    "citations": [
+      {
+        "texte": "La décision ne fixe ni date d'élections ni calendrier pour la formation d'un nouveau gouvernement."
+      }
+    ],
+    "angles": [
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "elDiario.es",
+    "pays": "Espagne",
+    "langue": "espagnol",
+    "type": "Article",
+    "auteur": "Rodrigo Ponce de León",
+    "titre": "El Gobierno de Bélgica cae tras la dimisión del primer ministro Bart De Wever",
+    "url": "https://www.eldiario.es/internacional/gobierno-belgica-cae-dimision-primer-ministro-bart-wever_1_13732282.html",
+    "resume": "Le correspondant à Bruxelles du quotidien de gauche détaille : Vooruit refusait les coupes dans la santé et les allocations, les libéraux francophones refusaient de taxer les hauts revenus. Le Parlement doit choisir entre dissolution et motion de confiance. Syndicats mobilisés, patronat (UCM) inquiet.",
+    "cadrage": "Faute renvoyée à la coalition et à « l'irresponsabilité des petits jeux politiques » (Sammy Mahdi), avec une attention marquée au coût social des coupes. Responsabilité partagée entre Vooruit et le MR.",
+    "ton": "Analytique, attentif au social.",
+    "citations": [
+      {
+        "texte": "irresponsabilidad de los pequeños juegos políticos",
+        "traduction": "l'irresponsabilité des petits jeux politiques",
+        "qui": "Sammy Mahdi (CD&V), cité"
+      },
+      {
+        "texte": "lamentablemente, ayer no fue posible alcanzar un acuerdo de base sobre los presupuestos para los próximos años.",
+        "traduction": "malheureusement, hier, il n'a pas été possible d'atteindre un accord de base sur le budget des prochaines années.",
+        "qui": "Bart De Wever"
+      }
+    ],
+    "angles": [
+      "justice-fiscale",
+      "contestation-sociale",
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "Interia",
+    "pays": "Pologne",
+    "langue": "polonais",
+    "type": "Article",
+    "auteur": "Dawid Zdrojewski",
+    "titre": "Politycznie trzęsienie ziemi w Belgii. Premier podał się do dymisji",
+    "url": "https://wydarzenia.interia.pl/zagranica/news-politycznie-trzesienie-ziemi-w-belgii-premier-podal-sie-do-d,nId,23587199",
+    "resume": "Le portail polonais parle de « tremblement de terre politique » : démission acceptée, et selon la VRT des élections anticipées probables début février. Les 10 milliards devaient permettre de respecter les règles européennes ; la Belgique est sous procédure pour déficit excessif.",
+    "cadrage": "Dramatisation dans le titre, contrainte européenne dans le texte ; le roi est montré comme celui qui avait d'abord refusé pour éviter un budget provisoire.",
+    "ton": "Dramatique dans le titre, factuel ensuite.",
+    "citations": [
+      {
+        "texte": "W negocjacjach budżetowych chodziło o znalezienie 10 mld euro oszczędności, by spełnić unijne wymogi.",
+        "traduction": "Les négociations visaient à trouver 10 milliards d'euros d'économies pour satisfaire aux exigences de l'UE."
+      }
+    ],
+    "angles": [
+      "budget",
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "Money.pl",
+    "pays": "Pologne",
+    "langue": "polonais",
+    "type": "Article",
+    "auteur": "Magda Żugier",
+    "titre": "Premier Belgii rezygnuje. Rząd upada",
+    "url": "https://www.money.pl/gospodarka/belgijski-rzad-upada-wszystko-przez-dziure-budzetowa-7360862529972256a.html",
+    "resume": "Le site économique polonais lit la chute par les finances publiques : 10 milliards à couper d'ici 2029, plus haut déficit de la zone euro en 2025, deux dégradations de note en 2026 après deux en 2025, écart avec le Bund allemand à 10 ans passé au-dessus de 100 points de base en novembre.",
+    "cadrage": "La Belgique comme risque financier : notes, spreads, déficit record. Le clivage gauche-droite sur la répartition de l'effort est mentionné mais secondaire.",
+    "ton": "Économique, factuel.",
+    "citations": [
+      {
+        "texte": "Belgia miała w 2025 r. najwyższy deficyt budżetowy w strefie euro w relacji do PKB.",
+        "traduction": "En 2025, la Belgique avait le déficit budgétaire le plus élevé de la zone euro rapporté au PIB."
+      }
+    ],
+    "angles": [
+      "dette-marches",
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "RTP",
+    "pays": "Portugal",
+    "langue": "portugais",
+    "type": "Article",
+    "auteur": "Joana Raposo Santos",
+    "titre": "Governo belga cai. Rei aceita demissão do primeiro-ministro Bart De Wever",
+    "url": "https://rtp.pt/noticias/mundo/governo-belga-cai-rei-aceita-demissao-do-primeiro-ministro-bart-de-wever_n1785055",
+    "resume": "Le service public portugais rapporte la chute : De Wever visait désormais 13 milliards de coupes (contre 10 au départ) selon l'article ; Vooruit, partisan d'impôts plus élevés sur le patrimoine, est présenté comme le principal opposant. Incertitude sur des élections.",
+    "cadrage": "Vooruit désigné comme principal obstacle ; la crise est décrite comme l'aggravation d'un blocage de plusieurs mois.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "O rei aceitou esta demissão e encarregou o Governo de gerir os assuntos correntes",
+        "traduction": "Le roi a accepté cette démission et chargé le gouvernement de gérer les affaires courantes",
+        "qui": "Palais royal"
+      }
+    ],
+    "angles": [
+      "justice-fiscale",
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "Al-Araby Al-Jadeed",
+    "pays": "Royaume-Uni",
+    "langue": "arabe",
+    "type": "Article",
+    "titre": "استقالة رئيس وزراء بلجيكا بعد فشل مفاوضات الميزانية",
+    "url": "https://www.alaraby.co.uk/politics/%D8%A7%D8%B3%D8%AA%D9%82%D8%A7%D9%84%D8%A9-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D8%A8%D9%84%D8%AC%D9%8A%D9%83%D8%A7-%D8%A8%D8%B9%D8%AF-%D9%81%D8%B4%D9%84-%D9%85%D9%81%D8%A7%D9%88%D8%B6%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9",
+    "resume": "Le quotidien panarabe basé à Londres, d'après AP et Reuters : démission acceptée, paquet d'environ 10 milliards pour le déficit et la dette, manifestations syndicales contre l'austérité ; voie ouverte à une nouvelle coalition ou à des élections.",
+    "cadrage": "Clivage net : le parti de De Wever et les libéraux pour les coupes, y compris dans la santé ; socialistes et centristes pour taxer fortunes et hauts revenus. La contestation sociale est mise en avant.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "تتمحور الخلافات داخل الائتلاف حول حزمة إجراءات مالية بقيمة نحو عشرة مليارات يورو",
+        "traduction": "Les désaccords au sein de la coalition portent sur un paquet de mesures financières d'environ dix milliards d'euros"
+      }
+    ],
+    "angles": [
+      "justice-fiscale",
+      "contestation-sociale"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "Hespress",
+    "pays": "Maroc",
+    "langue": "arabe",
+    "type": "Article",
+    "titre": "أزمة الميزانية تطيح بالحكومة البلجيكية",
+    "url": "https://hespress.com/%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D9%8A%D8%B2%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D8%B7%D9%8A%D8%AD-%D8%A8%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%A8%D9%84%D8%AC%D9%8A%D9%83-1854524.html",
+    "resume": "Le premier site d'information marocain titre « La crise budgétaire fait tomber le gouvernement belge » : démission acceptée après deux heures d'audience, gouvernement de centre droit en place depuis février 2025.",
+    "cadrage": "Brève de politique étrangère, sans angle diaspora malgré l'importance de la communauté marocaine en Belgique (le sujet n'apparaît que dans les liens connexes).",
+    "ton": "Factuel, bref.",
+    "citations": [
+      {
+        "texte": "أزمة الميزانية تطيح بالحكومة البلجيكية",
+        "traduction": "La crise budgétaire fait tomber le gouvernement belge",
+        "qui": "titre"
+      }
+    ],
+    "angles": [
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "media": "AP (repris par ABC News Australie)",
+    "pays": "Australie",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "titre": "Belgian prime minister Bart De Wever resigns after failing to break budget deadlock",
+    "url": "https://www.abc.net.au/news/2026-12-13/belgium-prime-minister-resigns-over-budget-deadlock/107493428",
+    "resume": "La dépêche AP reprise par le service public australien : démission acceptée, gouvernement en affaires courantes ; De Wever voulait réduire la lourde dette belge mais n'a pas obtenu le soutien de sa coalition sur les 10 milliards à trouver d'ici 2029.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "The prime minister tendered his government's resignation after budget negotiations broke down",
+        "traduction": "Le Premier ministre a présenté la démission de son gouvernement après la rupture des négociations budgétaires",
+        "qui": "Palais royal"
+      }
+    ],
+    "angles": [
+      "budget",
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "media": "Xinhua",
+    "pays": "Chine",
+    "langue": "anglais",
+    "type": "Article",
+    "titre": "Roundup: Belgium faces political uncertainty after gov't resigns over budget deadlock",
+    "url": "https://english.news.cn/20261213/fb3b96bde7ec451282f9f8c7cb459660/c.html",
+    "resume": "Synthèse de l'agence chinoise : coalition à cinq tombée sur le budget 2027, roi qui demande d'expédier les affaires courantes, rappel de la première démission refusée le 6 novembre. Une démission ne déclenche pas automatiquement d'élections ; si la Chambre est dissoute, il faut voter dans les 40 jours.",
+    "cadrage": "Média d'État : récit institutionnel insistant sur « l'incertitude », sans analyste ni coupable. Seule voix citée, De Wever, qui parle d'une crise « au pire moment possible ».",
+    "ton": "Factuel, pédagogique.",
+    "citations": [
+      {
+        "texte": "The government's resignation does not automatically trigger early elections.",
+        "traduction": "La démission du gouvernement ne déclenche pas automatiquement des élections anticipées."
+      },
+      {
+        "texte": "a serious political crisis at the worst possible time",
+        "traduction": "une grave crise politique au pire moment possible",
+        "qui": "Bart De Wever, cité"
+      }
+    ],
+    "angles": [
+      "monarchie",
+      "budget"
+    ],
+    "note": "Média d'État"
   }
 ]
