@@ -2257,6 +2257,216 @@
     ]
   },
   {
+    "date": "2026-12-12",
+    "media": "Reuters (repris par StreetInsider)",
+    "pays": "International",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "auteur": "Christian Levaux, Bart H. Meijer",
+    "titre": "Belgium in crisis as government collapses amid months-long budget spat",
+    "url": "https://www.streetinsider.com/Reuters/Belgian+government+collapses,+Premier+De+Wever+resigns/27468638.html",
+    "resume": "Reuters annonce la chute : démission acceptée, gouvernement en affaires courantes, élections incertaines et qui pourraient ouvrir des mois de négociations. De Wever chiffre désormais l'effort à 13 milliards au lieu de 10 ; Vooruit, qui veut taxer davantage la fortune, est le principal obstacle. Taux à 10 ans belge à 4 %, contre 4,42 % en France et 3,11 % en Allemagne, et environ 3,5 % six mois plus tôt ; dette prévue à 113,4 % du PIB l'an prochain.",
+    "cadrage": "Lecture financière d'abord : la chute est chiffrée en taux d'emprunt, avec la France au-dessus et l'Allemagne loin en dessous. Vooruit est désigné comme principal opposant ; De Wever est cité sur le manque de « volonté politique ».",
+    "ton": "Factuel, orienté marchés.",
+    "citations": [
+      {
+        "texte": "unfortunately the political will to reach one was lacking",
+        "traduction": "malheureusement, la volonté politique d'en trouver un a manqué",
+        "qui": "Bart De Wever, sur X"
+      },
+      {
+        "texte": "The political crisis in which we find ourselves is serious and it comes at the worst possible moment",
+        "traduction": "La crise politique dans laquelle nous nous trouvons est grave et survient au pire moment possible",
+        "qui": "Bart De Wever"
+      }
+    ],
+    "angles": [
+      "dette-marches",
+      "justice-fiscale"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "RT DE",
+    "pays": "Russie",
+    "langue": "allemand",
+    "type": "Article",
+    "titre": "Haushaltsstreit eskaliert – Belgiens Regierung tritt zurück",
+    "url": "https://de-rt.com/europa/300716-haushaltsstreit-eskaliert-belgiens-regierung-tritt-zurueck/",
+    "resume": "Le service allemand de la chaîne d'État russe, d'après l'AFP et la Tagesschau : chute du gouvernement, paquet porté de 10 à 13 milliards, opposition de Vooruit, grève du 23 novembre qui a cloué le trafic aérien au sol. Élections possibles dans les 40 jours en cas de dissolution.",
+    "cadrage": "Média d'État : le texte est factuel mais insiste sur l'austérité, les règles d'endettement européennes et la pression à augmenter les dépenses militaires. Rien sur l'Ukraine ni les avoirs russes dans l'article lui-même.",
+    "ton": "Factuel, critique de l'austérité.",
+    "citations": [
+      {
+        "texte": "Die aus fünf Parteien bestehende Koalition hatte monatelang vergeblich versucht, sich auf ein Sparpaket zu verständigen.",
+        "traduction": "La coalition de cinq partis avait tenté en vain pendant des mois de s'accorder sur un paquet d'économies."
+      }
+    ],
+    "angles": [
+      "contestation-sociale",
+      "budget"
+    ],
+    "note": "Média d'État"
+  },
+  {
+    "date": "2026-12-12",
+    "media": "Demócrata",
+    "pays": "Espagne",
+    "langue": "anglais",
+    "type": "Analyse",
+    "auteur": "Dolores Sánchez",
+    "titre": "Belgium Government collapses: what changes for the country and for Europe",
+    "url": "https://www.democrata.es/en/europe/belgium-government-collapses-what-changes-for-the-country-and-for-europe/",
+    "resume": "Analyse des conséquences : élections possibles avec l'accord d'une majorité absolue de la Chambre, pensions et salaires publics maintenus grâce aux crédits provisoires. Côté européen : procédure pour déficit excessif (déficit prévu à 5,2 % en 2026, 5,7 % en 2028), limites de croissance des dépenses, Conseil européen des 17 et 18 décembre, et négociation du budget pluriannuel de l'UE déjà reportée à janvier 2027, en partie parce que l'Espagne aussi est en affaires courantes.",
+    "cadrage": "Seul article à mesurer l'effet européen de la chute : la Belgique devient un facteur d'incertitude pour les négociations économiques de l'UE, au même titre que l'Espagne en affaires courantes. Pas d'angle ukrainien.",
+    "ton": "Analytique, institutionnel.",
+    "citations": [
+      {
+        "texte": "The crisis opens the door to early elections and adds uncertainty to the economic negotiations of the European Union",
+        "traduction": "La crise ouvre la porte à des élections anticipées et ajoute de l'incertitude aux négociations économiques de l'Union européenne"
+      }
+    ],
+    "angles": [
+      "lecture-politique-etrangere",
+      "budget",
+      "dette-marches"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "Deník N",
+    "pays": "Tchéquie",
+    "langue": "tchèque",
+    "type": "Dépêche",
+    "titre": "Belgická vláda padla, premiér De Wever podal demisi kvůli neshodám ohledně rozpočtu",
+    "url": "https://denikn.cz/minuta/2288231",
+    "resume": "Brève du quotidien tchèque, d'après Reuters : la coalition à cinq n'a pas pu s'accorder sur les coupes ; le Palais accepte la démission et cantonne le gouvernement aux affaires courantes.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel, bref.",
+    "citations": [
+      {
+        "texte": "Vládní pětistranná koalice se nedokázala shodnout na podobě rozpočtových škrtů.",
+        "traduction": "La coalition gouvernementale de cinq partis n'a pas réussi à s'accorder sur la forme des coupes budgétaires."
+      }
+    ],
+    "angles": [
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "Yle",
+    "pays": "Finlande",
+    "langue": "finnois",
+    "type": "Article",
+    "auteur": "Yrjö Kokkonen",
+    "titre": "Belgian hallitus kaatui budjettikiistaan",
+    "url": "https://yle.fi/a/74-20262084",
+    "resume": "Le service public finlandais, d'après l'AFP : le gouvernement belge est tombé faute d'accord budgétaire, après une première démission refusée par le roi. Il fallait trouver 10 milliards d'ici 2029 ; coupes dans la santé et hausse de TVA d'un côté, taxation des hauts revenus réclamée par les sociaux-démocrates de l'autre. Déficit belge de 5 % du PIB.",
+    "cadrage": "Comparaison directe avec la Finlande : le déficit belge (5 %) est mis en regard du déficit finlandais (4,2 % selon le ministère des Finances), lui aussi au-delà des règles européennes. Une façon de rappeler au lecteur que la Belgique n'est pas un cas exotique.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Belgian hallitus on kaatunut.",
+        "traduction": "Le gouvernement belge est tombé."
+      }
+    ],
+    "angles": [
+      "budget",
+      "dette-marches",
+      "lecture-politique-etrangere"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "Slovo i Dilo",
+    "pays": "Ukraine",
+    "langue": "ukrainien",
+    "type": "Article",
+    "titre": "Прем'єр Бельгії подав у відставку після провалу бюджетних переговорів",
+    "url": "https://www.slovoidilo.ua/2026/12/12/novyna/polityka/premyer-belhiyi-podav-vidstavku-pislya-provalu-byudzhetnyx-perehovoriv",
+    "resume": "Le site ukrainien, d'après Bloomberg : démission acceptée ; Vooruit s'opposait à la modification de l'indexation et voulait un impôt sur la fortune, le MR refusait toute hausse d'impôt, y compris la réforme de la TVA. Rappel des épisodes du 2 et du 6 novembre.",
+    "cadrage": "Lecture strictement budgétaire, sans lien avec l'aide à l'Ukraine ni les avoirs russes : responsabilités partagées entre Vooruit et le MR.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Король Філіп прийняв його відставку.",
+        "traduction": "Le roi Philippe a accepté sa démission."
+      }
+    ],
+    "angles": [
+      "justice-fiscale",
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "Cumhuriyet",
+    "pays": "Turquie",
+    "langue": "turc",
+    "type": "Article",
+    "titre": "Belçika'da hükümet düştü: Başbakan De Wever'in ikinci istifası kabul edildi",
+    "url": "https://www.cumhuriyet.com.tr/dunya/belcika-da-hukumet-dustu-basbakan-de-wever-in-ikinci-istifasi-kabul-edildi-2564367",
+    "resume": "Le quotidien kémaliste rapporte que la seconde démission a été acceptée ; désaccords sur les coupes sociales, l'indexation et les impôts. Il replace la crise dans l'histoire belge des formations interminables : 541 jours après 2010, 652 jours après 2019.",
+    "cadrage": "La Belgique comme pays des records d'ingouvernabilité : la chute est lue à la lumière des 541 et 652 jours sans gouvernement de plein exercice.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Hükümet, yeni bir yönetim kurulana kadar geçici olarak görev yapacak.",
+        "traduction": "Le gouvernement exercera ses fonctions à titre provisoire jusqu'à la formation d'une nouvelle équipe."
+      }
+    ],
+    "angles": [
+      "lecture-politique-etrangere",
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "Al Jazeera",
+    "pays": "Qatar",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "titre": "Belgian prime minister to resubmit resignation to king",
+    "url": "https://www.aljazeera.com/news/2026/12/12/belgian-prime-minister-to-resubmit-resignation-to-king",
+    "resume": "D'après l'AFP et Reuters : De Wever retourne chez le roi faute d'accord sur le budget 2027 ; coupes dans la santé et hausse de TVA contestées par les syndicats et Vooruit, qui veulent taxer les riches ; grèves et manifestations.",
+    "cadrage": "Un Premier ministre « aux abois » qui « jette l'éponge », face à une opposition sociale à l'austérité.",
+    "ton": "Factuel, un peu imagé.",
+    "citations": [
+      {
+        "texte": "However, the embattled premier has thrown in the towel.",
+        "traduction": "Mais le Premier ministre aux abois a jeté l'éponge."
+      }
+    ],
+    "angles": [
+      "contestation-sociale",
+      "justice-fiscale"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "News.ro",
+    "pays": "Roumanie",
+    "langue": "roumain",
+    "type": "Dépêche",
+    "titre": "UPDATE - Belgia, din nou în criză guvernamentală. Regele Philippe acceptă demisia guvernului condus de Bart De Wever, din cauza lipsei unui acord pe tema bugetului",
+    "url": "https://www.news.ro/externe/update-belgia-din-nou-in-criza-guvernamentala-regele-philippe-accepta-demisia-guvernului-condus-de-bart-de-wever-din-cauza-lipsei-unui-acord-pe-tema-bugetului-1922404612002026121623050643",
+    "resume": "L'agence roumaine, d'après l'AFP et Reuters : démission acceptée après près de deux heures, effort porté à 13 milliards, Vooruit principal opposant au sein de la coalition. Élections incertaines.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre. Le titre insiste sur la répétition : la Belgique « de nouveau » en crise.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Regele a acceptat această demisie şi a însărcinat guvernul să se ocupe de afacerile curente",
+        "traduction": "Le roi a accepté cette démission et chargé le gouvernement des affaires courantes",
+        "qui": "Palais royal"
+      }
+    ],
+    "angles": [
+      "monarchie",
+      "justice-fiscale"
+    ]
+  },
+  {
     "date": "2026-12-13",
     "media": "AP (repris par ABC News Australie)",
     "pays": "Australie",
@@ -2306,5 +2516,56 @@
       "budget"
     ],
     "note": "Média d'État"
+  },
+  {
+    "date": "2026-12-13",
+    "media": "AWP (repris par cash.ch)",
+    "pays": "Suisse",
+    "langue": "allemand",
+    "type": "Dépêche",
+    "titre": "Belgiens Regierung scheitert am Haushalt - Neuwahlen?",
+    "url": "https://www.cash.ch/news/belgiens-regierung-scheitert-am-haushalt-neuwahlen-992536",
+    "resume": "L'agence financière suisse fait le bilan au lendemain de la chute : gouvernement tombé après environ 22 mois, paquet de 10 milliards, dissolution possible mais pas décidée. Dette élevée, règles européennes, exigences de l'OTAN et manifestations ; brève mise en parallèle avec les crises budgétaires en France, en Autriche et en Roumanie.",
+    "cadrage": "De Wever est présenté sous un jour responsable : un compromis était possible, la volonté politique a manqué, il assume. Aucun parti n'est désigné. La Belgique rejoint une série européenne de crises budgétaires (France, Autriche, Roumanie), lue comme un problème structurel de dette, de taux et de vieillissement.",
+    "ton": "Analytique, sobre.",
+    "citations": [
+      {
+        "texte": "Die politische Krise, in der wir uns befinden, ist ernst",
+        "traduction": "La crise politique dans laquelle nous nous trouvons est grave",
+        "qui": "Bart De Wever"
+      },
+      {
+        "texte": "Was auch immer jetzt kommen mag: Ich werde in diesem Sinne meine Verantwortung übernehmen.",
+        "traduction": "Quoi qu'il arrive maintenant, j'assumerai mes responsabilités dans ce sens.",
+        "qui": "Bart De Wever"
+      }
+    ],
+    "angles": [
+      "dette-marches",
+      "lecture-politique-etrangere",
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "media": "IPN",
+    "pays": "Moldavie",
+    "langue": "roumain",
+    "type": "Article",
+    "auteur": "Octavian Bratosin",
+    "titre": "Guvernul Belgiei a căzut. Regele Philippe a acceptat demisia premierului Bart De Wever",
+    "url": "https://ipn.md/guvernul-belgiei-a-cazut-regele-philippe-a-acceptat-demisia-premierului-bart-de-wever",
+    "resume": "L'agence moldave, d'après Euronews : démission acceptée, intérim du gouvernement, blocage budgétaire de plus d'un an autour des 10 milliards ; nouvelle coalition ou élections, rien n'est clair.",
+    "cadrage": "Reprise d'Euronews sans angle moldave.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Deocamdată nu este clar dacă partidele politice vor reuși să formeze o nouă coaliție de guvernare",
+        "traduction": "Pour l'instant, on ne sait pas si les partis réussiront à former une nouvelle coalition gouvernementale"
+      }
+    ],
+    "angles": [
+      "budget"
+    ]
   }
 ]
