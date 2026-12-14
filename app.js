@@ -45,6 +45,7 @@ const REGIONS = {
   "Bangladesh": "Asie, Moyen-Orient, Amériques",
   "Azerbaïdjan": "Asie, Moyen-Orient, Amériques",
   "Liban": "Asie, Moyen-Orient, Amériques",
+  "Thaïlande": "Asie, Moyen-Orient, Amériques",
   "Maroc": "Asie, Moyen-Orient, Amériques",
   "Royaume-Uni": "Monde anglophone",
   "Australie": "Monde anglophone",

@@ -1612,6 +1612,36 @@
     ]
   },
   {
+    "date": "2026-11-22",
+    "media": "NOS",
+    "pays": "Pays-Bas",
+    "langue": "néerlandais",
+    "type": "Analyse",
+    "auteur": "Kysia Hekster",
+    "titre": "'Nederlandse taferelen' in België, begrotingscrisis nadert climax",
+    "url": "https://nos.nl/artikel/2640564-nederlandse-taferelen-in-belgie-begrotingscrisis-nadert-climax",
+    "resume": "À la veille du retour de De Wever chez le roi, la correspondante de la NOS compare la crise belge à la crise du cabinet Jetten qui vient d'être rafistolée aux Pays-Bas : même conflit gauche-droite, mesures symboliques, relations tendues. Quatre partis s'accordent, Vooruit exige que les épaules les plus larges paient davantage ; tous jurent ne pas vouloir d'élections, mais l'Intérieur a écrit aux communes pour s'y préparer.",
+    "cadrage": "Le seul article néerlandais à faire explicitement le parallèle avec La Haye, en le nuançant aussitôt : les finances publiques belges (dette proche de 110 %) sont bien pires que celles des Pays-Bas, et les différences l'emportent sur les ressemblances.",
+    "ton": "Analytique, comparatif.",
+    "citations": [
+      {
+        "texte": "De begrotingscrisis heeft op het eerste gezicht veel gemeen met die in Nederland, ook Belgische media is dat opgevallen.",
+        "traduction": "La crise budgétaire a, à première vue, beaucoup en commun avec celle des Pays-Bas, ce que les médias belges ont aussi remarqué.",
+        "qui": "Kysia Hekster"
+      },
+      {
+        "texte": "Al is het aantrekkelijk de problemen in beide landen te vergelijken, de verschillen zijn groter dan de overeenkomsten",
+        "traduction": "S'il est tentant de comparer les problèmes des deux pays, les différences sont plus grandes que les ressemblances",
+        "qui": "Kysia Hekster"
+      }
+    ],
+    "angles": [
+      "lecture-politique-etrangere",
+      "dette-marches",
+      "justice-fiscale"
+    ]
+  },
+  {
     "date": "2026-11-23",
     "media": "Reuters (repris par Internazionale)",
     "pays": "International",
@@ -2467,6 +2497,77 @@
     ]
   },
   {
+    "date": "2026-12-12",
+    "media": "NOS",
+    "pays": "Pays-Bas",
+    "langue": "néerlandais",
+    "type": "Article",
+    "titre": "Belgisch kabinet gevallen over begroting, waarschijnlijk nieuwe verkiezingen",
+    "url": "https://nos.nl/artikel/2643492-belgisch-kabinet-gevallen-over-begroting-waarschijnlijk-nieuwe-verkiezingen",
+    "resume": "La NOS acte la chute : le roi accepte la démission, le gouvernement ne gère plus que les affaires courantes, et de nouvelles élections semblent probables. Vooruit voulait taxer davantage les riches, le MR a lui aussi rejeté la dernière proposition. De Wever regrette que la volonté politique ait manqué, et parle d'une crise grave mais peut-être d'un tournant.",
+    "cadrage": "Pas de coupable unique : un conflit entre partenaires sur impôts et coupes, sous la contrainte des règles européennes. La NOS s'appuie sur le journaliste de la VRT Ivan De Vadder et prend au mot le communiqué du Palais (« c'est la fin »).",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Op basis van dit communiqué is dit het einde.",
+        "traduction": "Sur la base de ce communiqué, c'est la fin.",
+        "qui": "Ivan De Vadder (VRT), cité"
+      },
+      {
+        "texte": "De regering mag de komende tijd alleen lopende zaken afhandelen.",
+        "traduction": "Le gouvernement ne pourra plus traiter que les affaires courantes."
+      }
+    ],
+    "angles": [
+      "budget",
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "Naftemporiki",
+    "pays": "Grèce",
+    "langue": "grec",
+    "type": "Dépêche",
+    "titre": "Βέλγιο: Κατέρρευσε η κυβέρνηση – Παραιτήθηκε ο πρωθυπουργός Ντε Βέβερ",
+    "url": "https://www.naftemporiki.gr/kosmos/2202220/velgio-katerreyse-i-kyvernisi-paraitithike-o-prothypoyrgos-nte-vever/",
+    "resume": "Brève du quotidien économique athénien : la coalition à cinq tombe sur le budget de l'an prochain ; le roi accepte la démission et confie au gouvernement sortant les affaires courantes.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre. Pas un mot sur la dette, alors que la presse allemande parle de « Grèce du Nord ».",
+    "ton": "Factuel, bref.",
+    "citations": [
+      {
+        "texte": "Ο Βασιλιάς έκανε δεκτή την παραίτηση και ανέθεσε στην κυβέρνηση τη διαχείριση των τρεχουσών υποθέσεων.",
+        "traduction": "Le roi a accepté la démission et confié au gouvernement la gestion des affaires courantes.",
+        "qui": "Palais royal"
+      }
+    ],
+    "angles": [
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "dpa (repris par Yahoo News)",
+    "pays": "International",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "titre": "Belgian government resigns after budget talks collapse",
+    "url": "https://www.yahoo.com/news/politics/articles/belgian-government-resigns-budget-talks-153321900.html",
+    "resume": "Version anglaise de la dpa : coalition à cinq, de la droite au centre gauche, incapable de s'accorder sur réformes fiscales et coupes ; élections dans les 40 jours en cas de dissolution. Contexte : dette élevée, règles européennes, hausse des dépenses de défense voulue par l'OTAN, mois de manifestations contre l'austérité.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "The five governing parties, ranging from the right to centre-left, failed to agree on tax reforms and spending cuts.",
+        "traduction": "Les cinq partis au pouvoir, de la droite au centre gauche, ne sont pas parvenus à s'accorder sur les réformes fiscales et les coupes budgétaires."
+      }
+    ],
+    "angles": [
+      "budget",
+      "contestation-sociale"
+    ]
+  },
+  {
     "date": "2026-12-13",
     "media": "AP (repris par ABC News Australie)",
     "pays": "Australie",
@@ -2565,6 +2666,107 @@
       }
     ],
     "angles": [
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "media": "taz",
+    "pays": "Allemagne",
+    "langue": "allemand",
+    "type": "Analyse",
+    "auteur": "Eric Bonse",
+    "titre": "Belgiens Premier de Wever tritt zurück: Politische Gräben und ein ratloser König",
+    "url": "https://taz.de/Belgiens-Premier-de-Wever-tritt-zurueck/!6238123/",
+    "resume": "Le correspondant à Bruxelles du quotidien de gauche fait le récit de la chute : six semaines de crise, 10 milliards de coupes sous la pression de la Commission et des marchés, syndicats et étudiants dans la rue. Le roi demande d'expédier les affaires courantes sans dire comment sortir de la crise. Vote de confiance attendu ; élections possibles le 31 janvier 2027, mais les partis au pouvoir n'en veulent pas car ils y « laisseraient des plumes ».",
+    "cadrage": "La faute revient au gouvernement : les libéraux ont rejeté hausses d'impôts et partage plus juste réclamé par les sociaux-démocrates flamands, et l'exécutif « a fait la sourde oreille » aux manifestants. L'austérité est présentée comme imposée par Bruxelles et les marchés, et le roi comme « désemparé ». Continuité avec les articles de novembre du même correspondant.",
+    "ton": "Critique, engagé à gauche.",
+    "citations": [
+      {
+        "texte": "Allerdings haben die Regierungsparteien kein Interesse an Neuwahlen, da sie dabei kräftig Federn lassen dürften.",
+        "traduction": "Mais les partis au pouvoir n'ont aucun intérêt à des élections anticipées, car ils y laisseraient sans doute beaucoup de plumes."
+      },
+      {
+        "texte": "Der König ließ jedoch offen, wie eine Lösung der Krise aussehen könnte.",
+        "traduction": "Le roi a cependant laissé ouverte la question de savoir à quoi pourrait ressembler une solution."
+      }
+    ],
+    "angles": [
+      "monarchie",
+      "contestation-sociale",
+      "justice-fiscale"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "media": "NPO Radio 1",
+    "pays": "Pays-Bas",
+    "langue": "néerlandais",
+    "type": "Analyse",
+    "titre": "Belgische regering gevallen: 'Dit kan echt wel naar een potentieel einde van het land gaan'",
+    "url": "https://www.nporadio1.nl/nieuws/buitenland/02650c56-c079-427e-a61d-266174530cd2/belgische-regering-gevallen-dit-kan-echt-wel-naar-een-potentieel-einde-van-het-land-gaan",
+    "resume": "Dans l'émission « Goed Ingelichte Kring », le journaliste politique belge Wouter Verschelden explique la chute au public néerlandais : déficit de plus de 5 %, libéraux pour des coupes dans les soins, socialistes pour taxer les millionnaires, six mois de négociations pour rien, relations personnelles empoisonnées (jusqu'à l'affaire de la ministre de la Justice). Les sondages ne profitent qu'aux deux extrêmes, PTB et Vlaams Belang.",
+    "cadrage": "Seul média étranger à poser, via un invité belge, la question existentielle : une crise budgétaire qui pourrait mener à la « fin potentielle du pays », par le jeu des extrêmes et du clivage Nord-Sud. Le titre choisit la formule la plus spectaculaire de l'entretien.",
+    "ton": "Grave, alarmiste dans le titre.",
+    "citations": [
+      {
+        "texte": "En dan kan je echt wel naar een potentieel einde van het land gaan.",
+        "traduction": "Et alors on peut vraiment aller vers une fin potentielle du pays.",
+        "qui": "Wouter Verschelden, journaliste belge"
+      },
+      {
+        "texte": "België staat er heel slecht voor. We hebben een begrotingstekort van meer dan vijf procent van ons bbp.",
+        "traduction": "La Belgique va très mal. Nous avons un déficit de plus de cinq pour cent du PIB.",
+        "qui": "Wouter Verschelden"
+      }
+    ],
+    "angles": [
+      "lecture-politique-etrangere",
+      "dette-marches"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "media": "The Nation (Thaïlande)",
+    "pays": "Thaïlande",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "titre": "Belgium's months-long political crisis deepens as PM De Wever resigns",
+    "url": "https://www.nationthailand.com/news/world/40074568",
+    "resume": "Réécriture de Reuters par le quotidien de Bangkok : démission acceptée, jusqu'à 13 milliards de coupes rejetées par Vooruit, élections anticipées plus probables, dette et coût d'emprunt élevés ; la France connaît des pressions budgétaires similaires.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre. La comparaison avec la France est reprise de Reuters.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "The political crisis in which we find ourselves is serious and it comes at the worst possible moment",
+        "traduction": "La crise politique dans laquelle nous nous trouvons est grave et survient au pire moment possible",
+        "qui": "Bart De Wever"
+      }
+    ],
+    "angles": [
+      "dette-marches",
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "media": "Modern Diplomacy",
+    "pays": "Europe",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "titre": "Belgian Government Collapses After Months of Budget Disputes",
+    "url": "https://moderndiplomacy.eu/2026/12/13/belgian-government-collapses-after-months-of-budget-disputes/",
+    "resume": "Le site de géopolitique reprend Reuters : démission acceptée, 13 milliards de coupes recherchées face aux partisans d'un impôt sur la fortune, formation d'un nouveau gouvernement potentiellement longue, dette prévue à 113,4 % du PIB, parmi les plus élevées de la zone euro.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "It is unclear if new elections will be held, but forming a new government could take a long time",
+        "traduction": "On ne sait pas si de nouvelles élections auront lieu, mais former un nouveau gouvernement pourrait prendre longtemps"
+      }
+    ],
+    "angles": [
+      "dette-marches",
       "budget"
     ]
   }
