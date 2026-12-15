@@ -2769,5 +2769,108 @@
       "dette-marches",
       "budget"
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "media": "Reuters (repris par 104.9 The Wolf)",
+    "pays": "International",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "auteur": "Charlotte Van Campenhout, Philip Blenkinsop",
+    "titre": "Belgian parties divided over way forward after government's collapse",
+    "url": "https://www.1049thewolf.com/2026/12/14/belgian-parties-divided-over-way-forward-after-governments-collapse/",
+    "resume": "Reuters fait le point deux jours après la chute : le Parlement convoque De Wever pour discuter d'une éventuelle motion de dissolution ; la N-VA espère relancer la coalition, Vooruit exige de profonds changements dans les coupes. Les analystes prévoient une incertitude prolongée ; gouvernement minoritaire ou autre coalition sont possibles mais difficiles. Les négociations sur le budget pluriannuel de l'UE devraient suivre leur calendrier.",
+    "cadrage": "Lecture de marché : lundi, le rendement de l'obligation belge à dix ans bondit alors que les autres taux européens reculent, signe que la crise est désormais tarifée comme un risque propre à la Belgique. Le pays est vu comme promis à « une nouvelle période prolongée d'incertitude ».",
+    "ton": "Factuel, orienté marchés.",
+    "citations": [
+      {
+        "texte": "Belgium looks likely to face another prolonged period of political uncertainty.",
+        "traduction": "La Belgique semble promise à une nouvelle période prolongée d'incertitude politique."
+      },
+      {
+        "texte": "Yields on Belgian 10-year government bonds jumped on Monday even though rates on other European sovereign bonds fell.",
+        "traduction": "Les rendements des obligations belges à dix ans ont bondi lundi, alors même que les taux des autres dettes souveraines européennes baissaient."
+      }
+    ],
+    "angles": [
+      "dette-marches",
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "media": "Brussels Signal",
+    "pays": "UE (média basé à Bruxelles)",
+    "langue": "anglais",
+    "type": "Article",
+    "auteur": "Carl Deconinck",
+    "titre": "Belgian government collapses over budget deadlock, yet coalition partners eye immediate relaunch",
+    "url": "https://brusselssignal.eu/2026/12/belgian-government-collapses-over-budget-deadlock-yet-coalition-partners-eye-immediate-relaunch/",
+    "resume": "Le média conservateur bruxellois retrace la chute, déclenchée par le rejet par Conner Rousseau de la dernière proposition (indexation, soins de santé, contribution des millionnaires). Quatre partis veulent continuer ensemble, la N-VA ne votera pas la dissolution ; Rousseau n'exclut pas un De Wever II sans concessions sur le fond. PS et Vlaams Belang réclament des élections.",
+    "cadrage": "Plus mesuré qu'en novembre : la chute est attribuée au refus de Rousseau, mais sans charge explicite contre Vooruit, et l'opposition obtient une place comparable. L'accent est mis sur la continuité possible de la coalition.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Whether the coalition can be revived hinges largely on Vooruit chairman Conner Rousseau",
+        "traduction": "La relance de la coalition dépend largement du président de Vooruit, Conner Rousseau"
+      }
+    ],
+    "angles": [
+      "justice-fiscale",
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "media": "Euronews (vidéo, Europe Today)",
+    "pays": "Europe",
+    "langue": "anglais",
+    "type": "Analyse",
+    "titre": "Belgian PM's 'questionable' tactics contributed to government collapse",
+    "url": "https://www.euronews.com/video/2026/12/14/belgian-pms-questionable-tactics-contributed-to-government-collapse-says-expert",
+    "resume": "Entretien avec le politologue Dave Sinardet (VUB, UCLouvain) : le conflit reflète un clivage gauche-droite sur les dépenses sociales et la taxation des riches, devenu « trop large » après des années d'économies. Aucun parti n'est seul coupable, mais la façon de négocier de De Wever, peu créative et favorisant un partenaire, a pesé. Trois issues : nouvel accord, autre coalition ou élections, pour lesquelles il n'y a pas encore de majorité.",
+    "cadrage": "Rare mise en cause directe du Premier ministre dans la presse étrangère, par la voix d'un expert belge : sa tactique est jugée « discutable ». La crise est replacée dans un problème budgétaire structurel à l'échelle européenne.",
+    "ton": "Analytique.",
+    "citations": [
+      {
+        "texte": "If a government collapses, it is always also the responsibility of the prime minister",
+        "traduction": "Quand un gouvernement tombe, c'est toujours aussi la responsabilité du Premier ministre",
+        "qui": "Dave Sinardet, politologue"
+      },
+      {
+        "texte": "quite questionable",
+        "traduction": "assez discutable",
+        "qui": "Dave Sinardet, sur la tactique de De Wever"
+      }
+    ],
+    "angles": [
+      "lecture-politique-etrangere",
+      "justice-fiscale"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "media": "Keystone-ATS (repris par La Télé)",
+    "pays": "Suisse",
+    "langue": "français",
+    "type": "Dépêche",
+    "titre": "Belgique : des appels à relancer la coalition de Bart De Wever",
+    "url": "https://latele.ch/articles/crise-politique-appels-a-relancer-la-coalition-de-wever",
+    "resume": "L'agence suisse résume la situation : la Belgique dans l'incertitude, plusieurs partenaires rejettent des élections anticipées et veulent relancer les discussions budgétaires ; pas de vote d'auto-dissolution en vue, gouvernement en affaires courantes.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Si on va voter, on va au moins avoir une année de négociations",
+        "qui": "Georges-Louis Bouchez (MR)"
+      },
+      {
+        "texte": "On doit pouvoir saisir l'opportunité d'éviter des élections",
+        "qui": "Maxime Prévot (Les Engagés)"
+      }
+    ],
+    "angles": [
+      "budget"
+    ]
   }
 ]
