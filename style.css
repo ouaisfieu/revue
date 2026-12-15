@@ -177,3 +177,58 @@ blockquote .qui { font-family: var(--sans); font-style: normal; font-size: .8rem
 .tableau th { font-size: .8rem; text-transform: uppercase; letter-spacing: .05em; color: var(--gris); }
 .tableau td:first-child { font-weight: 600; white-space: nowrap; }
 @media (max-width: 640px) { .tableau { font-size: .82rem; } .tableau td:first-child { white-space: normal; } }
+
+/* ---------- En chiffres ---------- */
+.chapo-petit { color: var(--gris); font-size: .92rem; margin-top: -.3rem; }
+.tuiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(120px, 1fr)); gap: .6rem; margin: 1rem 0 2rem; }
+.tuile { background: var(--carte); border: 1px solid var(--filet); border-radius: 8px; padding: .8rem .9rem; display: flex; flex-direction: column; }
+.tuile-v { font-family: var(--serif); font-size: 1.9rem; font-weight: 700; line-height: 1.1; }
+.tuile-l { font-size: .8rem; color: var(--gris); }
+.graph { margin: .5rem 0; background: var(--carte); border: 1px solid var(--filet); border-radius: 8px; padding: .6rem; }
+.graph svg { width: 100%; height: auto; display: block; }
+.graph .grille { stroke: var(--filet); stroke-width: 1; }
+.graph .axe { fill: var(--gris); font-size: 11px; font-family: var(--sans); }
+.graph .valeur { fill: var(--encre); font-size: 11px; font-weight: 600; font-family: var(--sans); }
+.graph .barre-j { fill: var(--accent); }
+.graph .evt { fill: var(--gris); }
+.graph .cible { fill: transparent; cursor: crosshair; }
+.graph .cible:hover { fill: var(--encre); fill-opacity: .06; }
+.table-vue { margin: .5rem 0 2rem; font-size: .9rem; }
+.table-vue summary { cursor: pointer; color: var(--gris); }
+.defile { overflow-x: auto; margin-bottom: 2rem; }
+.chaleur { border-collapse: separate; border-spacing: 2px; font-size: .82rem; min-width: 640px; width: 100%; }
+.chaleur th { font-weight: 600; text-align: left; padding: .3rem .4rem; vertical-align: bottom; }
+.chaleur thead th { font-size: .75rem; color: var(--gris); }
+.chaleur td { text-align: center; padding: .45rem .3rem; border-radius: 4px; font-variant-numeric: tabular-nums; }
+.lien-entete { font: inherit; background: none; border: 0; padding: 0; color: inherit; text-align: left; cursor: pointer; text-decoration: underline dotted; }
+.niv-0 { background: transparent; color: var(--gris); }
+.niv-1 { background: color-mix(in srgb, var(--accent) 12%, var(--carte)); }
+.niv-2 { background: color-mix(in srgb, var(--accent) 28%, var(--carte)); }
+.niv-3 { background: color-mix(in srgb, var(--accent) 45%, var(--carte)); }
+.niv-4 { background: color-mix(in srgb, var(--accent) 65%, var(--carte)); color: #fff; }
+.niv-5 { background: var(--accent); color: #fff; }
+@media (prefers-color-scheme: dark) { .niv-4, .niv-5 { color: #16161a; } }
+.deux-col { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; }
+@media (max-width: 700px) { .deux-col { grid-template-columns: 1fr; gap: 0; } }
+.hb { margin-bottom: 1.5rem; }
+.hb-ligne { font-size: .88rem; }
+.hb-ligne > summary, div.hb-ligne { display: grid; grid-template-columns: minmax(8rem, 13rem) 1fr auto; align-items: center; gap: .6rem; padding: .3rem 0; border-bottom: 1px solid var(--filet); }
+.hb-ligne > summary { cursor: pointer; list-style: none; }
+.hb-ligne > summary::-webkit-details-marker { display: none; }
+.hb-ligne > summary .hb-nom::before { content: "▸ "; color: var(--gris); }
+.hb-ligne[open] > summary .hb-nom::before { content: "▾ "; }
+.hb-piste { height: 8px; }
+.hb-barre { display: block; height: 8px; background: var(--accent); border-radius: 0 4px 4px 0; min-width: 2px; }
+.hb-val { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
+.hb-liste { font-size: .84rem; margin: .4rem 0 .8rem; padding-left: 1.2rem; max-height: 18rem; overflow-y: auto; }
+.hb-liste li { margin: .2rem 0; }
+.bulle { position: fixed; z-index: 10; max-width: 320px; background: var(--encre); color: var(--papier); font-size: .82rem; padding: .4rem .6rem; border-radius: 6px; pointer-events: none; box-shadow: 0 2px 8px rgba(0,0,0,.2); }
+
+/* ---------- Citations ---------- */
+.mur { columns: 2 320px; column-gap: 1rem; }
+.cit { break-inside: avoid; background: var(--carte); border: 1px solid var(--filet); border-radius: 8px; padding: .9rem 1rem; margin: 0 0 1rem; }
+.cit blockquote { margin: 0; font-size: 1.05rem; }
+.cit-orig { font-size: .82rem; color: var(--gris); margin: .5rem 0 0; font-style: italic; }
+.cit figcaption { font-size: .8rem; color: var(--gris); margin-top: .6rem; }
+.cit figcaption a { color: var(--accent); }
+.tabs { row-gap: 0; }

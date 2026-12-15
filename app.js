@@ -249,6 +249,7 @@ async function demarrer() {
   preparerRegions();
   afficherChrono();
   filtrer();
+  enrichirCorpus();
 }
 
 window.addEventListener("hashchange", () => {
