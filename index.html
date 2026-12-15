@@ -18,8 +18,6 @@
       <a href="#regions" class="tab">Pays par pays</a>
       <a href="#marches" class="tab">Marchés et UE</a>
       <a href="#histoire" class="tab">Avec du recul</a>
-      <a href="#chiffres" class="tab">En chiffres</a>
-      <a href="#citations" class="tab">Citations</a>
       <a href="#revue" class="tab">Tous les articles</a>
       <a href="#chronologie" class="tab">Chronologie</a>
       <a href="#apropos" class="tab">Méthode</a>
@@ -72,8 +70,7 @@
 
       <h3>Une attention qui retombe vite</h3>
       <p>Sur les 130 articles recensés, <strong>51 datent du seul 2 novembre</strong>, jour de la première offre de démission. L'intérêt étranger chute ensuite : quelques articles quand le roi refuse la démission (6 novembre), lors de l'ultimatum du 23 novembre et du contre-ultimatum de Vooruit (25 novembre), puis presque plus rien. <strong>Du 26 novembre au 4 décembre, nous n'avons trouvé aucun article étranger</strong>, et les cinq jours du conclave (7 au 11 décembre) n'en suscitent aucun non plus. <strong>Le 12 décembre, la chute du gouvernement relance la couverture</strong> : 32 articles dans la journée, de Lisbonne à Rabat, d'Helsinki à Sydney, et huit de plus le lendemain, dont les premières analyses (<em>taz</em>, NPO Radio 1). Le 14 décembre, la couverture porte sur l'après : Reuters note que le taux belge à dix ans bondit alors que les autres taux européens reculent, et sur Euronews le politologue Dave Sinardet juge la tactique de De Wever « discutable ». Le matin, les dépêches annoncent une seconde démission ; l'après-midi, le roi l'accepte et tout le monde titre sur la « chute » (« Belgiens Regierung ist am Ende », le gouvernement belge est fini, pour <em>Blick</em> ; « tremblement de terre politique » pour <em>Interia</em>). Ce sont surtout des récits rapides, moins analytiques que le 2 novembre. Le cadrage se resserre sur la répartition de l'effort : les agences germanophones font de Vooruit le seul parti réfractaire, RTP aussi, tandis que la NOS, <em>elDiario.es</em> et l'agence LaPresse renvoient Vooruit et le MR dos à dos.</p>
-      <p class="petit">Plus d'un tiers du corpus est fait de dépêches (Reuters, AFP, AP, dpa, Europa Press, TT, TASR, Beta) reprises sans ajout : leur cadrage tient au choix du titre. L'analyse ci-dessus s'appuie surtout sur les articles signés, relus en entier quand ils étaient accessibles.</p>
-      <p>Pour aller plus loin : le rythme de la couverture, les angles dominants par région, les acteurs nommés et les pays auxquels la Belgique est comparée sont dans <a href="#chiffres">En chiffres</a> ; toutes les citations traduites, filtrables, sont dans <a href="#citations">Citations</a>.</p>
+      <p class="petit">Près de la moitié du corpus est faite de dépêches (Reuters, AFP, AP, dpa, Europa Press, TT, TASR, Beta) reprises sans ajout : leur cadrage tient au choix du titre. L'analyse ci-dessus s'appuie surtout sur les articles signés, relus en entier quand ils étaient accessibles.</p>
     </section>
 
     <!-- ============ PAYS PAR PAYS ============ -->
@@ -195,63 +192,6 @@
     </section>
 
     <!-- ============ ARTICLES ============ -->
-    <!-- ============ EN CHIFFRES ============ -->
-    <section id="chiffres" class="panel prose">
-      <h2>Le corpus en chiffres</h2>
-      <p class="intro">Tout ce qui suit est calculé automatiquement à partir des fiches : les chiffres évoluent à chaque article ajouté.</p>
-      <div class="tuiles" id="c-tuiles"></div>
-
-      <h3>Le rythme de la couverture</h3>
-      <p class="chapo-petit">Nombre d'articles étrangers par jour de publication, depuis le 1er novembre. Survolez une barre pour la date et l'événement du jour.</p>
-      <figure class="graph" id="c-jours"></figure>
-      <p id="c-jours-lecture"></p>
-      <details class="table-vue"><summary>Voir les données en tableau</summary><div id="c-jours-table"></div></details>
-
-      <h3>Qui lit quoi : les angles par région</h3>
-      <p class="chapo-petit">Part des articles de chaque région qui relèvent de chaque angle (un article peut en avoir plusieurs). Plus la case est foncée, plus l'angle domine. Cliquez sur une région ou un angle pour voir les articles.</p>
-      <div class="defile" id="c-chaleur"></div>
-
-      <div class="deux-col">
-        <div>
-          <h3>Qui est nommé</h3>
-          <p class="chapo-petit">Nombre d'articles dont la fiche (titre, résumé, cadrage, citations) mentionne chaque acteur. Dépliez une ligne pour la liste.</p>
-          <div id="c-acteurs" class="hb"></div>
-        </div>
-        <div>
-          <h3>À quoi la Belgique est comparée</h3>
-          <p class="chapo-petit">Pays, épisodes ou dossiers convoqués pour situer la crise belge, comptés de la même façon.</p>
-          <div id="c-comparaisons" class="hb"></div>
-        </div>
-      </div>
-      <p class="petit">Comptage par mots-clés dans nos fiches, en plusieurs langues : un ordre de grandeur, pas une mesure exacte.</p>
-
-      <div class="deux-col">
-        <div>
-          <h3>Types d'articles</h3>
-          <div id="c-types" class="hb"></div>
-          <h3>Médias les plus présents</h3>
-          <div id="c-medias" class="hb"></div>
-        </div>
-        <div>
-          <h3>Langues</h3>
-          <div id="c-langues" class="hb"></div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ============ CITATIONS ============ -->
-    <section id="citations" class="panel">
-      <h2>Ce que le monde a écrit</h2>
-      <p class="intro">Toutes les citations relevées dans les articles, traduites en français, avec la version originale. Les plus récentes d'abord.</p>
-      <div class="filters" id="c-filtres">
-        <input type="search" id="cq" placeholder="Chercher un mot, un média, une personne…" aria-label="Rechercher dans les citations">
-        <select id="c-region" aria-label="Région"><option value="">Toutes les régions</option></select>
-        <select id="c-angle" aria-label="Angle"><option value="">Tous les angles</option></select>
-      </div>
-      <p class="count" id="c-compte"></p>
-      <div class="mur" id="c-mur"></div>
-    </section>
-
     <section id="revue" class="panel">
       <form class="filters" id="filters" onsubmit="return false">
         <input type="search" id="q" placeholder="Rechercher (média, mot, citation…)" aria-label="Rechercher">
@@ -293,8 +233,6 @@
     <p>Résumés et analyses rédigés pour ce site. Les titres et citations appartiennent à leurs auteurs et éditeurs. <a href="https://github.com/ouaisfieu/revue">Code source</a></p>
   </footer>
 
-  <div id="bulle" class="bulle" role="tooltip" hidden></div>
-  <script src="corpus.js"></script>
   <script src="app.js"></script>
 </body>
 </html>
