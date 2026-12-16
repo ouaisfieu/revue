@@ -2568,6 +2568,88 @@
     ]
   },
   {
+    "date": "2026-12-12",
+    "media": "SRF",
+    "pays": "Suisse",
+    "langue": "allemand",
+    "type": "Article",
+    "titre": "Regierungskrise - Belgiens Regierung tritt nach Haushaltsstreit zurück",
+    "url": "https://www.srf.ch/news/international/regierungskrise-belgiens-regierung-tritt-nach-haushaltsstreit-zurueck",
+    "resume": "La radio-télévision publique suisse alémanique reprend la dépêche dpa sur la démission acceptée par le roi (budget 2027, économies d'environ 10 milliards d'ici 2029, règles budgétaires européennes et engagements OTAN), et y ajoute l'éclairage de son correspondant Andreas Reich.",
+    "cadrage": "Le correspondant lit la crise comme un dilemme européen ordinaire, pas comme une bizarrerie belge : conservateurs et libéraux veulent couper dans la santé et les pensions, sociaux-démocrates et centristes veulent taxer davantage les fortunes. La particularité belge est que les deux camps siégeaient dans le même gouvernement et n'ont pas su transiger. Pas de coupable désigné ; la démission ne règle rien.",
+    "ton": "Sobre ; plutôt pessimiste sur la suite.",
+    "citations": [
+      {
+        "texte": "Das Problem wird mit dem Rücktritt nicht gelöst.",
+        "traduction": "La démission ne résout pas le problème.",
+        "qui": "Andreas Reich, correspondant SRF"
+      },
+      {
+        "texte": "In Belgien sassen beide Lager in derselben Regierung und waren letztlich nicht fähig zu Kompromissen.",
+        "traduction": "En Belgique, les deux camps siégeaient dans le même gouvernement et n'ont finalement pas été capables de compromis.",
+        "qui": "Andreas Reich, correspondant SRF"
+      }
+    ],
+    "angles": [
+      "budget",
+      "justice-fiscale",
+      "lecture-politique-etrangere"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "Khaleej Times (AFP)",
+    "pays": "Émirats arabes unis",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "titre": "Belgian PM resigns after coalition fails to agree on budget cuts",
+    "url": "https://www.khaleejtimes.com/world/europe/belgian-pm-resigns-coalition-fails-budget-cuts?amp=1",
+    "resume": "Le quotidien de Dubaï publie la dépêche AFP : démission acceptée par le roi, gouvernement en affaires courantes, budget d'austérité (coupes dans les soins de santé, hausse de TVA) qui a provoqué grèves et manifestations ; suite incertaine entre coalition remaniée et élections.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel, avec une touche de portrait (De Wever, ses citations latines, ses costumes trois-pièces, sa patience « à bout »).",
+    "citations": [
+      {
+        "texte": "The prime minister tendered his government's resignation following the breakdown of budget negotiations.",
+        "traduction": "Le Premier ministre a présenté la démission de son gouvernement à la suite de la rupture des négociations budgétaires.",
+        "qui": "Palais royal"
+      }
+    ],
+    "angles": [
+      "budget",
+      "monarchie",
+      "contestation-sociale"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "CNN Chile",
+    "pays": "Chili",
+    "langue": "espagnol",
+    "type": "Article",
+    "auteur": "José Ferrada",
+    "titre": "Cae el Gobierno de Bélgica: Primer ministro renuncia tras fracasar acuerdo por el presupuesto de 2027",
+    "url": "https://www.cnnchile.com/mundo/cae-el-gobierno-de-belgica-primer-ministro-renuncia-tras-fracasar-acuerdo-por-el-presupuesto-de-2027/",
+    "resume": "La chaîne chilienne résume, d'après CNN et Reuters, la démission de De Wever après l'échec du budget 2027 (jusqu'à 13 milliards d'économies), le désaccord sur la taxation des hauts revenus, l'acceptation par le roi après une audience de deux heures et la dette attendue à 113,4 % du PIB en 2027.",
+    "cadrage": "Récit factuel qui rattache la chute à un problème budgétaire plus large et rappelle la réputation belge de formations de gouvernement interminables ; pas de coupable désigné.",
+    "ton": "Neutre, avec une note de gravité.",
+    "citations": [
+      {
+        "texte": "faltó la voluntad política para conseguirlo",
+        "traduction": "la volonté politique d'y parvenir a manqué",
+        "qui": "Bart De Wever"
+      },
+      {
+        "texte": "no está claro si la renuncia derivará en nuevas elecciones",
+        "traduction": "on ne sait pas si la démission débouchera sur de nouvelles élections"
+      }
+    ],
+    "angles": [
+      "budget",
+      "monarchie",
+      "dette-marches"
+    ]
+  },
+  {
     "date": "2026-12-13",
     "media": "AP (repris par ABC News Australie)",
     "pays": "Australie",
@@ -2771,6 +2853,84 @@
     ]
   },
   {
+    "date": "2026-12-13",
+    "media": "Le360 (AFP)",
+    "pays": "Maroc",
+    "langue": "français",
+    "type": "Dépêche",
+    "titre": "Belgique: le Premier ministre démissionne après l'échec des négociations budgétaires",
+    "url": "https://fr.le360.ma/monde/belgique-le-premier-ministre-demissionne-apres-lechec-des-negociations-budgetaires_A5QJEAUR5NDCXGNZYJUJQAZSDY/",
+    "resume": "Le site marocain reprend la dépêche AFP : 10 milliards d'économies d'ici 2029, désaccord entre coupes et recettes, affaires courantes, dissolution ou nouvelle majorité très fragile, Vlaams Belang en tête des sondages.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Le dérapage historique de notre dette publique est devenu intenable",
+        "qui": "Bart De Wever"
+      },
+      {
+        "texte": "Quelle perte de temps, quelle perte d'argent. C'est lamentable!",
+        "qui": "Paul Magnette (PS)"
+      }
+    ],
+    "angles": [
+      "budget",
+      "dette-marches"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "media": "31mag",
+    "pays": "Pays-Bas",
+    "langue": "italien",
+    "type": "Article",
+    "titre": "Ok, il governo De Wever \"è andato a casa\". E ora? Potrebbe tornare.",
+    "url": "https://www.31mag.nl/ok-il-governo-de-wever-e-andato-a-casa-e-ora-potrebbe-tornare/",
+    "resume": "Le magazine italophone des Pays-Bas et de Belgique explique, d'après la VRT, que la chute ne mène pas forcément aux urnes : MR, Les Engagés et d'autres laissent la porte ouverte à un « De Wever II », Vooruit reste l'inconnue, et d'autres scénarios sont évoqués (majorité avec Anders, gouvernement minoritaire, voire gouvernement d'urgence).",
+    "cadrage": "Explication pédagogique pour un lectorat italien expatrié : la Belgique en panne parce que cinq partis ne parviennent pas à se partager l'effort, Vooruit et MR au premier plan, sans coupable unique. Le message central : le Parlement n'est pas dissous et rien n'est réglé sur le fond.",
+    "ton": "Informatif, légèrement ironique dans le titre.",
+    "citations": [
+      {
+        "texte": "il problema che ha provocato la crisi rimane intatto",
+        "traduction": "le problème qui a provoqué la crise reste entier"
+      },
+      {
+        "texte": "Il Parlamento non è stato sciolto e una nuova maggioranza può essere formata senza passare dalle urne.",
+        "traduction": "Le Parlement n'a pas été dissous et une nouvelle majorité peut être formée sans passer par les urnes."
+      }
+    ],
+    "angles": [
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-13",
+    "media": "Mundo Obrero",
+    "pays": "Espagne",
+    "langue": "espagnol",
+    "type": "Analyse",
+    "titre": "La crisis del Gobierno belga evidencia el rechazo social al ajuste y abre un escenario para el PTB",
+    "url": "https://mundoobrero.es/2026/12/13/la-crisis-del-gobierno-belga-evidencia-el-rechazo-social-al-ajuste-y-abre-un-escenario-para-el-ptb/",
+    "resume": "La publication du Parti communiste d'Espagne lit la chute de la coalition Arizona comme le produit des grèves et manifestations contre l'ajustement (pensions, enseignement, services publics), critique la hausse des dépenses militaires et voit dans la crise une ouverture pour le PTB-PVDA, tout en prévenant que le Vlaams Belang pourrait en profiter davantage.",
+    "cadrage": "Lecture militante : la faute revient à la coalition et aux libéraux-conservateurs qui imposent des sacrifices aux travailleurs ; la Belgique devient un cas d'école de résistance sociale à l'austérité, et le PTB un modèle pour la gauche espagnole. C'est l'un des rares articles étrangers à faire du PTB un acteur central.",
+    "ton": "Militant, favorable aux syndicats et au PTB.",
+    "citations": [
+      {
+        "texte": "La crisis gubernamental no implica necesariamente un desplazamiento electoral hacia la izquierda.",
+        "traduction": "La crise gouvernementale n'implique pas nécessairement un glissement électoral vers la gauche."
+      },
+      {
+        "texte": "cuestionando que se exijan sacrificios a la población trabajadora mientras se destinan miles de millones a armamento",
+        "traduction": "en contestant qu'on exige des sacrifices aux travailleurs pendant qu'on consacre des milliards à l'armement"
+      }
+    ],
+    "angles": [
+      "contestation-sociale",
+      "justice-fiscale",
+      "lecture-politique-etrangere"
+    ]
+  },
+  {
     "date": "2026-12-14",
     "media": "Reuters (repris par 104.9 The Wolf)",
     "pays": "International",
@@ -2867,6 +3027,141 @@
       {
         "texte": "On doit pouvoir saisir l'opportunité d'éviter des élections",
         "qui": "Maxime Prévot (Les Engagés)"
+      }
+    ],
+    "angles": [
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "media": "Naiz",
+    "pays": "Espagne",
+    "langue": "espagnol",
+    "type": "Article",
+    "titre": "El Gobierno de Bélgica cae tras la dimisión del primer ministro",
+    "url": "https://www.naiz.eus/eu/info/noticia/20261214/el-gobierno-de-belgica-cae-tras-la-dimision-del-primer-ministro",
+    "resume": "Le quotidien basque (gauche indépendantiste) raconte la seconde démission en six semaines, les positions de Vooruit (plus d'impôts sur les hauts revenus, moins de coupes dans la santé et les pensions) et du MR (pas de hausse d'impôts), et le rassemblement de sympathisants du Vlaams Belang devant le Parlement pour exiger des élections.",
+    "cadrage": "Récit équilibré qui attribue les positions à chaque parti sans trancher ; le média basque est l'un des rares à mettre en avant le slogan séparatiste flamand scandé devant le Parlement.",
+    "ton": "Sobre, insiste sur l'incertitude.",
+    "citations": [
+      {
+        "texte": "He agotado todas mis opciones creativas",
+        "traduction": "J'ai épuisé toutes mes options créatives",
+        "qui": "Bart De Wever"
+      },
+      {
+        "texte": "¡Fuera de la crisis! ¡Hacia Flandes!",
+        "traduction": "Sortons de la crise ! Vers la Flandre !",
+        "qui": "manifestants du Vlaams Belang"
+      }
+    ],
+    "angles": [
+      "budget",
+      "justice-fiscale",
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "media": "Moncloa.com",
+    "pays": "Espagne",
+    "langue": "espagnol",
+    "type": "Analyse",
+    "auteur": "Angie Rivas",
+    "titre": "Bélgica desliga su crisis de Gobierno del presupuesto UE: no bloqueará la negociación del MFP",
+    "url": "https://www.moncloa.com/2026/12/14/belgica-presupuesto-ue-gobierno-funciones-3486858",
+    "resume": "Le site espagnol examine la promesse belge de ne pas bloquer la négociation du cadre financier pluriannuel 2028-2034 : un gouvernement en affaires courantes ne peut s'écarter des positions prises en pleine capacité. L'article relie la crise au report du débat des dirigeants à janvier, à la fin de la Facilité pour la reprise au 31 décembre et à la position espagnole, et rappelle le veto hongrois et polonais de 2020.",
+    "cadrage": "La Belgique y est un risque pour le calendrier européen plutôt qu'un fait divers national : l'unanimité rend l'Union vulnérable à l'instabilité de n'importe quel gouvernement. Le regard est espagnol (l'Espagne a elle aussi un gouvernement de transition).",
+    "ton": "Analytique, légèrement sceptique et ironique.",
+    "citations": [
+      {
+        "texte": "El calendario europeo no puede quedar, obviamente, rehén de la situación política en Bélgica",
+        "traduction": "Le calendrier européen ne peut évidemment pas être pris en otage par la situation politique en Belgique"
+      },
+      {
+        "texte": "firmar con alguien que quizá no esté en enero",
+        "traduction": "signer avec quelqu'un qui ne sera peut-être plus là en janvier"
+      }
+    ],
+    "angles": [
+      "dette-marches",
+      "lecture-politique-etrangere"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "media": "Eurofocus (Adnkronos)",
+    "pays": "Italie",
+    "langue": "italien",
+    "type": "Analyse",
+    "titre": "Il bilancio colpisce ancora: in Belgio cade il governo e in mezzo rischia di finirci (anche) l'Europa",
+    "url": "https://eurofocus.adnkronos.com/politics/il-bilancio-colpisce-ancora-in-belgio-cade-il-governo-e-in-mezzo-rischia-di-finirci-anche-leuropa/",
+    "resume": "Le site européen de l'agence Adnkronos range la chute belge dans une série de gouvernements tombés sur le budget (Scholz fin 2024, Sánchez sans budget depuis 2023, deux gouvernements français en 2024-2025) et détaille la dette (111,2 % du PIB en 2026, 115,8 % en 2028), les dégradations de Moody's et S&P, et le risque pour le budget européen 2028-2034.",
+    "cadrage": "La Belgique est un symptôme : « le budget frappe encore » en Europe, et l'Union pourrait être prise au milieu, entre tensions sur la zone euro et unanimité requise pour le CFP. Le blocage est attribué à Vooruit, opposé aux coupes et favorable à une taxe sur les riches.",
+    "ton": "Alarmiste dans le titre, analytique dans le corps.",
+    "citations": [
+      {
+        "texte": "La crisi politica in cui ci troviamo è grave e arriva nel peggior momento possibile",
+        "traduction": "La crise politique dans laquelle nous nous trouvons est grave et arrive au pire moment possible",
+        "qui": "Bart De Wever"
+      },
+      {
+        "texte": "non dobbiamo afferrare i fiammiferi, ma prendere il timone",
+        "traduction": "nous ne devons pas saisir les allumettes, mais prendre la barre",
+        "qui": "Bart De Wever"
+      }
+    ],
+    "angles": [
+      "budget",
+      "dette-marches",
+      "lecture-politique-etrangere"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "media": "Taipei Times (AFP)",
+    "pays": "Taïwan",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "titre": "Belgian government resigns after budget talks fail",
+    "url": "https://www.taipeitimes.com/News/world/archives/2026/12/14/2003869443",
+    "resume": "Le quotidien taïwanais publie en page 5 la dépêche AFP : démission acceptée, affaires courantes, désaccord sur les coupes dans la santé, la TVA et la taxation des hauts revenus ; le Parlement doit choisir entre élections et nouvelle majorité.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "My disappointment is profound",
+        "traduction": "Ma déception est profonde",
+        "qui": "Bart De Wever"
+      },
+      {
+        "texte": "On a ship laden with gunpowder, we must not grab the matches, but take the helm.",
+        "traduction": "Sur un navire chargé de poudre, il ne faut pas saisir les allumettes, mais prendre la barre.",
+        "qui": "Bart De Wever"
+      }
+    ],
+    "angles": [
+      "budget",
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "media": "Nieuws.nl (ANP)",
+    "pays": "Pays-Bas",
+    "langue": "néerlandais",
+    "type": "Dépêche",
+    "titre": "De Wever niet in de Belgische Kamer na regeringsval",
+    "url": "https://nieuws.nl/buitenland/de-wever-niet-in-de-belgische-kamer-na-regeringsval",
+    "resume": "L'agence néerlandaise ANP note que De Wever, Premier ministre démissionnaire, était absent lors de la première séance de la Chambre après la chute ; il viendrait jeudi à l'heure des questions. Certains ex-partenaires veulent continuer, Vooruit s'y refuserait, et plusieurs partis disent que la dissolution relève de De Wever seul.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Die beslissing is aan De Wever zelf.",
+        "traduction": "Cette décision revient à De Wever lui-même.",
+        "qui": "plusieurs ex-partenaires de coalition, selon l'ANP"
       }
     ],
     "angles": [

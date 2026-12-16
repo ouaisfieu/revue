@@ -47,6 +47,9 @@ const REGIONS = {
   "Liban": "Asie, Moyen-Orient, Amériques",
   "Thaïlande": "Asie, Moyen-Orient, Amériques",
   "Maroc": "Asie, Moyen-Orient, Amériques",
+  "Chili": "Asie, Moyen-Orient, Amériques",
+  "Taïwan": "Asie, Moyen-Orient, Amériques",
+  "Émirats arabes unis": "Asie, Moyen-Orient, Amériques",
   "Royaume-Uni": "Monde anglophone",
   "Australie": "Monde anglophone",
 };
