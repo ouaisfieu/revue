@@ -1751,6 +1751,36 @@
     ]
   },
   {
+    "date": "2026-11-23",
+    "media": "De Dagelijkse Standaard",
+    "pays": "Pays-Bas",
+    "langue": "néerlandais",
+    "type": "Opinion",
+    "auteur": "Michael van der Galien",
+    "titre": "Rousseau (Vooruit) blokkeert 10 miljard bezuinigingen in België: 'Dat neem ik er dan bij'",
+    "url": "https://www.dagelijksestandaard.nl/buitenland/belgie-begrotingscrisis-bart-de-wever-vooruit-10-miljard-bezuinigingen",
+    "resume": "Le site néerlandais de droite libérale raconte, d'après la VRT, le blocage du cadre budgétaire par Vooruit alors que quatre partenaires sur cinq l'acceptent, avec une dette proche de 110 % du PIB, une lettre ministérielle aux communes sur d'éventuelles élections anticipées et des grèves syndicales annoncées.",
+    "cadrage": "La faute est entièrement à la gauche : Vooruit préférerait toujours les impôts aux économies. La Belgique sert d'avertissement pour les Pays-Bas, l'article concluant que le plan fiscal du cabinet Jetten suit la même logique. C'est l'un des rares textes néerlandais à lire la crise belge comme un miroir de la politique intérieure.",
+    "ton": "Polémique, partisan et moqueur.",
+    "citations": [
+      {
+        "texte": "De andere partijen zullen naar ons wijzen. Dat neem ik er dan bij.",
+        "traduction": "Les autres partis nous montreront du doigt. Je l'accepte.",
+        "qui": "Conner Rousseau (Vooruit), sur Instagram"
+      },
+      {
+        "texte": "met links aan tafel gaat de overheid nooit minder uitgeven, maar betaalt de burger altijd meer",
+        "traduction": "avec la gauche à la table, l'État ne dépense jamais moins, mais le citoyen paie toujours plus",
+        "qui": "Michael van der Galien"
+      }
+    ],
+    "angles": [
+      "budget",
+      "justice-fiscale",
+      "lecture-politique-etrangere"
+    ]
+  },
+  {
     "date": "2026-11-25",
     "media": "Brussels Signal",
     "pays": "UE (média basé à Bruxelles)",
@@ -2650,6 +2680,51 @@
     ]
   },
   {
+    "date": "2026-12-12",
+    "media": "t-online (AFP/dpa)",
+    "pays": "Allemagne",
+    "langue": "allemand",
+    "type": "Dépêche",
+    "titre": "Belgien: Regierung von Premierminister Bart De Wever tritt zurück",
+    "url": "https://www.t-online.de/nachrichten/ausland/id_101574064/belgien-regierung-von-premierminister-bart-de-wever-tritt-zurueck.html",
+    "resume": "Le portail allemand reprend AFP et dpa : le roi accepte la démission après l'échec du plan d'économies de 10 milliards d'ici 2029 (coupes et hausse de TVA) ; quatre partis sur cinq avaient accepté un cadre mi-novembre, Vooruit l'avait refusé, et le conclave a échoué.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel ; présente la démission comme une surprise.",
+    "citations": [
+      {
+        "texte": "Einzig die flämischen Sozialdemokraten der Partei Vooruit (Vorwärts) verweigerten damals ihre Zustimmung.",
+        "traduction": "Seuls les sociaux-démocrates flamands de Vooruit (En avant) avaient alors refusé leur accord."
+      }
+    ],
+    "angles": [
+      "budget",
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "media": "Breitbart (AP)",
+    "pays": "États-Unis",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "titre": "Belgian Prime Minister De Wever Resigns over Budget Deadlock",
+    "url": "https://www.breitbart.com/europe/2026/12/12/belgian-prime-minister-de-wever-resigns-over-budget-deadlock/",
+    "resume": "Le site américain de droite publie telle quelle la dépêche AP : démission acceptée par le roi, gouvernement en affaires courantes, 10 milliards à trouver d'ici 2029, suite incertaine.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "What a waste of time. What a waste of money. It´s disgraceful",
+        "traduction": "Quelle perte de temps, quelle perte d'argent. C'est lamentable",
+        "qui": "Paul Magnette (PS)"
+      }
+    ],
+    "angles": [
+      "budget",
+      "monarchie"
+    ]
+  },
+  {
     "date": "2026-12-13",
     "media": "AP (repris par ABC News Australie)",
     "pays": "Australie",
@@ -3144,6 +3219,29 @@
     "angles": [
       "budget",
       "monarchie"
+    ]
+  },
+  {
+    "date": "2026-12-14",
+    "media": "EUobserver",
+    "pays": "UE (média basé à Bruxelles)",
+    "langue": "anglais",
+    "type": "Analyse",
+    "auteur": "Petra Pavlovičová",
+    "titre": "Belgian government crisis: Three possible scenarios after De Wever's resignation",
+    "url": "https://euobserver.com/259182/belgian-government-crisis-three-possible-scenarios-after-de-wevers-resignation/",
+    "resume": "Le média européen relie la chute au budget de l'UE 2028-2034, dont le sommet a été repoussé à janvier après que Pedro Sánchez a douté de sa propre légitimité à s'engager ; l'équipe d'António Costa est en contact avec le cabinet De Wever. Les trois scénarios détaillés sont réservés aux abonnés.",
+    "cadrage": "La crise est surtout un problème de calendrier européen. De Wever y est décrit comme un dirigeant connu à Bruxelles pour avoir bloqué l'usage des avoirs russes gelés, mais qui peine à se faire respecter chez lui. Précédent cité : le traité de Lisbonne signé en 2007 par un Verhofstadt en affaires courantes. Pas de coupable désigné.",
+    "ton": "Analytique, mesuré.",
+    "citations": [
+      {
+        "texte": "if new elections are called, it will not be possible to reach such an arrangement by January",
+        "traduction": "si de nouvelles élections sont convoquées, il ne sera pas possible de trouver un tel arrangement d'ici janvier"
+      }
+    ],
+    "angles": [
+      "dette-marches",
+      "lecture-politique-etrangere"
     ]
   },
   {
