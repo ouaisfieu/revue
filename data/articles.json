@@ -3245,6 +3245,28 @@
     ]
   },
   {
+    "date": "2026-12-14",
+    "media": "ARY News (AFP)",
+    "pays": "Pakistan",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "titre": "Belgium scrambles to avoid snap vote after coalition collapse",
+    "url": "https://arynews.tv/belgium-scrambles-to-avoid-snap-vote-after-coalition-collapse",
+    "resume": "La chaîne pakistanaise publie la dépêche AFP du 14 décembre : les chefs de parti cherchent à reconstituer la coalition pour éviter des élections, plusieurs voulant d'abord voter un budget, par crainte de longues négociations et d'une poussée des extrêmes.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "If we go to the polls, we'll have at least a year of negotiations.",
+        "traduction": "Si on va voter, on aura au moins une année de négociations.",
+        "qui": "Georges-Louis Bouchez (MR)"
+      }
+    ],
+    "angles": [
+      "budget"
+    ]
+  },
+  {
     "date": "2026-12-15",
     "media": "Nieuws.nl (ANP)",
     "pays": "Pays-Bas",
@@ -3260,6 +3282,251 @@
         "texte": "Die beslissing is aan De Wever zelf.",
         "traduction": "Cette décision revient à De Wever lui-même.",
         "qui": "plusieurs ex-partenaires de coalition, selon l'ANP"
+      }
+    ],
+    "angles": [
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "media": "NOS",
+    "pays": "Pays-Bas",
+    "langue": "néerlandais",
+    "type": "Analyse",
+    "auteur": "Roemer Ockhuijsen et Kysia Hekster",
+    "titre": "'Zombieregering' België strompelt door, 'zelfs ontslag indienen lukt niet'",
+    "url": "https://nos.nl/artikel/2644060-zombieregering-belgie-strompelt-door-zelfs-ontslag-indienen-lukt-niet",
+    "resume": "Trois jours après la chute, la NOS constate que les cinq ex-partenaires ne s'accordent même pas sur la suite (élections, relance, autre formule), que la crise tourne au règlement de comptes personnel entre présidents de parti, que De Wever se tait et que le gouvernement en affaires courantes vit sur le budget de l'an dernier, donc sans aucune économie.",
+    "cadrage": "Belgique « gouvernement zombie » qui n'arrive même pas à démissionner proprement : la NOS insiste sur le chaos, les insultes entre présidents et le feuilleton dénoncé par l'opposition, avec des détails ironiques (le chat du Premier ministre qui publie à sa place). La faute est collective, aux chefs de la coalition. Paradoxe relevé : la chute qui devait sauver les finances fige toute économie.",
+    "ton": "Ironique et moqueur, mais documenté.",
+    "citations": [
+      {
+        "texte": "Het is België, dus alles is mogelijk",
+        "traduction": "C'est la Belgique, donc tout est possible",
+        "qui": "commentateurs cités par la NOS"
+      },
+      {
+        "texte": "De politieke crisis waarin we ons bevinden, is bijzonder ernstig",
+        "traduction": "La crise politique dans laquelle nous nous trouvons est particulièrement grave",
+        "qui": "Bart De Wever"
+      }
+    ],
+    "angles": [
+      "budget",
+      "lecture-politique-etrangere"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "media": "Reuters (repris par Yahoo News)",
+    "pays": "International",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "auteur": "Charlotte Van Campenhout",
+    "titre": "Outgoing Belgian PM opens way to early elections after government collapse",
+    "url": "https://www.yahoo.com/news/politics/articles/outgoing-belgian-pm-opens-way-170338461.html",
+    "resume": "Devant la Chambre, De Wever dit douter d'une relance de la coalition et juge des élections nécessaires faute de majorité stable ; il soutient la procédure de révision de la Constitution, qui dissout les deux chambres et permettrait à la législature suivante de réformer l'État, y compris supprimer le Sénat. Un analyste prévient que des élections pourraient aggraver la crise budgétaire.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel, avec une mise en garde budgétaire.",
+    "citations": [
+      {
+        "texte": "If the current distribution of seats no longer allows for a workable majority",
+        "traduction": "Si la répartition actuelle des sièges ne permet plus une majorité viable",
+        "qui": "Bart De Wever"
+      },
+      {
+        "texte": "Belgium is no stranger to political gridlock",
+        "traduction": "La Belgique n'est pas étrangère aux blocages politiques"
+      }
+    ],
+    "angles": [
+      "budget",
+      "dette-marches"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "media": "Euronews (repris par inkl)",
+    "pays": "Europe",
+    "langue": "anglais",
+    "type": "Article",
+    "auteur": "Saskia O'Donoghue",
+    "titre": "Belgium takes first steps towards snap vote amid government deadlock",
+    "url": "https://www.inkl.com/news/belgium-takes-first-steps-towards-snap-vote-amid-government-deadlock",
+    "resume": "Euronews raconte les premiers pas vers des élections anticipées : De Wever reproche aux autres partis leur manque de « maturité » et dit au Parlement qu'un scrutin est la seule issue si les discussions échouent, alors que plusieurs ténors de la majorité voulaient d'abord voter un budget, vu un déficit de plus de 5 % du PIB.",
+    "cadrage": "Récit d'impasse : la Belgique coincée entre un déficit qui exige un budget et des partis incapables de s'entendre ; l'opposition de gauche et les syndicats aux coupes dans la santé et à la hausse de TVA est rappelée. Pas de coupable unique.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "maturity",
+        "traduction": "maturité",
+        "qui": "Bart De Wever, sur ce qui manque aux autres partis"
+      }
+    ],
+    "angles": [
+      "budget",
+      "justice-fiscale"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "media": "Anadolu Agency",
+    "pays": "Turquie",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "auteur": "Melike Pala",
+    "titre": "Belgium edges closer to early elections as political deadlock deepen",
+    "url": "https://www.aa.com.tr/en/europe/belgium-edges-closer-to-early-elections-as-political-deadlock-deepen/4163187",
+    "resume": "L'agence publique turque, d'après la VRT, explique que De Wever choisit la voie de la révision constitutionnelle plutôt qu'un vote de dissolution, ce qui pourrait mener à des élections vers la mi-mars, et rapporte les positions divergentes des présidents de parti.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel ; souligne les rivalités personnelles.",
+    "citations": [
+      {
+        "texte": "When one path is not taken, the other forces itself upon us.",
+        "traduction": "Quand on ne prend pas un chemin, l'autre s'impose à nous.",
+        "qui": "Bart De Wever"
+      },
+      {
+        "texte": "The sooner, the better as far as I am concerned.",
+        "traduction": "Le plus tôt sera le mieux, en ce qui me concerne.",
+        "qui": "Bart De Wever"
+      }
+    ],
+    "angles": [
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "media": "ANSA",
+    "pays": "Italie",
+    "langue": "italien",
+    "type": "Dépêche",
+    "titre": "Bart De Wever apre la strada delle elezioni anticipate in Belgio",
+    "url": "https://www.ansa.it/europa/notizie/rubriche/altrenews/2026/12/17/bart-de-wever-apre-la-strada-delle-elezioni-anticipate-in-belgio_5748acf0-3c5c-41dc-9110-0e2fbd859903.html",
+    "resume": "L'agence italienne résume le discours : De Wever évoque d'abord un nouveau gouvernement à majorité solide, juge cette piste peu crédible après les déclarations récentes, et conclut que, faute de majorité viable, il revient aux électeurs de trancher.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Non possiamo lasciare questo Paese in una paralisi totale.",
+        "traduction": "Nous ne pouvons pas laisser ce pays dans une paralysie totale.",
+        "qui": "Bart De Wever"
+      }
+    ],
+    "angles": [
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "media": "EFE (repris par Infobae)",
+    "pays": "Argentine",
+    "langue": "espagnol",
+    "type": "Dépêche",
+    "titre": "De Wever apoya las elecciones anticipadas en Bélgica: \"Estamos en un purgatorio político\"",
+    "url": "https://www.infobae.com/america/agencias/2026/12/17/de-wever-apoya-las-elecciones-anticipadas-en-belgica-estamos-en-un-purgatorio-politico/",
+    "resume": "Le site argentin reprend l'agence espagnole EFE : De Wever se dit favorable à des élections anticipées via une révision constitutionnelle, a demandé un groupe de travail pour lister les articles, sans exclure une nouvelle tentative de la coalition Arizona ; libéraux et socialistes restent opposés sur les impôts.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Hoy nos encontramos, sin lugar a dudas, en un purgatorio político",
+        "traduction": "Nous nous trouvons aujourd'hui, sans aucun doute, dans un purgatoire politique",
+        "qui": "Bart De Wever"
+      }
+    ],
+    "angles": [
+      "budget",
+      "justice-fiscale"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "media": "BNR (ANP)",
+    "pays": "Pays-Bas",
+    "langue": "néerlandais",
+    "type": "Dépêche",
+    "titre": "Mogelijk vervroegde verkiezingen in België, hint premier De Wever",
+    "url": "https://www.bnr.nl/nieuws/internationaal/10617595/mogelijk-vervroegde-verkiezingen-in-belgie-hint-premier-de-wever",
+    "resume": "La radio économique néerlandaise reprend l'ANP : De Wever laisse entrevoir des élections anticipées sans demander la dissolution jeudi, en évoquant la révision de la Constitution.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel.",
+    "citations": [],
+    "angles": [
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "media": "Keystone-ATS (repris par LFM)",
+    "pays": "Suisse",
+    "langue": "français",
+    "type": "Dépêche",
+    "titre": "Le Premier ministre belge ouvre la voie à des élections anticipées",
+    "url": "https://lfm.ch/actualite/international/le-premier-ministre-belge-ouvre-la-voie-a-des-elections-anticipees",
+    "resume": "La radio lausannoise reprend ATS/AFP : De Wever privilégie un retour aux urnes via une révision constitutionnelle ; l'opposition réclame la parole aux citoyens, et la menace d'élections pourrait aussi servir de levier dans les négociations.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "c'est finalement à la population qu'il revient de se prononcer à nouveau",
+        "qui": "Bart De Wever"
+      },
+      {
+        "texte": "L'échec est là, il faut rendre la parole aux citoyens",
+        "qui": "Paul Magnette (PS)"
+      }
+    ],
+    "angles": [
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "media": "TAFS",
+    "pays": "Ouzbékistan",
+    "langue": "anglais",
+    "type": "Article",
+    "auteur": "Otabek Yusupov",
+    "titre": "Belgium moves toward early elections amid budget deadlock",
+    "url": "https://tafs.uz/en/2026/12/17/belgium-begins-preparations-for-early-elections-amid-government-crisis",
+    "resume": "Le site ouzbek explique le choix de la révision constitutionnelle plutôt qu'un vote de dissolution immédiat, cite la mi-mars 2027 comme date possible et passe en revue les positions de Vooruit, du MR, du CD&V, de Groen et du Vlaams Belang.",
+    "cadrage": "Récit d'impasse budgétaire et de coalition brisée, avec un rappel pédagogique des longues formations belges ; pas de coupable désigné.",
+    "ton": "Neutre.",
+    "citations": [
+      {
+        "texte": "The sooner, the better",
+        "traduction": "Le plus tôt sera le mieux",
+        "qui": "Bart De Wever"
+      }
+    ],
+    "angles": [
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-18",
+    "media": "31mag",
+    "pays": "Pays-Bas",
+    "langue": "italien",
+    "type": "Article",
+    "titre": "Nessun accordo, elezioni in Belgio probabilmente a marzo",
+    "url": "https://www.31mag.nl/nessun-accordo-le-elezioni-probabilmente-a-marzo/",
+    "resume": "Le magazine italophone du Benelux explique la procédure de révision constitutionnelle lancée par De Wever, avance les dates du 14 ou du 21 mars 2027 d'après le CRISP, et note que Vooruit juge le vote inévitable tandis que MR et Les Engagés espèrent encore un accord budgétaire.",
+    "cadrage": "Explication pédagogique pour les Italiens du Benelux, sans parti pris : la Belgique s'achemine vers les urnes faute d'accord dans l'Arizona.",
+    "ton": "Informatif.",
+    "citations": [
+      {
+        "texte": "Prima si fa, meglio è",
+        "traduction": "Le plus tôt sera le mieux",
+        "qui": "Bart De Wever"
+      },
+      {
+        "texte": "l'unica via d'uscita logica",
+        "traduction": "la seule issue logique",
+        "qui": "Paul Magnette (PS), sur les élections"
       }
     ],
     "angles": [
