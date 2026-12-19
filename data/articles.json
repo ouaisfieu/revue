@@ -3507,6 +3507,115 @@
     ]
   },
   {
+    "date": "2026-12-17",
+    "media": "Eunews",
+    "pays": "Italie",
+    "langue": "anglais",
+    "type": "Article",
+    "titre": "De Wever open to early election. Belgium may join the numerous elections in 2027",
+    "url": "https://www.eunews.it/en/2026/12/17/de-wever-open-to-early-election-belgium-may-join-the-numerous-elections-in-2027/",
+    "resume": "Le site italien spécialisé sur l'UE rapporte que De Wever, sorti de son silence à l'heure des questions, envisage deux voies, un gouvernement à majorité solide qu'il juge improbable ou des élections, et que son gouvernement prépare une déclaration de révision de la Constitution, ce qui peut prendre plusieurs semaines.",
+    "cadrage": "La Belgique s'ajoute à la longue liste des scrutins de 2027 qui font douter de l'avenir de l'Union : le regard est européen avant d'être belge. Ton sceptique envers les justifications de De Wever.",
+    "ton": "Inquiet, légèrement critique.",
+    "citations": [
+      {
+        "texte": "When one path is not taken, the other inevitably presents itself.",
+        "traduction": "Quand on ne prend pas un chemin, l'autre s'impose inévitablement.",
+        "qui": "Bart De Wever"
+      }
+    ],
+    "angles": [
+      "budget",
+      "lecture-politique-etrangere"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "media": "Handelsblatt (dpa)",
+    "pays": "Allemagne",
+    "langue": "allemand",
+    "type": "Dépêche",
+    "titre": "Haushalt: Belgien erwägt nach Scheitern der Regierung Neuwahlen",
+    "url": "https://www.handelsblatt.com/politik/international/haushalt-belgien-erwaegt-nach-scheitern-der-regierung-neuwahlen/100278721.html",
+    "resume": "Le quotidien économique allemand reprend la dpa : De Wever juge improbable un nouveau gouvernement sans élections et propose un scrutin anticipé faute de majorité viable, après l'échec du paquet d'économies de 10 milliards d'ici 2029.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Zahlreiche bedauerliche und falsche öffentliche Äußerungen",
+        "traduction": "De nombreuses déclarations publiques regrettables et fausses",
+        "qui": "Bart De Wever"
+      }
+    ],
+    "angles": [
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "media": "Brussels Signal",
+    "pays": "UE (média basé à Bruxelles)",
+    "langue": "anglais",
+    "type": "Analyse",
+    "auteur": "Carl Deconinck",
+    "titre": "Belgian PM De Wever opens door to state reform and snap elections",
+    "url": "https://brusselssignal.eu/2026/12/belgian-pm-de-wever-opens-door-to-state-reform-and-snap-elections/",
+    "resume": "Le média conservateur bruxellois explique la voie de l'article 195 : déclaration de révision, dissolution, élections dans les 40 jours, et une prochaine législature qui pourra réformer l'État, à commencer par la suppression du Sénat. Il rappelle les causes de la rupture (indexation et taxe sur les millionnaires exigées par Vooruit, refus fiscal du MR) et une dette attendue au-delà de 115 % du PIB en 2028.",
+    "cadrage": "Le tournant est lu comme le début de la bataille constitutionnelle de la prochaine législature, avec au centre la vieille revendication d'autonomie de la N-VA : l'élection anticipée devient aussi une affaire de réforme de l'État, et pas seulement de budget.",
+    "ton": "Analytique, un peu sceptique envers le gouvernement sortant.",
+    "citations": [
+      {
+        "texte": "political purgatory",
+        "traduction": "purgatoire politique",
+        "qui": "Bart De Wever"
+      }
+    ],
+    "angles": [
+      "budget",
+      "justice-fiscale",
+      "dette-marches"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "media": "TRT World (Reuters)",
+    "pays": "Turquie",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "titre": "Belgium's De Wever raises prospect of early election after coalition collapse",
+    "url": "https://www.trtworld.com/article/86a08393c113",
+    "resume": "La chaîne publique turque reprend Reuters : De Wever juge des élections nécessaires sans majorité stable et soutient une procédure constitutionnelle dissolvant les deux chambres ; rappel du trou de 10 milliards, d'une dette à 113,4 % du PIB et des 541 jours de 2010-2011.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "it will ultimately be up to the people to have their say once again",
+        "traduction": "c'est finalement à la population qu'il reviendra de se prononcer à nouveau",
+        "qui": "Bart De Wever"
+      }
+    ],
+    "angles": [
+      "budget",
+      "dette-marches"
+    ]
+  },
+  {
+    "date": "2026-12-17",
+    "media": "L'essentiel (AFP)",
+    "pays": "Luxembourg",
+    "langue": "français",
+    "type": "Dépêche",
+    "titre": "Belgique: Bart De Wever ouvre la voie à des élections anticipées",
+    "url": "https://www.lessentiel.lu/fr/story/crise-en-belgique-le-premier-ministre-belge-ouvre-la-voie-a-des-elections-103687274",
+    "resume": "Le quotidien luxembourgeois reprend l'AFP : De Wever écarte la relance de la coalition, envisage la dissolution des Chambres et consulte des experts constitutionnels, alors que la législature devait courir jusqu'au printemps 2029.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel.",
+    "citations": [],
+    "angles": [
+      "budget"
+    ]
+  },
+  {
     "date": "2026-12-18",
     "media": "31mag",
     "pays": "Pays-Bas",
