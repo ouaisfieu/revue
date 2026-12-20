@@ -3267,6 +3267,30 @@
     ]
   },
   {
+    "date": "2026-12-14",
+    "media": "Euronews",
+    "pays": "Europe",
+    "langue": "anglais",
+    "type": "Article",
+    "auteur": "Gavin Blackburn",
+    "titre": "Belgium party leaders scramble to avoid snap elections after coalition collapse",
+    "url": "https://www.euronews.com/2026/12/14/belgium-party-leaders-scramble-to-avoid-snap-elections-after-coalition-collapse",
+    "resume": "Euronews, avec l'AFP, montre les chefs de parti cherchant à reconstruire la coalition pour éviter des élections : plusieurs veulent d'abord un budget vu un déficit de plus de 5 % du PIB ; rappel des coupes dans la santé, de la hausse de TVA et de la demande de taxer les hauts revenus portée par le seul parti de gauche de la coalition.",
+    "cadrage": "Les élections anticipées sont présentées comme un risque : gains probables pour l'extrême droite et la gauche radicale, longues négociations. Le point de vue est surtout celui des membres de la coalition.",
+    "ton": "Mesuré.",
+    "citations": [
+      {
+        "texte": "If we go to the polls, we'll have at least a year of negotiations.",
+        "traduction": "Si on va voter, on aura au moins une année de négociations.",
+        "qui": "Georges-Louis Bouchez (MR)"
+      }
+    ],
+    "angles": [
+      "budget",
+      "justice-fiscale"
+    ]
+  },
+  {
     "date": "2026-12-15",
     "media": "Nieuws.nl (ANP)",
     "pays": "Pays-Bas",
@@ -3640,6 +3664,24 @@
     ],
     "angles": [
       "budget"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "media": "Le Courrier des Stratèges",
+    "pays": "France",
+    "langue": "français",
+    "type": "Opinion",
+    "auteur": "Thibault de Varenne",
+    "titre": "La Belgique s'apprête-t-elle à disparaître ?",
+    "url": "https://lecourrierdesstrateges.fr/la-belgique-sapprete-t-elle-a-disparaitre",
+    "resume": "Le site français de droite souverainiste voit dans la chute du 12 décembre et la voie de la révision constitutionnelle un tournant qui pourrait mener à la fin de la Belgique, en insistant sur la fracture linguistique et le poids électoral du Vlaams Belang et de la N-VA. La partie analytique est réservée aux abonnés ; la fiche porte sur la partie lisible.",
+    "cadrage": "La crise budgétaire devient une crise existentielle : la question posée est celle d'un État dont les citoyens refusent de financer ensemble les dépenses communes, et l'auteur avertit le lecteur français que la France n'en est pas si loin. C'est l'un des rares textes étrangers à reprendre le scénario de la disparition du pays.",
+    "ton": "Alarmiste, dramatisé.",
+    "citations": [],
+    "angles": [
+      "budget",
+      "lecture-politique-etrangere"
     ]
   }
 ]
