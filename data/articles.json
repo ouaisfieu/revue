@@ -2725,6 +2725,23 @@
     ]
   },
   {
+    "date": "2026-12-12",
+    "media": "Business Day (Reuters)",
+    "pays": "Afrique du Sud",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "titre": "Belgian government collapses amid months-long budget spat",
+    "url": "https://businessday.co.za/world/europe/2026-12-12-belgian-government-collapses-amid-months-long-budget-spat",
+    "resume": "Le quotidien économique sud-africain publie la dépêche Reuters : démission de De Wever après l'échec du budget, environ 13 milliards de coupes voulues, opposition de Vooruit, suite incertaine.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel.",
+    "citations": [],
+    "angles": [
+      "budget",
+      "monarchie"
+    ]
+  },
+  {
     "date": "2026-12-13",
     "media": "AP (repris par ABC News Australie)",
     "pays": "Australie",
@@ -3339,6 +3356,27 @@
     "angles": [
       "budget",
       "lecture-politique-etrangere"
+    ]
+  },
+  {
+    "date": "2026-12-15",
+    "media": "Le360 (AFP)",
+    "pays": "Maroc",
+    "langue": "français",
+    "type": "Dépêche",
+    "titre": "Incertitude politique en Belgique après la démission du Premier ministre Bart De Wever",
+    "url": "https://fr.le360.ma/monde/incertitude-politique-en-belgique-apres-la-demission-du-premier-ministre-bart-de-wever_EWBBSSFJIZEKFEBVOWBETYBDQ4/",
+    "resume": "Le site marocain reprend l'AFP : gouvernement intérimaire, plusieurs responsables de la coalition refusent des élections rapides et préfèrent relancer les discussions budgétaires ; un vote d'auto-dissolution reste possible mais sans soutien dans la coalition.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "saisir l'opportunité d'éviter des élections",
+        "qui": "Maxime Prévot (Les Engagés)"
+      }
+    ],
+    "angles": [
+      "budget"
     ]
   },
   {
