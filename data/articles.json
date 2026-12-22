@@ -3721,5 +3721,27 @@
       "budget",
       "lecture-politique-etrangere"
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "media": "TAFS",
+    "pays": "Ouzbékistan",
+    "langue": "anglais",
+    "type": "Article",
+    "auteur": "Aziz Karimov",
+    "titre": "Belgium begins constitutional talks that could open the way to early elections",
+    "url": "https://tafs.uz/en/2026/12/22/belgium-begins-constitutional-talks-that-could-open-the-way-to-early-elections",
+    "resume": "Le site ouzbek, d'après la RTBF et Anadolu, rapporte le début des discussions techniques sur une révision de la Constitution qui pourrait ouvrir la voie à des élections fédérales anticipées, en soulignant la résistance attendue du MR de Georges-Louis Bouchez.",
+    "cadrage": "Récit neutre qui insiste sur l'incertitude, tout en notant que l'option électorale gagne du terrain (Vooruit, sondages).",
+    "ton": "Neutre.",
+    "citations": [
+      {
+        "texte": "Reaching an agreement on constitutional reform remains uncertain.",
+        "traduction": "Un accord sur la révision constitutionnelle reste incertain."
+      }
+    ],
+    "angles": [
+      "budget"
+    ]
   }
 ]
