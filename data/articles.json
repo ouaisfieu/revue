@@ -3759,5 +3759,76 @@
     "angles": [
       "budget"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "media": "BBC News (repris par The Star, Kenya)",
+    "pays": "Royaume-Uni",
+    "langue": "anglais",
+    "type": "Article",
+    "titre": "Belgium's king uses Christmas message to call for end to political crisis",
+    "url": "https://www.the-star.co.ke/news/world/2026-12-24-belgiums-king-uses-christmas-message-to-call-for-end-to-political-crisis",
+    "resume": "La BBC rapporte que le roi Philippe a consacré son message de Noël à la crise, douze jours après la démission de De Wever, en appelant à en sortir vite, et rappelle l'échec du budget d'austérité de 10 milliards, surtout à cause de l'opposition de Vooruit aux coupes. Le roi évoque aussi le coût de la vie, l'IA, la guerre, et accepte l'idée d'élections si elles produisent un gouvernement qui fonctionne.",
+    "cadrage": "La BBC explique à ses lecteurs que le roi n'a pas de pouvoir politique propre et commente rarement l'actualité : c'est l'intervention qui fait l'événement. Vooruit est désigné comme principal opposant aux coupes ; rappel des longues formations belges. Premier article de la BBC trouvé sur la crise.",
+    "ton": "Neutre.",
+    "citations": [
+      {
+        "texte": "I deeply regret that we have reached this point.",
+        "traduction": "Je déplore vivement que nous en soyons arrivés là.",
+        "qui": "le roi Philippe"
+      },
+      {
+        "texte": "cannot afford a prolonged crisis",
+        "traduction": "ne peut pas se permettre une crise prolongée",
+        "qui": "le roi Philippe, à propos de la Belgique"
+      }
+    ],
+    "angles": [
+      "monarchie",
+      "budget"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "media": "The Standard (AFP)",
+    "pays": "Hong Kong",
+    "langue": "anglais",
+    "type": "Dépêche",
+    "titre": "Belgian king makes Christmas plea to end government crisis",
+    "url": "https://www.thestandard.com.hk/world/article/352274/Belgian-king-makes-Christmas-plea-to-end-government-crisis",
+    "resume": "Le quotidien hongkongais reprend l'AFP : le roi regrette la situation, accuse intérêts partisans et rivalités personnelles d'avoir empêché le compromis, juge des élections acceptables si elles débouchent sur un gouvernement et prévient que la Belgique ne peut se permettre une longue crise.",
+    "cadrage": "Dépêche d'agence reprise sans ajout : pas de cadrage propre, sinon le choix du titre.",
+    "ton": "Factuel.",
+    "citations": [
+      {
+        "texte": "Your concerns are very real",
+        "traduction": "Vos inquiétudes sont bien réelles",
+        "qui": "le roi Philippe, aux citoyens"
+      }
+    ],
+    "angles": [
+      "monarchie"
+    ]
+  },
+  {
+    "date": "2026-12-24",
+    "media": "Libnanews",
+    "pays": "Liban",
+    "langue": "français",
+    "type": "Article",
+    "titre": "Noël : le roi Philippe appelle à sortir de la crise politique",
+    "url": "https://libnanews.com/noel-le-roi-philippe-appelle-a-sortir-de-la-crise-politique/",
+    "resume": "Le site libanais francophone résume l'allocution de Noël : appel à dépasser les divisions après l'échec budgétaire, élections anticipées évoquées au conditionnel, inquiétudes des citoyens (pouvoir d'achat, IA, climat, guerre).",
+    "cadrage": "Appel à la responsabilité collective, sans parti désigné ; la crise est replacée dans le contexte européen de la Belgique.",
+    "ton": "Sobre.",
+    "citations": [
+      {
+        "texte": "retrouver le sens du compromis",
+        "qui": "résumé du message du roi par Libnanews"
+      }
+    ],
+    "angles": [
+      "monarchie"
+    ]
   }
 ]
