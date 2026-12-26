@@ -3830,5 +3830,51 @@
     "angles": [
       "monarchie"
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "media": "Il Politico Web",
+    "pays": "Italie",
+    "langue": "italien",
+    "type": "Opinion",
+    "auteur": "Chiara Morganti",
+    "titre": "Belgio, crisi di governo: il re a Natale accusa i partiti",
+    "url": "https://www.ilpoliticoweb.it/crisi-governo-belgio-re-filippo-natale/",
+    "resume": "Le site italien raconte le message de Noël où le roi qualifie la crise d'échec collectif dû aux intérêts partisans et aux rivalités personnelles, puis revient sur la révision constitutionnelle bloquée par le MR, des élections possibles en mars 2027 et un sondage Ipsos donnant 30 % au Vlaams Belang en Flandre.",
+    "cadrage": "La crise belge menace la stabilité européenne, puisque Bruxelles accueille l'UE et l'OTAN et que le pays est sous procédure pour déficit excessif. Conclusion engagée : le roi peut pousser les partis mais pas les remplacer, et c'est aux électeurs de trancher.",
+    "ton": "Critique envers la classe politique, éditorialisant en conclusion.",
+    "citations": [
+      {
+        "texte": "fallimento collettivo",
+        "traduction": "échec collectif",
+        "qui": "le roi Philippe"
+      },
+      {
+        "texte": "Non possiamo permetterci una crisi prolungata",
+        "traduction": "Nous ne pouvons pas nous permettre une crise prolongée",
+        "qui": "le roi Philippe"
+      }
+    ],
+    "angles": [
+      "monarchie",
+      "dette-marches"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "media": "EU Today",
+    "pays": "Royaume-Uni",
+    "langue": "anglais",
+    "type": "Article",
+    "titre": "King Philippe Challenges Belgium's Political Leadership Over Government Collapse",
+    "url": "https://eutoday.net/king-philippe-belgium-christmas-address-government-crisis/",
+    "resume": "Le site d'actualité européenne, édité à Londres, rapporte que le roi a qualifié la chute du gouvernement d'échec collectif évitable et appelé à sortir de la crise sans soutenir des élections immédiates, alors que la voie vers un scrutin anticipé est contestée.",
+    "cadrage": "La crise coûte cher : croissance faible, déficits élevés, dette en hausse selon la Commission. L'intervention royale est lue comme un appel aux partis à renoncer au calcul électoral.",
+    "ton": "Analytique, préoccupé par le coût du retard.",
+    "citations": [],
+    "angles": [
+      "monarchie",
+      "dette-marches"
+    ]
   }
 ]
