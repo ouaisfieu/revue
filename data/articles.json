@@ -3876,5 +3876,29 @@
       "monarchie",
       "dette-marches"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "media": "The Rio Times",
+    "pays": "Brésil",
+    "langue": "anglais",
+    "type": "Article",
+    "auteur": "Arkady Petrov",
+    "titre": "Belgium's Election Route Stalls",
+    "url": "https://riotimesonline.com/belgium-edges-toward-early-elections-de-wever",
+    "resume": "Le site anglophone de Rio fait le point : gouvernement en affaires courantes et douzièmes provisoires, voie constitutionnelle vers des élections voulue par la N-VA mais refusée par Paul Magnette, prochaine étape le 6 janvier en commission. Une cote Polymarket donnait 2,4 % de chances qu'un scrutin anticipé soit convoqué avant le 31 décembre.",
+    "cadrage": "Explication pour lecteurs étrangers, avec un encadré « ce que cela signifie pour les lecteurs américains » : la Belgique est lue comme un risque budgétaire, et la fracture entre Flamands et francophones comme ce qui bloque la sortie de crise. Seul article du corpus à citer un marché de prédiction.",
+    "ton": "Neutre, explicatif.",
+    "citations": [
+      {
+        "texte": "A state reform will be without us.",
+        "traduction": "Une réforme de l'État se fera sans nous.",
+        "qui": "Paul Magnette (PS)"
+      }
+    ],
+    "angles": [
+      "budget",
+      "dette-marches"
+    ]
   }
 ]
