@@ -2742,6 +2742,30 @@
     ]
   },
   {
+    "date": "2026-12-12",
+    "media": "ORF",
+    "pays": "Autriche",
+    "langue": "allemand",
+    "type": "Dépêche",
+    "titre": "Rücktritt: Belgiens Regierung scheitert am Budget",
+    "url": "https://orf.at/stories/3450853/",
+    "resume": "Le site de l'audiovisuel public autrichien annonce que le roi accepte la démission de Bart De Wever, faute d'accord des cinq partis sur les réformes fiscales et les économies (budget 2027, environ dix milliards d'euros d'ici 2029). Le gouvernement reste en affaires courantes ; nouvelle coalition ou élections anticipées sont possibles.",
+    "cadrage": "Récit d'agence enrichi d'un contexte : la dette belge, les règles budgétaires européennes et les engagements de dépenses de l'OTAN, les manifestations contre l'austérité, et la réputation de formations de gouvernement toujours longues en Belgique.",
+    "ton": "Sobre, factuel.",
+    "citations": [
+      {
+        "texte": "Der König hat den Rücktritt angenommen",
+        "traduction": "Le roi a accepté la démission",
+        "qui": "Palais royal"
+      }
+    ],
+    "angles": [
+      "budget",
+      "monarchie",
+      "dette-marches"
+    ]
+  },
+  {
     "date": "2026-12-13",
     "media": "AP (repris par ABC News Australie)",
     "pays": "Australie",
