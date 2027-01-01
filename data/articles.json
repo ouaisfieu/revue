@@ -3924,5 +3924,29 @@
       "budget",
       "dette-marches"
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "media": "EU Today",
+    "pays": "Royaume-Uni",
+    "langue": "anglais",
+    "type": "Analyse",
+    "auteur": "EUToday Correspondents",
+    "titre": "Belgium enters 2027 with its federal coalition crisis unresolved",
+    "url": "https://eutoday.net/belgium-federal-coalition-crisis-budget-2027/",
+    "resume": "Bilan de fin d'année : Vooruit a rejeté la proposition budgétaire révisée de Bart De Wever, qui adoucissait l'indexation et certaines mesures de santé mais réintroduisait une hausse de la TVA de 21 à 22 %. Le gouvernement en affaires courantes vivra de crédits provisoires au premier trimestre 2027, sans budget annuel ; des élections anticipées ne sont pas automatiques, et une nouvelle majorité reste incertaine.",
+    "cadrage": "La crise est présentée comme structurelle : le désaccord porte moins sur le montant des économies que sur qui en supporte le coût. L'article explique la mécanique constitutionnelle (pas de dissolution automatique) et renvoie la solution à la capacité des partis à réunir une majorité.",
+    "ton": "Analytique, mesuré, prudent.",
+    "citations": [
+      {
+        "texte": "the eventual solution rests with parties capable of assembling a parliamentary majority",
+        "traduction": "la solution finale dépend de partis capables de réunir une majorité parlementaire",
+        "qui": "EU Today"
+      }
+    ],
+    "angles": [
+      "budget",
+      "justice-fiscale"
+    ]
   }
 ]
